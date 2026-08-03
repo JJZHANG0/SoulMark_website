@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="checkout.meta.title">结账 — 识刻</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="js/themes.js"></script>
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" data-i18n-attr="aria-label:nav.logoAria" aria-label="识刻首页">
+        <img class="nav__logo-mark" src="images/bondly-idle.png" alt="" width="32" height="32">
+        <span>识刻</span>
+      </a>
+      <nav class="nav__links" data-i18n-attr="aria-label:nav.mainAria" aria-label="主导航">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">首页</a>
+        <a href="product.html" class="nav__link" data-i18n="nav.product">产品</a>
+        <a href="download.html" class="nav__link" data-i18n="nav.download">下载App</a>
+        <a href="about.html" class="nav__link" data-i18n="nav.about">关于我们</a>
+        <a href="help.html" class="nav__link" data-i18n="nav.help">帮助</a>
+        <a href="pricing.html" class="nav__link" data-i18n="nav.pricing">价格</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="nav__lang" id="langToggle" type="button" aria-label="Switch to English">ENG</button>
+        <a href="download.html" class="nav__cta">
+          <span data-i18n="nav.cta">下载App</span>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 2v8M8 10l3-3M8 10L5 7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3 12h10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </a>
+      </div>
+      <button class="nav__toggle" id="navToggle" data-i18n-attr="aria-label:nav.menuOpen" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="nav__mobile" id="navMobile" aria-hidden="true">
+    <a href="index.html" data-i18n="nav.home">首页</a>
+    <a href="product.html" data-i18n="nav.product">产品</a>
+    <a href="download.html" data-i18n="nav.download">下载App</a>
+    <a href="about.html" data-i18n="nav.about">关于我们</a>
+    <a href="help.html" data-i18n="nav.help">帮助</a>
+    <a href="pricing.html" data-i18n="nav.pricing">价格</a>
+    <button class="nav__mobile-lang" id="langToggleMobile" type="button">ENG</button>
+    <a href="download.html" class="nav__mobile-cta" data-i18n="nav.cta">下载App</a>
+  </div>
+
+  <main class="page-main">
+    <section class="page-section">
+      <div class="container">
+        <p class="page-section__label reveal" data-i18n="checkout.eyebrow">Checkout</p>
+        <h1 class="page-section__title reveal" data-i18n="checkout.title">确认订单并付款</h1>
+
+        <div class="checkout-grid reveal" id="checkoutMain">
+          <div class="checkout-summary">
+            <p class="checkout-summary__label" data-i18n="checkout.summary">订单摘要</p>
+            <div class="checkout-item">
+              <div class="checkout-item__icon" id="checkoutIcon" aria-hidden="true">🛒</div>
+              <div>
+                <p class="checkout-item__name" id="checkoutName">—</p>
+                <p class="checkout-item__meta" id="checkoutMeta">—</p>
+              </div>
+            </div>
+            <div class="checkout-total">
+              <span class="checkout-total__label" data-i18n="checkout.total">应付合计</span>
+              <span class="checkout-total__price" id="checkoutPrice">¥0</span>
+            </div>
+          </div>
+
+          <form class="checkout-form" id="checkoutForm">
+            <h2 class="checkout-form__title" data-i18n="checkout.payTitle">选择支付方式</h2>
+            <div class="checkout-pay-methods">
+              <button type="button" class="checkout-pay-btn is-selected" data-method="wechat" data-i18n="checkout.wechat">微信支付</button>
+              <button type="button" class="checkout-pay-btn" data-method="alipay" data-i18n="checkout.alipay">支付宝</button>
+            </div>
+            <div class="checkout-field">
+              <label for="checkoutEmail" data-i18n="checkout.emailLabel">联系邮箱</label>
+              <input type="email" id="checkoutEmail" placeholder="you@example.com" data-i18n-attr="placeholder:checkout.emailPlaceholder">
+            </div>
+            <div class="checkout-field">
+              <label for="checkoutPhone" data-i18n="checkout.phoneLabel">手机号（选填）</label>
+              <input type="tel" id="checkoutPhone" placeholder="用于接收订单通知" data-i18n-attr="placeholder:checkout.phonePlaceholder">
+            </div>
+            <button type="submit" class="btn btn--primary btn--large" style="width:100%;justify-content:center;">
+              <span data-i18n="checkout.submit">确认支付</span>
+            </button>
+            <p class="checkout-note" data-i18n="checkout.note">此为演示付款页。正式版将接入微信/支付宝。支付即表示同意服务条款。</p>
+          </form>
+        </div>
+
+        <div class="checkout-success" id="checkoutSuccess">
+          <p class="checkout-success__icon">✓</p>
+          <h2 class="page-section__title" data-i18n="checkout.successTitle">支付成功</h2>
+          <p data-i18n="checkout.successText">感谢支持识刻！订单确认邮件将发送到你的邮箱。</p>
+          <a href="index.html" class="btn btn--primary" style="margin-top:24px" data-i18n="checkout.backHome">返回首页</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand">识刻</span>
+      <p class="footer__copy" data-i18n="footer.copy">&copy; 2026 识刻. 你的对话，永远属于你自己。</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

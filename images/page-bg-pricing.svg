@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="prSky" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5F0E8"/>
+      <stop offset="60%" stop-color="#FFEACC"/>
+      <stop offset="100%" stop-color="#FFD080"/>
+    </linearGradient>
+    <radialGradient id="prGlow" cx="70%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#FFF8E0" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FFD080" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="400" fill="url(#prSky)"/>
+  <rect width="1440" height="400" fill="url(#prGlow)"/>
+  <circle cx="1050" cy="120" r="70" fill="#FFE8B0" opacity="0.4"/>
+  <rect x="0" y="0" width="800" height="400" fill="#FAF7F2" opacity="0.88"/>
+</svg>

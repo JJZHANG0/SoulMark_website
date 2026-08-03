@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="pricing.meta.title">价格 — 识刻</title>
+  <meta name="description" data-i18n-attr="content:pricing.meta.description" content="识刻会员价格，简单直接，没有隐藏收费">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="js/themes.js"></script>
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/photos.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" data-i18n-attr="aria-label:nav.logoAria" aria-label="识刻首页">
+        <img class="nav__logo-mark" src="images/bondly-idle.png" alt="" width="32" height="32">
+        <span>识刻</span>
+      </a>
+      <nav class="nav__links" data-i18n-attr="aria-label:nav.mainAria" aria-label="主导航">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">首页</a>
+        <a href="product.html" class="nav__link" data-i18n="nav.product">产品</a>
+        <a href="download.html" class="nav__link" data-i18n="nav.download">下载App</a>
+        <a href="about.html" class="nav__link" data-i18n="nav.about">关于我们</a>
+        <a href="help.html" class="nav__link" data-i18n="nav.help">帮助</a>
+        <a href="pricing.html" class="nav__link" data-i18n="nav.pricing">价格</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="nav__lang" id="langToggle" type="button" aria-label="Switch to English">ENG</button>
+        <a href="download.html" class="nav__cta">
+          <span data-i18n="nav.cta">下载App</span>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 2v8M8 10l3-3M8 10L5 7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3 12h10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </a>
+      </div>
+      <button class="nav__toggle" id="navToggle" data-i18n-attr="aria-label:nav.menuOpen" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="nav__mobile" id="navMobile" aria-hidden="true">
+    <a href="index.html" data-i18n="nav.home">首页</a>
+    <a href="product.html" data-i18n="nav.product">产品</a>
+    <a href="download.html" data-i18n="nav.download">下载App</a>
+    <a href="about.html" data-i18n="nav.about">关于我们</a>
+    <a href="help.html" data-i18n="nav.help">帮助</a>
+    <a href="pricing.html" data-i18n="nav.pricing">价格</a>
+    <button class="nav__mobile-lang" id="langToggleMobile" type="button">ENG</button>
+    <a href="download.html" class="nav__mobile-cta" data-i18n="nav.cta">下载App</a>
+  </div>
+
+  <main class="page-main">
+
+    <section class="page-hero page-hero--compact page-hero--plants">
+      <div class="page-hero__bg">
+        <img src="images/hero-plants.jpg" alt="">
+        <div class="page-hero__overlay"></div>
+      </div>
+      <div class="container page-hero__content">
+        <p class="page-hero__eyebrow reveal" data-i18n="pricing.eyebrow">Pricing</p>
+        <h1 class="page-hero__title reveal reveal-delay-1" data-i18n="pricing.title">简单直接的价格</h1>
+        <p class="page-hero__subtitle reveal reveal-delay-2" data-i18n="pricing.subtitle">没有隐藏收费，按你喜欢的方式选</p>
+      </div>
+    </section>
+
+    <section class="page-section section-sun-accent">
+      <div class="container">
+        <div class="pricing-grid">
+
+          <article class="pricing-card reveal">
+            <h2 class="pricing-card__tier" data-i18n="pricing.basic.tier">普通会员</h2>
+            <p class="pricing-card__price" data-i18n="pricing.basic.price">0 元</p>
+            <p class="pricing-card__price-sub" data-i18n="pricing.basic.sub">永久免费</p>
+            <ul class="pricing-card__list">
+              <li data-i18n="pricing.basic.f1">上传对话分析和基础话术识别</li>
+              <li data-i18n="pricing.basic.f2">每月 3 次复盘聊天</li>
+              <li data-i18n="pricing.basic.f3">可以看看关系图谱的样子</li>
+            </ul>
+            <a href="download.html" class="btn btn--primary">
+              <span data-i18n="pricing.basic.cta">开始免费使用</span>
+            </a>
+          </article>
+
+          <article class="pricing-card pricing-card--featured reveal reveal-delay-1">
+            <span class="pricing-card__badge" data-i18n="pricing.pro.badge">推荐</span>
+            <h2 class="pricing-card__tier" data-i18n="pricing.pro.tier">超级大会员</h2>
+            <p class="pricing-card__price"><span data-i18n="pricing.pro.price">¥19</span><span class="pricing-card__unit" data-i18n="pricing.pro.unit">/月</span></p>
+            <p class="pricing-card__price-sub" data-i18n="pricing.pro.sub">按年付 ¥149/年（平均一个月 12 块多）</p>
+            <p class="pricing-card__mascot-note" data-i18n="pricing.pro.note">每天不到 5 毛钱</p>
+            <ul class="pricing-card__list">
+              <li data-i18n="pricing.pro.f1">无限次复盘聊天</li>
+              <li data-i18n="pricing.pro.f2">无限次情景模拟（沙盒复盘）</li>
+              <li data-i18n="pricing.pro.f3">性格与社交特征深度分析</li>
+              <li data-i18n="pricing.pro.f4">人格自测，基于性格的个性化建议</li>
+              <li data-i18n="pricing.pro.f5">导出分析报告</li>
+            </ul>
+            <a href="checkout.html?type=vip&plan=monthly&price=19" class="btn btn--primary">
+              <span data-i18n="pricing.pro.cta">升级到超级大会员</span>
+            </a>
+            <p class="pricing-card__yearly-link reveal">
+              <a href="checkout.html?type=vip&plan=yearly&price=149" data-i18n="pricing.pro.yearlyCta">按年付 ¥149 →</a>
+            </p>
+          </article>
+
+        </div>
+        <p class="pricing-note reveal" data-i18n="pricing.footer">支持微信支付和支付宝。订阅后随时可以取消，取消后会员到期才失效，不会马上不能用。</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand">识刻</span>
+      <p class="footer__copy" data-i18n="footer.copy">&copy; 2026 识刻. 你的对话，永远属于你自己。</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/welcome.js"></script>
+</body>
+</html>

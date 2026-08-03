@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.title">识刻 — 你的情绪，不该自己扛</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="识刻帮你分析每一段对话，拆解你的自我与内耗">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="js/themes.js"></script>
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/photos.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" data-i18n-attr="aria-label:nav.logoAria" aria-label="识刻首页">
+        <img class="nav__logo-mark" src="images/bondly-idle.png" alt="" width="32" height="32">
+        <span>识刻</span>
+      </a>
+
+      <nav class="nav__links" data-i18n-attr="aria-label:nav.mainAria" aria-label="主导航">
+        <a href="index.html" class="nav__link nav__link--active" data-i18n="nav.home">首页</a>
+        <a href="product.html" class="nav__link" data-i18n="nav.product">产品</a>
+        <a href="download.html" class="nav__link" data-i18n="nav.download">下载App</a>
+        <a href="about.html" class="nav__link" data-i18n="nav.about">关于我们</a>
+        <a href="help.html" class="nav__link" data-i18n="nav.help">帮助</a>
+        <a href="pricing.html" class="nav__link" data-i18n="nav.pricing">价格</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="nav__lang" id="langToggle" type="button" aria-label="Switch to English">ENG</button>
+        <a href="download.html" class="nav__cta">
+          <span data-i18n="nav.cta">下载App</span>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 2v8M8 10l3-3M8 10L5 7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3 12h10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </a>
+      </div>
+
+      <button class="nav__toggle" id="navToggle" data-i18n-attr="aria-label:nav.menuOpen" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="nav__mobile" id="navMobile" aria-hidden="true">
+    <a href="index.html" data-i18n="nav.home">首页</a>
+    <a href="product.html" data-i18n="nav.product">产品</a>
+    <a href="download.html" data-i18n="nav.download">下载App</a>
+    <a href="about.html" data-i18n="nav.about">关于我们</a>
+    <a href="help.html" data-i18n="nav.help">帮助</a>
+    <a href="pricing.html" data-i18n="nav.pricing">价格</a>
+    <button class="nav__mobile-lang" id="langToggleMobile" type="button">ENG</button>
+    <a href="download.html" class="nav__mobile-cta" data-i18n="nav.cta">下载App</a>
+  </div>
+
+  <main>
+
+    <section class="hero" id="hero">
+      <div class="hero__bg">
+        <img
+          src="images/hero-plants.jpg"
+          alt=""
+          class="hero__bg-img"
+          id="heroBg"
+        >
+        <div class="hero__bg-overlay"></div>
+        <div class="hero__grain"></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal" data-i18n="hero.eyebrow">识刻 · 情绪对话分析</p>
+        <h1 class="hero__title reveal reveal-delay-1">
+          <span data-i18n="hero.titleLine1">你的情绪，</span><br><em data-i18n="hero.titleLine2">不该自己扛</em>
+        </h1>
+        <p class="hero__subtitle reveal reveal-delay-2" data-i18n="hero.subtitle">
+          识刻帮你分析每一段对话，拆解你的自我与内耗
+        </p>
+        <div class="hero__actions reveal reveal-delay-3">
+          <a href="download.html" class="btn btn--primary">
+            <span data-i18n="hero.cta">免费下载App</span>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <span data-i18n="hero.scroll">向下探索</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <section class="features features--ambient" id="features">
+      <div class="container">
+        <div class="features__grid">
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <rect x="10" y="6" width="28" height="36" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="24" cy="36" r="2" fill="currentColor"/>
+                <path d="M16 14h16M16 20h12M16 26h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M30 10l4-2v6l-4-2" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="features.1.title">录下来就能分析</h3>
+            <p class="feature-card__text" data-i18n="features.1.text">上传聊天记录截图或录音，不用自己反复想</p>
+            <div class="feature-card__line"></div>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-1">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M24 8v4M24 36v4M8 24h4M36 24h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M13 13l3 3M32 32l3 3M35 13l-3 3M16 32l-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="features.2.title">认出那些让你不舒服的瞬间</h3>
+            <p class="feature-card__text" data-i18n="features.2.text">AI帮你找到人际关系中的潜在优势与劣势</p>
+            <div class="feature-card__line"></div>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-2">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <circle cx="18" cy="20" r="8" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="30" cy="20" r="8" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M12 38c2-6 8-10 18-10s16 4 18 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M22 14c0-2 2-4 4-4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="features.3.title">有个伙伴陪你复盘</h3>
+            <p class="feature-card__text" data-i18n="features.3.text">和识刻陪伴聊聊，它不会评判你</p>
+            <div class="feature-card__line"></div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section cta-section--photo">
+      <div class="cta-section__bg">
+        <img src="images/scene-tunnel.jpg" alt="">
+        <div class="cta-section__overlay"></div>
+      </div>
+      <div class="container cta-section__inner reveal">
+        <p class="cta-section__label" data-i18n="cta.label">准备好了吗</p>
+        <h2 class="cta-section__title">
+          <span data-i18n="cta.title1">让识刻陪你看清</span><br>
+          <span data-i18n="cta.title2">每一段对话背后的情绪</span>
+        </h2>
+        <a href="experience.html" class="btn btn--primary btn--large">
+          <span data-i18n="cta.button">What can 识刻 do</span>
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="mascot" id="mascot" role="button" tabindex="0" data-i18n-attr="aria-label:mascot.aria" aria-label="点击和识刻打招呼">
+    <div class="mascot__bubble" id="mascotBubble" aria-live="polite">
+      <span id="mascotBubbleText">嗨，我是识刻</span>
+      <div class="mascot__bubble-tail"></div>
+    </div>
+    <div class="mascot__figure">
+      <img src="images/bondly-idle.png" alt="" id="mascotFigure" width="96" height="120">
+    </div>
+    <div class="mascot__shadow"></div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand">识刻</span>
+      <p class="footer__copy" data-i18n="footer.copy">&copy; 2026 识刻. 你的对话，永远属于你自己。</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/welcome.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

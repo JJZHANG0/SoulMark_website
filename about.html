@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="about.meta.title">关于我们 — 识刻</title>
+  <meta name="description" data-i18n-attr="content:about.meta.description" content="了解识刻的故事与团队">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="js/themes.js"></script>
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/photos.css">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body class="page-about">
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" data-i18n-attr="aria-label:nav.logoAria" aria-label="识刻首页">
+        <img class="nav__logo-mark" src="images/bondly-idle.png" alt="" width="32" height="32">
+        <span>识刻</span>
+      </a>
+      <nav class="nav__links" data-i18n-attr="aria-label:nav.mainAria" aria-label="主导航">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">首页</a>
+        <a href="product.html" class="nav__link" data-i18n="nav.product">产品</a>
+        <a href="download.html" class="nav__link" data-i18n="nav.download">下载App</a>
+        <a href="about.html" class="nav__link" data-i18n="nav.about">关于我们</a>
+        <a href="help.html" class="nav__link" data-i18n="nav.help">帮助</a>
+        <a href="pricing.html" class="nav__link" data-i18n="nav.pricing">价格</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="nav__lang" id="langToggle" type="button" aria-label="Switch to English">ENG</button>
+        <a href="download.html" class="nav__cta">
+          <span data-i18n="nav.cta">下载App</span>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 2v8M8 10l3-3M8 10L5 7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3 12h10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </a>
+      </div>
+      <button class="nav__toggle" id="navToggle" data-i18n-attr="aria-label:nav.menuOpen" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="nav__mobile" id="navMobile" aria-hidden="true">
+    <a href="index.html" data-i18n="nav.home">首页</a>
+    <a href="product.html" data-i18n="nav.product">产品</a>
+    <a href="download.html" data-i18n="nav.download">下载App</a>
+    <a href="about.html" data-i18n="nav.about">关于我们</a>
+    <a href="help.html" data-i18n="nav.help">帮助</a>
+    <a href="pricing.html" data-i18n="nav.pricing">价格</a>
+    <button class="nav__mobile-lang" id="langToggleMobile" type="button">ENG</button>
+    <a href="download.html" class="nav__mobile-cta" data-i18n="nav.cta">下载App</a>
+  </div>
+
+  <main class="page-main">
+
+    <section class="page-hero page-hero--woman">
+      <div class="page-hero__bg">
+        <img src="images/about-woman.jpg" alt="">
+        <div class="page-hero__overlay page-hero__overlay--deep"></div>
+      </div>
+      <div class="container page-hero__content">
+        <div class="page-hero__row">
+          <div>
+            <p class="page-hero__eyebrow reveal" data-i18n="about.eyebrow">Our Story</p>
+            <h1 class="page-hero__title reveal reveal-delay-1" data-i18n="about.title">我们是谁</h1>
+            <p class="page-hero__subtitle reveal reveal-delay-2" data-i18n="about.subtitle">为什么做识刻，以及我们和你一样</p>
+          </div>
+          <div class="page-hero__action reveal reveal-delay-2">
+            <span class="about-guide-hint" id="aboutGuideHint" data-i18n="about.guide.hint" hidden>先点这里，认识我们</span>
+            <button type="button" class="btn btn--outline" id="teamDrawerOpen" data-i18n="about.teamBtn">Who We Are</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section section-sun-accent">
+      <div class="container">
+        <div class="story-block reveal">
+          <p data-i18n="about.story1">很多人有过这种感觉——和某个人聊完天，明明没吵架，但就是很累。说不上哪里不对，但胸口闷闷的。想找人说，怕对方觉得自己想太多。想写下来，也不知道从哪里写起。</p>
+          <p data-i18n="about.story2">我们也经历过这些。晚上躺在床上反复想「我是不是太敏感了」、「那句话到底是什么意思」。后来我们觉得，与其自己硬扛，不如做一个工具，帮自己把这些乱糟糟的想法理清楚。</p>
+          <p data-i18n="about.story3">识刻就是这么开始的。它不是一个高高在上的专家，它更像一个陪你一起复盘的朋友。你不必再一个人想太多。</p>
+        </div>
+
+        <div class="split-media reveal">
+          <blockquote class="split-media__caption" data-i18n="about.photo.caption">「有时候，你只需要一个安静的地方，把乱糟糟的想法理一理。」</blockquote>
+          <div class="split-media__image">
+            <div class="photo-frame">
+              <img src="images/scene-meadow.jpg" alt="">
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card reveal">
+          <div class="team-card__photo team-card__photo--real">
+            <img src="images/hero-plants.jpg" alt="">
+            <span>Amy P</span>
+          </div>
+          <div>
+            <h2 class="team-card__title" data-i18n="about.team.title">我们是谁</h2>
+            <p class="team-card__text" data-i18n="about.team.text">我们是一群在校中学生。我们不是专家，但识刻是我们最想给自己用的产品。我们相信，很多关系里的「累」，不是你不正常，而是对方的话术本身就有问题。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section page-section--alt">
+      <div class="container">
+        <p class="page-section__label reveal" data-i18n="about.reviews.label">用户评价</p>
+        <h2 class="page-section__title reveal" data-i18n="about.reviews.title">他们这样说</h2>
+
+        <div class="reviews-masonry reveal">
+          <blockquote class="review-bubble review-bubble--s7 review-bubble--lg review-bubble--tilt-l">
+            <p class="review-bubble__text" data-i18n="about.review1.text">「聊完架不再整晚反刍了，识刻帮我把那句话为什么刺痛我说清楚了。」</p>
+            <cite class="review-bubble__author" data-i18n="about.review1.author">— 小林，大学生</cite>
+          </blockquote>
+
+          <blockquote class="review-bubble review-bubble--s5 review-bubble--sm review-bubble--tilt-r">
+            <p class="review-bubble__text" data-i18n="about.review2.text">「模拟对话功能救了我，开会前先练一遍，心里踏实多了。」</p>
+            <cite class="review-bubble__author" data-i18n="about.review2.author">— Jason，产品经理</cite>
+          </blockquote>
+
+          <blockquote class="review-bubble review-bubble--s4 review-bubble--sm review-bubble--tilt-none">
+            <p class="review-bubble__text" data-i18n="about.review3.text">「不会评判你，这一点太重要了。」</p>
+            <cite class="review-bubble__author" data-i18n="about.review3.author">— 阿雯，17 岁</cite>
+          </blockquote>
+
+          <blockquote class="review-bubble review-bubble--s8 review-bubble--lg review-bubble--tilt-r">
+            <p class="review-bubble__text" data-i18n="about.review4.text">「关系图谱让我看清谁总在消耗我，开始把精力留给对的人。用久了真的会变轻松。」</p>
+            <cite class="review-bubble__author" data-i18n="about.review4.author">— Mei，设计师</cite>
+          </blockquote>
+
+          <blockquote class="review-bubble review-bubble--s5 review-bubble--sm review-bubble--tilt-l">
+            <p class="review-bubble__text" data-i18n="about.review5.text">「上传截图就能分析，不用自己反复琢磨到失眠。」</p>
+            <cite class="review-bubble__author" data-i18n="about.review5.author">— 小陈，留学生</cite>
+          </blockquote>
+
+          <blockquote class="review-bubble review-bubble--s6 review-bubble--tilt-none">
+            <p class="review-bubble__text" data-i18n="about.review6.text">「第一次用就被「话术识别」惊到了——原来那句「随便你」背后藏着这么多意思。」</p>
+            <cite class="review-bubble__author" data-i18n="about.review6.author">— 小周，高二</cite>
+          </blockquote>
+
+          <blockquote class="review-bubble review-bubble--s4 review-bubble--sm review-bubble--tilt-r">
+            <p class="review-bubble__text" data-i18n="about.review7.text">「爸妈终于理解我不是「想太多」。」</p>
+            <cite class="review-bubble__author" data-i18n="about.review7.author">— 小雨，16 岁</cite>
+          </blockquote>
+
+          <blockquote class="review-bubble review-bubble--s7 review-bubble--tilt-l">
+            <p class="review-bubble__text" data-i18n="about.review8.text">「超级大会员的情景模拟，帮我在辞职谈话前练了三遍，最后沟通出奇地顺利。」</p>
+            <cite class="review-bubble__author" data-i18n="about.review8.author">— 阿凯，职场新人</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="team-drawer" id="teamDrawer" aria-hidden="true">
+    <div class="team-drawer__overlay" id="teamDrawerOverlay"></div>
+    <aside class="team-drawer__panel" role="dialog" aria-labelledby="teamDrawerTitle">
+      <div class="team-drawer__header">
+        <h2 class="team-drawer__title" id="teamDrawerTitle" data-i18n="about.drawer.title">识刻团队</h2>
+        <button type="button" class="team-drawer__close" id="teamDrawerClose" data-i18n-attr="aria-label:about.drawer.close" aria-label="关闭">&times;</button>
+      </div>
+      <div class="team-drawer__list">
+        <article class="team-member">
+          <div class="team-member__avatar team-member__avatar--1">CD</div>
+          <div>
+            <p class="team-member__name">Chiro Deng</p>
+            <p class="team-member__role" data-i18n="about.team.chiro.role">CEO · 指挥者 · 高中生</p>
+            <p class="team-member__bio" data-i18n="about.team.chiro.bio">把零散的想法串成方向的人。Chiro 负责整体战略与产品节奏，相信好的工具应该像朋友一样陪在用户身边，而不是高高在上地评判。</p>
+          </div>
+        </article>
+        <article class="team-member">
+          <div class="team-member__avatar team-member__avatar--2">AK</div>
+          <div>
+            <p class="team-member__name">Amy Kong</p>
+            <p class="team-member__role" data-i18n="about.team.amy.role">网站建造者 · 商业指导 · 高中生</p>
+            <p class="team-member__bio" data-i18n="about.team.amy.bio">从界面到体验，Amy 把识刻的温度写进每一页。她同时负责商业方向，让产品既好看也好用、能持续陪伴更多人。</p>
+          </div>
+        </article>
+        <article class="team-member">
+          <div class="team-member__avatar team-member__avatar--3">OH</div>
+          <div>
+            <p class="team-member__name">Oscar Huang</p>
+            <p class="team-member__role" data-i18n="about.team.oscar.role">后端开发者 · 初中生</p>
+            <p class="team-member__bio" data-i18n="about.team.oscar.bio">年纪虽小，但对代码极其认真。Oscar 搭建识刻的数据与服务骨架，让每一次分析都稳定、安全、快速响应。</p>
+          </div>
+        </article>
+        <article class="team-member">
+          <div class="team-member__avatar team-member__avatar--4">JY</div>
+          <div>
+            <p class="team-member__name">James Yang</p>
+            <p class="team-member__role" data-i18n="about.team.james.role">AI 数据调试者 · 高中生</p>
+            <p class="team-member__bio" data-i18n="about.team.james.bio">James 和模型「较劲」到深夜是常态。他负责让 AI 真正听懂对话里的情绪与潜台词，输出既准确又温柔的反馈。</p>
+          </div>
+        </article>
+        <article class="team-member">
+          <div class="team-member__avatar team-member__avatar--5">EX</div>
+          <div>
+            <p class="team-member__name">Elodie Xie</p>
+            <p class="team-member__role" data-i18n="about.team.elodie.role">商业管理 · 高中生</p>
+            <p class="team-member__bio" data-i18n="about.team.elodie.bio">Elodie 把用户声音翻译成可执行的计划。她关注会员体验与周边生态，让识刻不只是一个 App，而是一种被理解的生活方式。</p>
+          </div>
+        </article>
+        <article class="team-member">
+          <div class="team-member__avatar team-member__avatar--6">JZ</div>
+          <div>
+            <p class="team-member__name">JJ Zhang</p>
+            <p class="team-member__role" data-i18n="about.team.jj.role">指导老师 · 技术支持</p>
+            <p class="team-member__bio" data-i18n="about.team.jj.bio">在关键节点为团队把关技术与方向。JJ 老师鼓励我们大胆试错、认真交付，是识刻背后最稳的那根支柱。</p>
+          </div>
+        </article>
+        <article class="team-member">
+          <div class="team-member__avatar team-member__avatar--7">IC</div>
+          <div>
+            <p class="team-member__name">Ivy Cheng</p>
+            <p class="team-member__role" data-i18n="about.team.ivy.role">运营老师 · 商业指导</p>
+            <p class="team-member__bio" data-i18n="about.team.ivy.bio">Ivy 帮助团队把产品故事讲给更多人听。从运营节奏到商业策略，她让识刻被看见、被信任、被需要。</p>
+          </div>
+        </article>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand">识刻</span>
+      <p class="footer__copy" data-i18n="footer.copy">&copy; 2026 识刻. 你的对话，永远属于你自己。</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/about-guide.js"></script>
+  <script src="js/welcome.js"></script>
+</body>
+</html>

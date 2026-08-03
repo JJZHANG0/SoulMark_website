@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="dlSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF8ED"/>
+      <stop offset="50%" stop-color="#FFE8C4"/>
+      <stop offset="100%" stop-color="#FFD89A"/>
+    </linearGradient>
+    <radialGradient id="dlSun" cx="85%" cy="25%" r="40%">
+      <stop offset="0%" stop-color="#FFF3D0" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFD89A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="400" fill="url(#dlSky)"/>
+  <rect width="1440" height="400" fill="url(#dlSun)"/>
+  <circle cx="1220" cy="90" r="55" fill="#FFE4A8" opacity="0.7"/>
+  <circle cx="1220" cy="90" r="35" fill="#FFD070" opacity="0.85"/>
+  <g opacity="0.15" stroke="#C4A060" stroke-width="1.5">
+    <line x1="1220" y1="20" x2="1220" y2="0"/><line x1="1220" y1="160" x2="1220" y2="180"/>
+    <line x1="1140" y1="90" x2="1120" y2="90"/><line x1="1300" y1="90" x2="1320" y2="90"/>
+  </g>
+  <linearGradient id="dlFade" x1="0%" y1="0%" x2="55%" y2="0%">
+    <stop offset="0%" stop-color="#FAF7F2" stop-opacity="0.95"/>
+    <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0"/>
+  </linearGradient>
+  <rect width="1440" height="400" fill="url(#dlFade)"/>
+</svg>

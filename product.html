@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="product.meta.title">周边好物 — 识刻</title>
+  <meta name="description" data-i18n-attr="content:product.meta.description" content="识刻联名周边：钥匙扣、T恤、雨伞等">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="js/themes.js"></script>
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/photos.css">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" data-i18n-attr="aria-label:nav.logoAria" aria-label="识刻首页">
+        <img class="nav__logo-mark" src="images/bondly-idle.png" alt="" width="32" height="32">
+        <span>识刻</span>
+      </a>
+      <nav class="nav__links" data-i18n-attr="aria-label:nav.mainAria" aria-label="主导航">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">首页</a>
+        <a href="product.html" class="nav__link" data-i18n="nav.product">产品</a>
+        <a href="download.html" class="nav__link" data-i18n="nav.download">下载App</a>
+        <a href="about.html" class="nav__link" data-i18n="nav.about">关于我们</a>
+        <a href="help.html" class="nav__link" data-i18n="nav.help">帮助</a>
+        <a href="pricing.html" class="nav__link" data-i18n="nav.pricing">价格</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="nav__lang" id="langToggle" type="button" aria-label="Switch to English">ENG</button>
+        <a href="download.html" class="nav__cta">
+          <span data-i18n="nav.cta">下载App</span>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 2v8M8 10l3-3M8 10L5 7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3 12h10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </a>
+      </div>
+      <button class="nav__toggle" id="navToggle" data-i18n-attr="aria-label:nav.menuOpen" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="nav__mobile" id="navMobile" aria-hidden="true">
+    <a href="index.html" data-i18n="nav.home">首页</a>
+    <a href="product.html" data-i18n="nav.product">产品</a>
+    <a href="download.html" data-i18n="nav.download">下载App</a>
+    <a href="about.html" data-i18n="nav.about">关于我们</a>
+    <a href="help.html" data-i18n="nav.help">帮助</a>
+    <a href="pricing.html" data-i18n="nav.pricing">价格</a>
+    <button class="nav__mobile-lang" id="langToggleMobile" type="button">ENG</button>
+    <a href="download.html" class="nav__mobile-cta" data-i18n="nav.cta">下载App</a>
+  </div>
+
+  <main class="page-main">
+
+    <section class="page-hero page-hero--compact page-hero--plants">
+      <div class="page-hero__bg">
+        <img src="images/hero-plants.jpg" alt="">
+        <div class="page-hero__overlay"></div>
+      </div>
+      <div class="container page-hero__content">
+        <p class="page-hero__eyebrow reveal" data-i18n="product.eyebrow">识刻 Shop</p>
+        <h1 class="page-hero__title reveal reveal-delay-1" data-i18n="product.title">小识刻，想多陪陪你</h1>
+        <p class="page-hero__subtitle reveal reveal-delay-2" data-i18n="product.subtitle">联名周边与实用小物，把陪伴感带到日常里</p>
+      </div>
+    </section>
+
+    <section class="page-section section-sun-accent">
+      <div class="container">
+        <div class="shop-toolbar reveal">
+          <p class="shop-toolbar__count" data-i18n="product.count">6 件精选周边</p>
+          <a href="download.html" class="btn btn--outline" data-i18n="product.appLink">了解识刻 App →</a>
+        </div>
+
+        <div class="shop-grid">
+
+          <article class="shop-card reveal">
+            <div class="shop-card__image">
+              <img src="images/products/keychain.png" alt="" width="400" height="400">
+            </div>
+            <div class="shop-card__body">
+              <h2 class="shop-card__title" data-i18n="product.keychain.title">识刻联名钥匙扣</h2>
+              <p class="shop-card__stars">★★★★★</p>
+              <p class="shop-card__price">¥39</p>
+              <p class="shop-card__price-note" data-i18n="product.shipping">满 ¥99 包邮</p>
+              <button type="button" class="btn btn--primary shop-card__buy" data-buy="keychain" data-i18n="product.buy">立即购买</button>
+            </div>
+          </article>
+
+          <article class="shop-card reveal reveal-delay-1">
+            <div class="shop-card__image">
+              <img src="images/products/tshirt.png" alt="" width="400" height="400">
+            </div>
+            <div class="shop-card__body">
+              <h2 class="shop-card__title" data-i18n="product.tshirt.title">识刻纯棉 T 恤</h2>
+              <p class="shop-card__stars">★★★★☆</p>
+              <p class="shop-card__price">¥89</p>
+              <p class="shop-card__price-note" data-i18n="product.shipping">满 ¥99 包邮</p>
+              <button type="button" class="btn btn--primary shop-card__buy" data-buy="tshirt" data-i18n="product.buy">立即购买</button>
+            </div>
+          </article>
+
+          <article class="shop-card reveal">
+            <div class="shop-card__image">
+              <img src="images/products/umbrella.png" alt="" width="400" height="400">
+            </div>
+            <div class="shop-card__body">
+              <h2 class="shop-card__title" data-i18n="product.umbrella.title">识刻遮阳雨伞</h2>
+              <p class="shop-card__stars">★★★★★</p>
+              <p class="shop-card__price">¥79</p>
+              <p class="shop-card__price-note" data-i18n="product.shipping">满 ¥99 包邮</p>
+              <button type="button" class="btn btn--primary shop-card__buy" data-buy="umbrella" data-i18n="product.buy">立即购买</button>
+            </div>
+          </article>
+
+          <article class="shop-card reveal reveal-delay-1">
+            <div class="shop-card__image">
+              <img src="images/products/stickers.png" alt="" width="400" height="400">
+            </div>
+            <div class="shop-card__body">
+              <h2 class="shop-card__title" data-i18n="product.stickers.title">火柴人贴纸套装</h2>
+              <p class="shop-card__stars">★★★★★</p>
+              <p class="shop-card__price">¥25</p>
+              <p class="shop-card__price-note" data-i18n="product.shipping">满 ¥99 包邮</p>
+              <button type="button" class="btn btn--primary shop-card__buy" data-buy="stickers" data-i18n="product.buy">立即购买</button>
+            </div>
+          </article>
+
+          <article class="shop-card reveal">
+            <div class="shop-card__image">
+              <img src="images/products/case.png" alt="" width="400" height="400">
+            </div>
+            <div class="shop-card__body">
+              <h2 class="shop-card__title" data-i18n="product.case.title">识刻手机壳</h2>
+              <p class="shop-card__stars">★★★★☆</p>
+              <p class="shop-card__price">¥49</p>
+              <p class="shop-card__price-note" data-i18n="product.shipping">满 ¥99 包邮</p>
+              <button type="button" class="btn btn--primary shop-card__buy" data-buy="case" data-i18n="product.buy">立即购买</button>
+            </div>
+          </article>
+
+          <article class="shop-card reveal reveal-delay-1">
+            <div class="shop-card__image">
+              <img src="images/products/tote.png" alt="" width="400" height="400">
+            </div>
+            <div class="shop-card__body">
+              <h2 class="shop-card__title" data-i18n="product.tote.title">识刻帆布托特包</h2>
+              <p class="shop-card__stars">★★★★★</p>
+              <p class="shop-card__price">¥69</p>
+              <p class="shop-card__price-note" data-i18n="product.shipping">满 ¥99 包邮</p>
+              <button type="button" class="btn btn--primary shop-card__buy" data-buy="tote" data-i18n="product.buy">立即购买</button>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="shop-banner reveal">
+          <div>
+            <p class="shop-banner__title" data-i18n="product.vipBanner.title">升级超级大会员</p>
+            <p class="shop-banner__text" data-i18n="product.vipBanner.text">无限复盘、情景模拟、深度分析——App 内全部解锁</p>
+          </div>
+          <a href="checkout.html?type=vip&plan=monthly&price=19" class="btn btn--primary" data-i18n="product.vipBanner.cta">去充值会员</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="buy-modal" id="buyModal" aria-hidden="true">
+    <div class="buy-modal__overlay" data-buy-close></div>
+    <div class="buy-modal__panel" role="dialog" aria-modal="true" aria-labelledby="buyModalTitle">
+      <button type="button" class="buy-modal__close" data-buy-close data-i18n-attr="aria-label:product.modal.close" aria-label="关闭">&times;</button>
+
+      <div id="buyModalStepForm">
+        <div class="buy-modal__hero">
+          <img id="buyModalImage" src="" alt="">
+        </div>
+        <div class="buy-modal__body">
+          <h2 class="buy-modal__title" id="buyModalTitle"></h2>
+          <p class="buy-modal__price" id="buyModalPrice"></p>
+
+          <div class="buy-modal__field" id="buyModalOptions" hidden>
+            <p class="buy-modal__label" id="buyModalOptionsLabel" data-i18n="product.modal.color">选择颜色</p>
+            <div class="buy-modal__options" id="buyModalOptionsList"></div>
+          </div>
+
+          <div class="buy-modal__field">
+            <label class="buy-modal__label" for="buyModalAddress" data-i18n="product.modal.address">收货地址</label>
+            <textarea id="buyModalAddress" rows="3" data-i18n-attr="placeholder:product.modal.addressPlaceholder" placeholder="省市区 + 详细地址 + 收件人 + 手机号"></textarea>
+          </div>
+
+          <p class="buy-modal__error" id="buyModalError" hidden></p>
+          <button type="button" class="btn btn--primary buy-modal__submit" id="buyModalNext" data-i18n="product.modal.next">确认下单</button>
+        </div>
+      </div>
+
+      <div id="buyModalStepPay" class="buy-modal__pay" hidden>
+        <p class="buy-modal__pay-title" data-i18n="product.modal.payTitle">扫码支付</p>
+        <p class="buy-modal__pay-hint" data-i18n="product.modal.payHint">请使用微信扫描收款码完成支付</p>
+        <img class="buy-modal__qr" src="images/products/payment-qr.png" alt="微信支付收款码" width="280" height="400">
+        <button type="button" class="btn btn--primary buy-modal__submit" id="buyModalDone" data-i18n="product.modal.done">完成</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand">识刻</span>
+      <p class="footer__copy" data-i18n="footer.copy">&copy; 2026 识刻. 你的对话，永远属于你自己。</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

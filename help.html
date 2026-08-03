@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="help.meta.title">帮助 — 识刻</title>
+  <meta name="description" data-i18n-attr="content:help.meta.description" content="识刻常见问题与意见反馈">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="js/themes.js"></script>
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/photos.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" data-i18n-attr="aria-label:nav.logoAria" aria-label="识刻首页">
+        <img class="nav__logo-mark" src="images/bondly-idle.png" alt="" width="32" height="32">
+        <span>识刻</span>
+      </a>
+      <nav class="nav__links" data-i18n-attr="aria-label:nav.mainAria" aria-label="主导航">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">首页</a>
+        <a href="product.html" class="nav__link" data-i18n="nav.product">产品</a>
+        <a href="download.html" class="nav__link" data-i18n="nav.download">下载App</a>
+        <a href="about.html" class="nav__link" data-i18n="nav.about">关于我们</a>
+        <a href="help.html" class="nav__link" data-i18n="nav.help">帮助</a>
+        <a href="pricing.html" class="nav__link" data-i18n="nav.pricing">价格</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="nav__lang" id="langToggle" type="button" aria-label="Switch to English">ENG</button>
+        <a href="download.html" class="nav__cta">
+          <span data-i18n="nav.cta">下载App</span>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 2v8M8 10l3-3M8 10L5 7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3 12h10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </a>
+      </div>
+      <button class="nav__toggle" id="navToggle" data-i18n-attr="aria-label:nav.menuOpen" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="nav__mobile" id="navMobile" aria-hidden="true">
+    <a href="index.html" data-i18n="nav.home">首页</a>
+    <a href="product.html" data-i18n="nav.product">产品</a>
+    <a href="download.html" data-i18n="nav.download">下载App</a>
+    <a href="about.html" data-i18n="nav.about">关于我们</a>
+    <a href="help.html" data-i18n="nav.help">帮助</a>
+    <a href="pricing.html" data-i18n="nav.pricing">价格</a>
+    <button class="nav__mobile-lang" id="langToggleMobile" type="button">ENG</button>
+    <a href="download.html" class="nav__mobile-cta" data-i18n="nav.cta">下载App</a>
+  </div>
+
+  <main class="page-main">
+
+    <section class="page-hero page-hero--compact page-hero--meadow">
+      <div class="page-hero__bg">
+        <img src="images/scene-meadow.jpg" alt="">
+        <div class="page-hero__overlay"></div>
+      </div>
+      <div class="container page-hero__content">
+        <p class="page-hero__eyebrow reveal" data-i18n="help.eyebrow">Help Center</p>
+        <h1 class="page-hero__title reveal reveal-delay-1" data-i18n="help.title">常见问题</h1>
+        <p class="page-hero__subtitle reveal reveal-delay-2" data-i18n="help.subtitle">你想知道的，都在这里</p>
+      </div>
+    </section>
+
+    <section class="page-section section-sun-accent">
+      <div class="container">
+        <div class="help-photo-accent reveal" aria-hidden="true">
+          <img src="images/hero-plants.jpg" alt="">
+        </div>
+        <div class="faq-list">
+
+          <article class="faq-item reveal">
+            <button class="faq-item__question" aria-expanded="false">
+              <span data-i18n="help.q1">要下载什么东西才能用？</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__answer">
+              <div class="faq-item__answer-inner" data-i18n="help.a1">只用下载识刻的 App 就行，不用买手环，也不用连别的设备。手机上就能完成所有分析。</div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal reveal-delay-1">
+            <button class="faq-item__question" aria-expanded="false">
+              <span data-i18n="help.q2">上传聊天记录安全吗？</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__answer">
+              <div class="faq-item__answer-inner" data-i18n="help.a2">所有分析都可以在手机上完成，你也可以选择不让数据上传到云端。任何时候都可以删除你的记录。你的对话，永远是你自己的。</div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal reveal-delay-1">
+            <button class="faq-item__question" aria-expanded="false">
+              <span data-i18n="help.q3">我能匿名用吗？</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__answer">
+              <div class="faq-item__answer-inner" data-i18n="help.a3">可以。你可以不绑定真实信息，随便起个昵称就行。</div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button class="faq-item__question" aria-expanded="false">
+              <span data-i18n="help.q4">这个能代替心理咨询吗？</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__answer">
+              <div class="faq-item__answer-inner" data-i18n="help.a4">不能。识刻是做关系分析和对话复盘的，不是用来治病的。如果你觉得自己需要专业帮助，我们会给你推荐正规的心理咨询渠道。</div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button class="faq-item__question" aria-expanded="false">
+              <span data-i18n="help.q5">普通会员和超级大会员有什么区别？</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__answer">
+              <div class="faq-item__answer-inner" data-i18n="help.a5">普通会员可以上传对话看基础分析，每个月可以免费复盘 3 次。超级大会员可以无限次复盘、玩情景模拟、做性格分析、拿到基于你性格的个性化建议。详见价格页。</div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button class="faq-item__question" aria-expanded="false">
+              <span data-i18n="help.q6">怎么取消订阅？</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__answer">
+              <div class="faq-item__answer-inner" data-i18n="help.a6">在 App Store 或者支付宝/微信的支付设置里直接取消就行。取消之后，会员还能一直用到到期的那天。</div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="contact-block reveal">
+          <h2 class="contact-block__title" data-i18n="help.contact.title">意见反馈</h2>
+          <p class="contact-block__text" data-i18n="help.contact.text">还有什么想问的？发邮件给我们，我们会手动回复你。</p>
+          <a href="mailto:help@soulmark.com" class="contact-block__email">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            help@soulmark.com
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand">识刻</span>
+      <p class="footer__copy" data-i18n="footer.copy">&copy; 2026 识刻. 你的对话，永远属于你自己。</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/welcome.js"></script>
+</body>
+</html>

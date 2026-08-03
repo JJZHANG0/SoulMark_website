@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="hpSky" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FAF7F2"/>
+      <stop offset="50%" stop-color="#FFF0D8"/>
+      <stop offset="100%" stop-color="#FFE4B8"/>
+    </linearGradient>
+    <radialGradient id="hpSun" cx="90%" cy="40%" r="35%">
+      <stop offset="0%" stop-color="#FFF8E8"/>
+      <stop offset="100%" stop-color="#FFE4B8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="400" fill="url(#hpSky)"/>
+  <rect width="1440" height="400" fill="url(#hpSun)"/>
+  <circle cx="1280" cy="100" r="45" fill="#FFD890" opacity="0.5"/>
+  <rect x="0" y="0" width="820" height="400" fill="#FAF7F2" opacity="0.92"/>
+</svg>
