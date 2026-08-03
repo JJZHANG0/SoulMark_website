@@ -257,6 +257,11 @@
     el.addEventListener('click', closeMemberBio);
   });
 
+  // Tap dimmed area left of the bio (outside panel) to close
+  memberBio?.addEventListener('click', (e) => {
+    if (e.target === memberBio) closeMemberBio();
+  });
+
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;
     if (memberBio?.classList.contains('is-open')) {

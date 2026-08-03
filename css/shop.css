@@ -340,7 +340,7 @@
 .team-drawer {
   position: fixed;
   inset: 0;
-  z-index: 1500;
+  z-index: 1600;
   pointer-events: none;
   visibility: hidden;
 }
@@ -356,6 +356,7 @@
   background: var(--overlay-modal);
   opacity: 0;
   transition: opacity 0.4s var(--transition);
+  z-index: 1;
 }
 
 .team-drawer.is-open .team-drawer__overlay {
@@ -363,10 +364,11 @@
 }
 
 .team-drawer__panel {
+  --team-drawer-width: min(480px, 100vw);
   position: absolute;
   top: 0;
   right: 0;
-  width: min(480px, 100vw);
+  width: var(--team-drawer-width);
   height: 100%;
   background: var(--color-surface);
   box-shadow: -8px 0 40px rgba(var(--rgb-theme), 0.12);
@@ -375,6 +377,7 @@
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  z-index: 3;
 }
 
 .team-drawer.is-open .team-drawer__panel {
@@ -514,11 +517,11 @@
   letter-spacing: 0.04em;
 }
 
-/* Member bio — side slide panel */
+/* Member bio — slides left out from behind the photo column */
 .member-bio {
-  position: fixed;
+  position: absolute;
   inset: 0;
-  z-index: 1700;
+  z-index: 2;
   pointer-events: none;
   visibility: hidden;
 }
@@ -528,31 +531,23 @@
   visibility: visible;
 }
 
-.member-bio__overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(30, 24, 18, 0.42);
-  opacity: 0;
-  transition: opacity 0.4s var(--transition);
-}
-
-.member-bio.is-open .member-bio__overlay {
-  opacity: 1;
-}
-
 .member-bio__panel {
+  --team-drawer-width: min(480px, 100vw);
   position: absolute;
   top: 0;
-  right: 0;
-  width: min(420px, 100vw);
+  right: var(--team-drawer-width);
+  width: min(400px, calc(100vw - var(--team-drawer-width)));
+  max-width: 400px;
   height: 100%;
   background: var(--color-surface);
-  box-shadow: -12px 0 48px rgba(0, 0, 0, 0.16);
+  box-shadow: -12px 0 40px rgba(0, 0, 0, 0.12);
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  transform: translateX(105%);
-  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  /* tucked under the team list (behind photos), then slides left into view */
+  transform: translateX(100%);
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: auto;
 }
 
 .member-bio.is-open .member-bio__panel {
@@ -658,9 +653,19 @@
   transform: translateX(0);
 }
 
+@media (max-width: 720px) {
+  .member-bio__panel {
+    --team-drawer-width: 46vw;
+    right: var(--team-drawer-width);
+    width: min(54vw, 340px);
+    max-width: none;
+  }
+}
+
 @media (max-width: 480px) {
   .team-drawer__panel {
     width: 100vw;
+    --team-drawer-width: 100vw;
   }
 
   .team-member {
@@ -671,14 +676,200 @@
     min-height: 148px;
   }
 
+  /* Rise above the full-width drawer; emerge from photo side toward the left */
   .member-bio__panel {
-    width: 100vw;
+    right: auto;
+    left: 0;
+    width: min(90vw, 360px);
+    max-width: none;
+    z-index: 4;
+    transform: translateX(42%);
+    opacity: 0;
+    box-shadow: 8px 0 36px rgba(0, 0, 0, 0.14);
+  }
+
+  .member-bio.is-open .member-bio__panel {
+    transform: translateX(0);
+    opacity: 1;
   }
 
   .member-bio__media {
     flex-basis: 36%;
     min-height: 180px;
   }
+}
+
+/* VIP subscribe modal */
+.vip-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.vip-modal.is-open {
+  pointer-events: auto;
+  visibility: visible;
+}
+
+.vip-modal__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(30, 24, 18, 0.45);
+  opacity: 0;
+  transition: opacity 0.35s var(--transition);
+}
+
+.vip-modal.is-open .vip-modal__overlay {
+  opacity: 1;
+}
+
+.vip-modal__panel {
+  position: relative;
+  z-index: 1;
+  width: min(400px, 100%);
+  max-height: min(90vh, 680px);
+  overflow-y: auto;
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+  padding: 32px 28px 28px;
+  transform: translateY(14px) scale(0.98);
+  opacity: 0;
+  transition: transform 0.35s var(--transition), opacity 0.35s var(--transition);
+}
+
+.vip-modal.is-open .vip-modal__panel {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+.vip-modal__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  color: var(--color-text-muted);
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vip-modal__close:hover {
+  background: var(--color-brown-50);
+}
+
+.vip-modal__title {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  color: var(--color-brown-900);
+  margin-bottom: 20px;
+}
+
+.vip-modal__field {
+  margin-bottom: 16px;
+}
+
+.vip-modal__field label {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--color-brown-700);
+  margin-bottom: 6px;
+}
+
+.vip-modal__field input {
+  width: 100%;
+  padding: 12px 14px;
+  font: inherit;
+  font-size: 0.9375rem;
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-warm);
+  color: var(--color-text);
+}
+
+.vip-modal__field input:focus {
+  outline: none;
+  border-color: var(--color-brown-500);
+  box-shadow: 0 0 0 3px var(--border-subtle);
+}
+
+.vip-modal__error {
+  font-size: 0.8125rem;
+  color: #b33a3a;
+  margin-bottom: 12px;
+}
+
+.vip-modal__submit {
+  width: 100%;
+  justify-content: center;
+  margin-top: 4px;
+}
+
+.vip-modal__pay,
+.vip-modal__success {
+  text-align: center;
+}
+
+.vip-modal__pay-title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--color-brown-900);
+  margin-bottom: 6px;
+}
+
+.vip-modal__pay-hint {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin-bottom: 18px;
+}
+
+.vip-modal__qr {
+  display: block;
+  width: min(240px, 100%);
+  height: auto;
+  margin: 0 auto 20px;
+  border-radius: 12px;
+  box-shadow: var(--shadow-soft);
+}
+
+.vip-modal__success-icon {
+  width: 56px;
+  height: 56px;
+  margin: 8px auto 16px;
+  border-radius: 50%;
+  background: var(--color-brown-50);
+  color: var(--color-brown-800);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+}
+
+.vip-modal__success-text {
+  font-size: 0.9375rem;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.pricing-card__yearly-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-decoration: underline;
+  cursor: pointer;
 }
 
 /* ── Reviews masonry ── */

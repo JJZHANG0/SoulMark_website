@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="css/pages.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/photos.css">
+  <link rel="stylesheet" href="css/shop.css">
 </head>
 <body>
 
@@ -103,11 +104,11 @@
               <li data-i18n="pricing.pro.f4">人格自测，基于性格的个性化建议</li>
               <li data-i18n="pricing.pro.f5">导出分析报告</li>
             </ul>
-            <a href="checkout.html?type=vip&plan=monthly&price=19" class="btn btn--primary">
+            <button type="button" class="btn btn--primary" data-vip-open data-vip-plan="monthly">
               <span data-i18n="pricing.pro.cta">升级到超级大会员</span>
-            </a>
+            </button>
             <p class="pricing-card__yearly-link reveal">
-              <a href="checkout.html?type=vip&plan=yearly&price=149" data-i18n="pricing.pro.yearlyCta">按年付 ¥149 →</a>
+              <button type="button" class="pricing-card__yearly-btn" data-vip-open data-vip-plan="yearly" data-i18n="pricing.pro.yearlyCta">按年付 ¥149 →</button>
             </p>
           </article>
 
@@ -127,6 +128,7 @@
 
   <script src="js/i18n.js"></script>
   <script src="js/site.js"></script>
+  <script src="js/vip.js"></script>
   <script src="js/welcome.js"></script>
 </body>
 </html>

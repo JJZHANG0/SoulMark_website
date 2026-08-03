@@ -164,6 +164,20 @@
 
   <div class="team-drawer" id="teamDrawer" aria-hidden="true">
     <div class="team-drawer__overlay" id="teamDrawerOverlay"></div>
+    <div class="member-bio" id="memberBio" aria-hidden="true">
+      <aside class="member-bio__panel" role="dialog" aria-modal="true" aria-labelledby="memberBioName">
+        <button type="button" class="member-bio__close" data-bio-close data-i18n-attr="aria-label:about.member.closeBio" aria-label="关闭介绍">&times;</button>
+        <div class="member-bio__media">
+          <img class="member-bio__photo" id="memberBioPhoto" src="" alt="">
+        </div>
+        <div class="member-bio__content">
+          <p class="member-bio__eyebrow" data-i18n="about.drawer.title">识刻团队</p>
+          <h3 class="member-bio__name" id="memberBioName"></h3>
+          <p class="member-bio__role" id="memberBioRole"></p>
+          <p class="member-bio__text" id="memberBioText"></p>
+        </div>
+      </aside>
+    </div>
     <aside class="team-drawer__panel" role="dialog" aria-labelledby="teamDrawerTitle">
       <div class="team-drawer__header">
         <h2 class="team-drawer__title" id="teamDrawerTitle" data-i18n="about.drawer.title">识刻团队</h2>
@@ -226,22 +240,6 @@
             <p class="team-member__name"><span>James</span><span>Yang</span></p>
           </div>
         </article>
-      </div>
-    </aside>
-  </div>
-
-  <div class="member-bio" id="memberBio" aria-hidden="true">
-    <div class="member-bio__overlay" data-bio-close></div>
-    <aside class="member-bio__panel" role="dialog" aria-modal="true" aria-labelledby="memberBioName">
-      <button type="button" class="member-bio__close" data-bio-close data-i18n-attr="aria-label:about.member.closeBio" aria-label="关闭介绍">&times;</button>
-      <div class="member-bio__media">
-        <img class="member-bio__photo" id="memberBioPhoto" src="" alt="">
-      </div>
-      <div class="member-bio__content">
-        <p class="member-bio__eyebrow" data-i18n="about.drawer.title">识刻团队</p>
-        <h3 class="member-bio__name" id="memberBioName"></h3>
-        <p class="member-bio__role" id="memberBioRole"></p>
-        <p class="member-bio__text" id="memberBioText"></p>
       </div>
     </aside>
   </div>
