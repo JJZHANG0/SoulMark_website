@@ -182,6 +182,7 @@
 
   function closeTeamDrawer() {
     if (!teamDrawer) return;
+    closeMemberBio();
     teamDrawer.classList.remove('is-open');
     teamDrawer.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
@@ -191,9 +192,87 @@
   teamOpen?.addEventListener('click', openTeamDrawer);
   teamClose?.addEventListener('click', closeTeamDrawer);
   teamOverlay?.addEventListener('click', closeTeamDrawer);
+
+  const memberBio = document.getElementById('memberBio');
+  const memberBiosTpl = document.getElementById('memberBios');
+  const bioPhoto = document.getElementById('memberBioPhoto');
+  const bioName = document.getElementById('memberBioName');
+  const bioRole = document.getElementById('memberBioRole');
+  const bioText = document.getElementById('memberBioText');
+  let currentMemberId = null;
+
+  function t(key) {
+    return window.SoulmarkI18n ? window.SoulmarkI18n.t(key) : key;
+  }
+
+  function getMemberData(id) {
+    const node = memberBiosTpl?.content?.querySelector(`[data-id="${id}"]`);
+    if (!node) return null;
+    return {
+      id,
+      name: node.dataset.name,
+      photo: node.dataset.photo,
+      roleKey: node.dataset.roleKey,
+      bioKey: node.dataset.bioKey
+    };
+  }
+
+  function openMemberBio(id) {
+    const data = getMemberData(id);
+    if (!data || !memberBio) return;
+
+    const switching = memberBio.classList.contains('is-open') && currentMemberId !== id;
+    if (switching) {
+      memberBio.classList.remove('is-open');
+      // Force reflow so the next open restarts the slide animation
+      void memberBio.offsetWidth;
+    }
+
+    currentMemberId = id;
+    bioPhoto.src = data.photo;
+    bioPhoto.alt = data.name;
+    bioName.textContent = data.name;
+    bioRole.textContent = t(data.roleKey);
+    bioText.textContent = t(data.bioKey);
+
+    requestAnimationFrame(() => {
+      memberBio.classList.add('is-open');
+      memberBio.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    });
+  }
+
+  function closeMemberBio() {
+    if (!memberBio?.classList.contains('is-open')) return;
+    memberBio.classList.remove('is-open');
+    memberBio.setAttribute('aria-hidden', 'true');
+    currentMemberId = null;
+  }
+
+  document.querySelectorAll('[data-member-open]').forEach((btn) => {
+    btn.addEventListener('click', () => openMemberBio(btn.getAttribute('data-member-open')));
+  });
+
+  memberBio?.querySelectorAll('[data-bio-close]').forEach((el) => {
+    el.addEventListener('click', closeMemberBio);
+  });
+
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && teamDrawer?.classList.contains('is-open')) {
+    if (e.key !== 'Escape') return;
+    if (memberBio?.classList.contains('is-open')) {
+      closeMemberBio();
+      return;
+    }
+    if (teamDrawer?.classList.contains('is-open')) {
       closeTeamDrawer();
     }
+  });
+
+  document.addEventListener('soulmark:langchange', () => {
+    if (!currentMemberId) return;
+    const data = getMemberData(currentMemberId);
+    if (!data) return;
+    bioRole.textContent = t(data.roleKey);
+    bioText.textContent = t(data.bioKey);
   });
 })();

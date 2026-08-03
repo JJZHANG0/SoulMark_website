@@ -74,8 +74,8 @@
             <p class="page-hero__subtitle reveal reveal-delay-2" data-i18n="about.subtitle">为什么做识刻，以及我们和你一样</p>
           </div>
           <div class="page-hero__action reveal reveal-delay-2">
-            <span class="about-guide-hint" id="aboutGuideHint" data-i18n="about.guide.hint" hidden>先点这里，认识我们</span>
-            <button type="button" class="btn btn--outline" id="teamDrawerOpen" data-i18n="about.teamBtn">Who We Are</button>
+            <span class="about-guide-hint" id="aboutGuideHint" data-i18n="about.guide.hint" hidden>先点这里，认识团队</span>
+            <button type="button" class="btn btn--outline" id="teamDrawerOpen" data-i18n="about.teamBtn">Meet the Team</button>
           </div>
         </div>
       </div>
@@ -170,65 +170,91 @@
         <button type="button" class="team-drawer__close" id="teamDrawerClose" data-i18n-attr="aria-label:about.drawer.close" aria-label="关闭">&times;</button>
       </div>
       <div class="team-drawer__list">
-        <article class="team-member">
-          <div class="team-member__avatar team-member__avatar--1">CD</div>
-          <div>
-            <p class="team-member__name">Chiro Deng</p>
-            <p class="team-member__role" data-i18n="about.team.chiro.role">CEO · 指挥者 · 高中生</p>
-            <p class="team-member__bio" data-i18n="about.team.chiro.bio">把零散的想法串成方向的人。Chiro 负责整体战略与产品节奏，相信好的工具应该像朋友一样陪在用户身边，而不是高高在上地评判。</p>
+        <article class="team-member" data-member="amy">
+          <button type="button" class="team-member__photo" data-member-open="amy" data-i18n-attr="aria-label:about.member.openBio" aria-label="查看介绍">
+            <img src="images/team/amy.png" alt="Amy Kong" width="240" height="320">
+          </button>
+          <div class="team-member__identity">
+            <p class="team-member__name"><span>Amy</span><span>Kong</span></p>
           </div>
         </article>
-        <article class="team-member">
-          <div class="team-member__avatar team-member__avatar--2">AK</div>
-          <div>
-            <p class="team-member__name">Amy Kong</p>
-            <p class="team-member__role" data-i18n="about.team.amy.role">网站建造者 · 商业指导 · 高中生</p>
-            <p class="team-member__bio" data-i18n="about.team.amy.bio">从界面到体验，Amy 把识刻的温度写进每一页。她同时负责商业方向，让产品既好看也好用、能持续陪伴更多人。</p>
+        <article class="team-member" data-member="jj">
+          <button type="button" class="team-member__photo" data-member-open="jj" data-i18n-attr="aria-label:about.member.openBio" aria-label="查看介绍">
+            <img src="images/team/jj.png" alt="JJ Zhang" width="240" height="320">
+          </button>
+          <div class="team-member__identity">
+            <p class="team-member__name"><span>JJ</span><span>Zhang</span></p>
           </div>
         </article>
-        <article class="team-member">
-          <div class="team-member__avatar team-member__avatar--3">OH</div>
-          <div>
-            <p class="team-member__name">Oscar Huang</p>
-            <p class="team-member__role" data-i18n="about.team.oscar.role">后端开发者 · 初中生</p>
-            <p class="team-member__bio" data-i18n="about.team.oscar.bio">年纪虽小，但对代码极其认真。Oscar 搭建识刻的数据与服务骨架，让每一次分析都稳定、安全、快速响应。</p>
+        <article class="team-member" data-member="oscar">
+          <button type="button" class="team-member__photo" data-member-open="oscar" data-i18n-attr="aria-label:about.member.openBio" aria-label="查看介绍">
+            <img src="images/team/oscar.png" alt="Oscar Huang" width="240" height="320">
+          </button>
+          <div class="team-member__identity">
+            <p class="team-member__name"><span>Oscar</span><span>Huang</span></p>
           </div>
         </article>
-        <article class="team-member">
-          <div class="team-member__avatar team-member__avatar--4">JY</div>
-          <div>
-            <p class="team-member__name">James Yang</p>
-            <p class="team-member__role" data-i18n="about.team.james.role">AI 数据调试者 · 高中生</p>
-            <p class="team-member__bio" data-i18n="about.team.james.bio">James 和模型「较劲」到深夜是常态。他负责让 AI 真正听懂对话里的情绪与潜台词，输出既准确又温柔的反馈。</p>
+        <article class="team-member" data-member="ivy">
+          <button type="button" class="team-member__photo" data-member-open="ivy" data-i18n-attr="aria-label:about.member.openBio" aria-label="查看介绍">
+            <img src="images/team/ivy.png" alt="Ivy Cheng" width="240" height="320">
+          </button>
+          <div class="team-member__identity">
+            <p class="team-member__name"><span>Ivy</span><span>Cheng</span></p>
           </div>
         </article>
-        <article class="team-member">
-          <div class="team-member__avatar team-member__avatar--5">EX</div>
-          <div>
-            <p class="team-member__name">Elodie Xie</p>
-            <p class="team-member__role" data-i18n="about.team.elodie.role">商业管理 · 高中生</p>
-            <p class="team-member__bio" data-i18n="about.team.elodie.bio">Elodie 把用户声音翻译成可执行的计划。她关注会员体验与周边生态，让识刻不只是一个 App，而是一种被理解的生活方式。</p>
+        <article class="team-member" data-member="elodie">
+          <button type="button" class="team-member__photo" data-member-open="elodie" data-i18n-attr="aria-label:about.member.openBio" aria-label="查看介绍">
+            <img src="images/team/elodie.png" alt="Elodie Xie" width="240" height="320">
+          </button>
+          <div class="team-member__identity">
+            <p class="team-member__name"><span>Elodie</span><span>Xie</span></p>
           </div>
         </article>
-        <article class="team-member">
-          <div class="team-member__avatar team-member__avatar--6">JZ</div>
-          <div>
-            <p class="team-member__name">JJ Zhang</p>
-            <p class="team-member__role" data-i18n="about.team.jj.role">指导老师 · 技术支持</p>
-            <p class="team-member__bio" data-i18n="about.team.jj.bio">在关键节点为团队把关技术与方向。JJ 老师鼓励我们大胆试错、认真交付，是识刻背后最稳的那根支柱。</p>
+        <article class="team-member" data-member="chiro">
+          <button type="button" class="team-member__photo" data-member-open="chiro" data-i18n-attr="aria-label:about.member.openBio" aria-label="查看介绍">
+            <img src="images/team/chiro.png" alt="Chiro Deng" width="240" height="320">
+          </button>
+          <div class="team-member__identity">
+            <p class="team-member__name"><span>Chiro</span><span>Deng</span></p>
           </div>
         </article>
-        <article class="team-member">
-          <div class="team-member__avatar team-member__avatar--7">IC</div>
-          <div>
-            <p class="team-member__name">Ivy Cheng</p>
-            <p class="team-member__role" data-i18n="about.team.ivy.role">运营老师 · 商业指导</p>
-            <p class="team-member__bio" data-i18n="about.team.ivy.bio">Ivy 帮助团队把产品故事讲给更多人听。从运营节奏到商业策略，她让识刻被看见、被信任、被需要。</p>
+        <article class="team-member" data-member="james">
+          <button type="button" class="team-member__photo" data-member-open="james" data-i18n-attr="aria-label:about.member.openBio" aria-label="查看介绍">
+            <img src="images/team/james.png" alt="James Yang" width="240" height="320">
+          </button>
+          <div class="team-member__identity">
+            <p class="team-member__name"><span>James</span><span>Yang</span></p>
           </div>
         </article>
       </div>
     </aside>
   </div>
+
+  <div class="member-bio" id="memberBio" aria-hidden="true">
+    <div class="member-bio__overlay" data-bio-close></div>
+    <aside class="member-bio__panel" role="dialog" aria-modal="true" aria-labelledby="memberBioName">
+      <button type="button" class="member-bio__close" data-bio-close data-i18n-attr="aria-label:about.member.closeBio" aria-label="关闭介绍">&times;</button>
+      <div class="member-bio__media">
+        <img class="member-bio__photo" id="memberBioPhoto" src="" alt="">
+      </div>
+      <div class="member-bio__content">
+        <p class="member-bio__eyebrow" data-i18n="about.drawer.title">识刻团队</p>
+        <h3 class="member-bio__name" id="memberBioName"></h3>
+        <p class="member-bio__role" id="memberBioRole"></p>
+        <p class="member-bio__text" id="memberBioText"></p>
+      </div>
+    </aside>
+  </div>
+
+  <template id="memberBios">
+    <div data-id="amy" data-name="Amy Kong" data-photo="images/team/amy.png" data-role-key="about.team.amy.role" data-bio-key="about.team.amy.bio"></div>
+    <div data-id="jj" data-name="JJ Zhang" data-photo="images/team/jj.png" data-role-key="about.team.jj.role" data-bio-key="about.team.jj.bio"></div>
+    <div data-id="oscar" data-name="Oscar Huang" data-photo="images/team/oscar.png" data-role-key="about.team.oscar.role" data-bio-key="about.team.oscar.bio"></div>
+    <div data-id="ivy" data-name="Ivy Cheng" data-photo="images/team/ivy.png" data-role-key="about.team.ivy.role" data-bio-key="about.team.ivy.bio"></div>
+    <div data-id="elodie" data-name="Elodie Xie" data-photo="images/team/elodie.png" data-role-key="about.team.elodie.role" data-bio-key="about.team.elodie.bio"></div>
+    <div data-id="chiro" data-name="Chiro Deng" data-photo="images/team/chiro.png" data-role-key="about.team.chiro.role" data-bio-key="about.team.chiro.bio"></div>
+    <div data-id="james" data-name="James Yang" data-photo="images/team/james.png" data-role-key="about.team.james.role" data-bio-key="about.team.james.bio"></div>
+  </template>
 
   <footer class="footer">
     <div class="container footer__inner">

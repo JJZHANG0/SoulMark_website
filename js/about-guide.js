@@ -1,7 +1,6 @@
 (function () {
   'use strict';
 
-  const STORAGE_KEY = 'soulmark-about-who-seen';
   const body = document.body;
   if (!body.classList.contains('page-about')) return;
 
@@ -9,19 +8,17 @@
   const teamDrawer = document.getElementById('teamDrawer');
   const hint = document.getElementById('aboutGuideHint');
 
-  if (localStorage.getItem(STORAGE_KEY) === '1') {
-    body.classList.remove('about-guide-active');
-    hint?.setAttribute('hidden', '');
-    return;
-  }
-
+  // Every fresh entry / refresh of About starts the Meet the Team guide.
+  // After the user opens and closes the drawer, guide ends for this visit only.
   body.classList.add('about-guide-active');
   hint?.removeAttribute('hidden');
 
   let opened = false;
+  let completed = false;
 
   function completeGuide() {
-    localStorage.setItem(STORAGE_KEY, '1');
+    if (completed) return;
+    completed = true;
     body.classList.remove('about-guide-active');
     hint?.setAttribute('hidden', '');
   }

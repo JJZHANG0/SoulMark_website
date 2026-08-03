@@ -1,9 +1,15 @@
 (function () {
   'use strict';
 
+  const STORAGE_KEY = 'soulmark-welcome-seen';
+
   function initWelcome() {
     const page = window.location.pathname.split('/').pop() || 'index.html';
     if (page !== 'index.html' && page !== '') return;
+
+    // Only the first homepage visit in this tab/session.
+    // Leaving to other pages and coming back will not show again.
+    if (sessionStorage.getItem(STORAGE_KEY) === '1') return;
 
     const overlay = document.createElement('div');
     overlay.className = 'welcome-overlay';
@@ -18,7 +24,7 @@
           <img src="images/bondly-wave.png" alt="" width="120" height="150">
         </div>
         <div class="welcome-modal__body">
-          <h2 class="welcome-modal__title" id="welcomeTitle" data-i18n="welcome.title">嗨！我是 识刻，你的社交状态好助手！</h2>
+          <h2 class="welcome-modal__title" id="welcomeTitle" data-i18n="welcome.title">嗨！我是识刻，你的社交状态好助手！</h2>
           <p class="welcome-modal__text" data-i18n="welcome.text">上传聊天记录、复盘对话、看清每一段关系——有我在，你不用一个人内耗。</p>
           <button class="btn btn--primary" id="welcomeStart" type="button">
             <span data-i18n="welcome.cta">开始探索</span>
@@ -29,7 +35,12 @@
 
     document.body.appendChild(overlay);
 
+    function markSeen() {
+      sessionStorage.setItem(STORAGE_KEY, '1');
+    }
+
     function closeWelcome() {
+      markSeen();
       overlay.classList.remove('is-visible');
       document.body.style.overflow = '';
       setTimeout(() => overlay.remove(), 450);

@@ -231,8 +231,10 @@
       zh: '「有时候，你只需要一个安静的地方，把乱糟糟的想法理一理。」',
       en: '"Sometimes you just need a quiet place to sort through the mess in your head."'
     },
-    'about.teamBtn': { zh: 'Who We Are', en: 'Who We Are' },
-    'about.guide.hint': { zh: '先点这里，认识我们', en: 'Start here — who we are' },
+    'about.teamBtn': { zh: 'Meet the Team', en: 'Meet the Team' },
+    'about.guide.hint': { zh: '先点这里，认识团队', en: 'Start here — Meet the Team' },
+    'about.member.openBio': { zh: '查看介绍', en: 'View bio' },
+    'about.member.closeBio': { zh: '关闭介绍', en: 'Close bio' },
     'about.drawer.title': { zh: '识刻团队', en: 'The Soulmark Team' },
     'about.drawer.close': { zh: '关闭', en: 'Close' },
     'about.team.chiro.role': { zh: 'CEO · 指挥者 · 高中生', en: 'CEO · Conductor · High school' },
