@@ -2,11 +2,15 @@
   'use strict';
 
   const PRODUCTS = {
-    keychain: { price: 39, titleKey: 'product.keychain.title', image: 'images/products/keychain.png' },
+    keychain: {
+      price: 39,
+      titleKey: 'product.keychain.title',
+      images: ['images/products/keychain.png', 'images/products/keychain-alt.jpg']
+    },
     tshirt: {
       price: 89,
       titleKey: 'product.tshirt.title',
-      image: 'images/products/tshirt.png',
+      images: ['images/products/tshirt.png', 'images/products/tshirt-alt.jpg'],
       optionType: 'color',
       options: [
         { id: 'green', labelKey: 'product.color.green' },
@@ -17,7 +21,7 @@
     umbrella: {
       price: 79,
       titleKey: 'product.umbrella.title',
-      image: 'images/products/umbrella.png',
+      images: ['images/products/umbrella.png', 'images/products/umbrella-alt.jpg'],
       optionType: 'color',
       options: [
         { id: 'green', labelKey: 'product.color.green' },
@@ -25,11 +29,15 @@
         { id: 'cream', labelKey: 'product.color.cream' }
       ]
     },
-    stickers: { price: 25, titleKey: 'product.stickers.title', image: 'images/products/stickers.png' },
+    stickers: {
+      price: 25,
+      titleKey: 'product.stickers.title',
+      images: ['images/products/stickers.png', 'images/products/stickers-alt.jpg']
+    },
     case: {
       price: 49,
       titleKey: 'product.case.title',
-      image: 'images/products/case.png',
+      images: ['images/products/case.png', 'images/products/case-alt.jpg'],
       optionType: 'model',
       options: [
         { id: '15', label: 'iPhone 15' },
@@ -49,7 +57,7 @@
     tote: {
       price: 69,
       titleKey: 'product.tote.title',
-      image: 'images/products/tote.png',
+      images: ['images/products/tote.png', 'images/products/tote-alt.jpg'],
       optionType: 'style',
       options: [
         { id: 'coffee', labelKey: 'product.style.coffee' },
@@ -62,15 +70,6 @@
     color: 'product.modal.color',
     style: 'product.modal.style',
     model: 'product.modal.model'
-  };
-
-  const GALLERY_FOCUS = {
-    keychain: ['50% 58%', '73% 40%'],
-    tshirt: ['62% 43%', '64% 76%'],
-    umbrella: ['64% 25%', '52% 58%'],
-    stickers: ['50% 48%', '63% 58%'],
-    case: ['51% 47%', '43% 25%'],
-    tote: ['31% 61%', '72% 56%']
   };
 
   function t(key, fallback) {
@@ -108,13 +107,8 @@
   let currentSlide = 0;
   let touchStartX = null;
 
-  function galleryViews(id, product) {
-    const focus = GALLERY_FOCUS[id] || ['50% 50%', '50% 50%'];
-    return [
-      { src: product.image, focus: '50% 50%', zoom: 1 },
-      { src: product.image, focus: focus[0], zoom: 1.45 },
-      { src: product.image, focus: focus[1], zoom: 1.8 }
-    ];
+  function galleryViews(product) {
+    return product.images.map((src) => ({ src }));
   }
 
   function updateGallery() {
@@ -137,9 +131,9 @@
     updateGallery();
   }
 
-  function renderGallery(id, product) {
+  function renderGallery(product) {
     if (!galleryTrack || !galleryDots) return;
-    const views = galleryViews(id, product);
+    const views = galleryViews(product);
     const title = t(product.titleKey);
     galleryTrack.innerHTML = '';
     galleryDots.innerHTML = '';
@@ -153,8 +147,6 @@
       const image = document.createElement('img');
       image.src = view.src;
       image.alt = `${title} - ${t('product.modal.image')} ${index + 1}/${views.length}`;
-      image.style.setProperty('--image-focus', view.focus);
-      image.style.setProperty('--image-zoom', view.zoom);
       slide.appendChild(image);
       galleryTrack.appendChild(slide);
 
@@ -212,7 +204,7 @@
     currentId = id;
     titleEl.textContent = t(product.titleKey);
     priceEl.textContent = `¥${product.price}`;
-    renderGallery(id, product);
+    renderGallery(product);
     addressInput.value = '';
     showError('');
     renderOptions(product);
@@ -294,7 +286,7 @@
     if (!modal.classList.contains('is-open') || !currentId) return;
     const product = PRODUCTS[currentId];
     titleEl.textContent = t(product.titleKey);
-    renderGallery(currentId, product);
+    renderGallery(product);
     if (product.options?.length) {
       optionsLabel.textContent = t(OPTION_LABEL_KEYS[product.optionType] || 'product.modal.color');
       optionsList.querySelectorAll('.buy-modal__option').forEach((btn, i) => {
