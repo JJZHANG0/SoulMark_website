@@ -4,6 +4,19 @@
   const heroBg = document.getElementById('heroBg');
   const hero = document.getElementById('hero');
 
+  if (heroBg instanceof HTMLVideoElement) {
+    const playHeroVideo = () => {
+      heroBg.muted = true;
+      heroBg.play().catch(() => {});
+    };
+
+    playHeroVideo();
+    window.addEventListener('pageshow', playHeroVideo);
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) playHeroVideo();
+    });
+  }
+
   if (heroBg && hero && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     window.addEventListener('scroll', () => {
       const rect = hero.getBoundingClientRect();
