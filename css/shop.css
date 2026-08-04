@@ -991,8 +991,8 @@
 .buy-modal__panel {
   position: relative;
   z-index: 1;
-  width: min(420px, 100%);
-  max-height: min(90vh, 720px);
+  width: min(560px, 100%);
+  max-height: min(92vh, 820px);
   overflow-y: auto;
   background: var(--color-surface);
   border-radius: var(--radius-lg);
@@ -1026,7 +1026,7 @@
 
 .buy-modal__hero {
   position: relative;
-  aspect-ratio: 1.1;
+  aspect-ratio: 1.35;
   background: var(--color-brown-50);
   overflow: hidden;
   touch-action: pan-y;
@@ -1117,19 +1117,19 @@
 }
 
 .buy-modal__body {
-  padding: 22px 24px 28px;
+  padding: 26px 30px 32px;
 }
 
 .buy-modal__title {
   font-family: var(--font-display);
-  font-size: 1.35rem;
+  font-size: 1.55rem;
   color: var(--color-brown-900);
   margin-bottom: 4px;
 }
 
 .buy-modal__price {
   font-family: var(--font-display);
-  font-size: 1.5rem;
+  font-size: 1.65rem;
   color: var(--color-brown-800);
   margin-bottom: 20px;
 }
@@ -1198,6 +1198,23 @@
 .buy-modal__submit {
   width: 100%;
   justify-content: center;
+}
+
+@media (max-width: 600px) {
+  .buy-modal { padding: 14px; }
+
+  .buy-modal__panel {
+    max-height: 94vh;
+  }
+
+  .buy-modal__hero { aspect-ratio: 1.1; }
+
+  .buy-modal__body {
+    padding: 22px 24px 28px;
+  }
+
+  .buy-modal__title { font-size: 1.35rem; }
+  .buy-modal__price { font-size: 1.5rem; }
 }
 
 .buy-modal__pay {
