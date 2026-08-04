@@ -64,6 +64,15 @@
     model: 'product.modal.model'
   };
 
+  const GALLERY_FOCUS = {
+    keychain: ['50% 58%', '73% 40%'],
+    tshirt: ['62% 43%', '64% 76%'],
+    umbrella: ['64% 25%', '52% 58%'],
+    stickers: ['50% 48%', '63% 58%'],
+    case: ['51% 47%', '43% 25%'],
+    tote: ['31% 61%', '72% 56%']
+  };
+
   function t(key, fallback) {
     return window.SoulmarkI18n ? window.SoulmarkI18n.t(key) : (fallback || key);
   }
@@ -78,7 +87,11 @@
 
   const titleEl = document.getElementById('buyModalTitle');
   const priceEl = document.getElementById('buyModalPrice');
-  const imageEl = document.getElementById('buyModalImage');
+  const galleryEl = document.getElementById('buyModalGallery');
+  const galleryTrack = document.getElementById('buyModalTrack');
+  const galleryDots = document.getElementById('buyModalDots');
+  const galleryPrev = document.getElementById('buyModalPrev');
+  const galleryNext = document.getElementById('buyModalNextImage');
   const optionsWrap = document.getElementById('buyModalOptions');
   const optionsLabel = document.getElementById('buyModalOptionsLabel');
   const optionsList = document.getElementById('buyModalOptionsList');
@@ -92,6 +105,69 @@
 
   let currentId = null;
   let selectedOption = null;
+  let currentSlide = 0;
+  let touchStartX = null;
+
+  function galleryViews(id, product) {
+    const focus = GALLERY_FOCUS[id] || ['50% 50%', '50% 50%'];
+    return [
+      { src: product.image, focus: '50% 50%', zoom: 1 },
+      { src: product.image, focus: focus[0], zoom: 1.45 },
+      { src: product.image, focus: focus[1], zoom: 1.8 }
+    ];
+  }
+
+  function updateGallery() {
+    if (!galleryTrack) return;
+    galleryTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+    galleryTrack.querySelectorAll('.buy-modal__slide').forEach((slide, index) => {
+      slide.setAttribute('aria-hidden', index === currentSlide ? 'false' : 'true');
+    });
+    galleryDots?.querySelectorAll('.buy-modal__dot').forEach((dot, index) => {
+      const active = index === currentSlide;
+      dot.classList.toggle('is-active', active);
+      dot.setAttribute('aria-current', active ? 'true' : 'false');
+    });
+  }
+
+  function goToSlide(index) {
+    const slideCount = galleryTrack?.children.length || 0;
+    if (!slideCount) return;
+    currentSlide = (index + slideCount) % slideCount;
+    updateGallery();
+  }
+
+  function renderGallery(id, product) {
+    if (!galleryTrack || !galleryDots) return;
+    const views = galleryViews(id, product);
+    const title = t(product.titleKey);
+    galleryTrack.innerHTML = '';
+    galleryDots.innerHTML = '';
+    currentSlide = 0;
+
+    views.forEach((view, index) => {
+      const slide = document.createElement('div');
+      slide.className = 'buy-modal__slide';
+      slide.setAttribute('aria-hidden', index === 0 ? 'false' : 'true');
+
+      const image = document.createElement('img');
+      image.src = view.src;
+      image.alt = `${title} - ${t('product.modal.image')} ${index + 1}/${views.length}`;
+      image.style.setProperty('--image-focus', view.focus);
+      image.style.setProperty('--image-zoom', view.zoom);
+      slide.appendChild(image);
+      galleryTrack.appendChild(slide);
+
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'buy-modal__dot';
+      dot.setAttribute('aria-label', `${t('product.modal.image')} ${index + 1}`);
+      dot.addEventListener('click', () => goToSlide(index));
+      galleryDots.appendChild(dot);
+    });
+
+    updateGallery();
+  }
 
   function showError(msg) {
     if (!errorEl) return;
@@ -136,8 +212,7 @@
     currentId = id;
     titleEl.textContent = t(product.titleKey);
     priceEl.textContent = `¥${product.price}`;
-    imageEl.src = product.image;
-    imageEl.alt = t(product.titleKey);
+    renderGallery(id, product);
     addressInput.value = '';
     showError('');
     renderOptions(product);
@@ -186,12 +261,32 @@
   });
 
   closeBtns.forEach((btn) => btn.addEventListener('click', closeModal));
+  galleryPrev?.addEventListener('click', () => goToSlide(currentSlide - 1));
+  galleryNext?.addEventListener('click', () => goToSlide(currentSlide + 1));
   nextBtn?.addEventListener('click', goToPay);
   doneBtn?.addEventListener('click', closeModal);
+
+  galleryEl?.addEventListener('touchstart', (e) => {
+    touchStartX = e.changedTouches[0]?.clientX ?? null;
+  }, { passive: true });
+
+  galleryEl?.addEventListener('touchend', (e) => {
+    if (touchStartX === null) return;
+    const distance = (e.changedTouches[0]?.clientX ?? touchStartX) - touchStartX;
+    touchStartX = null;
+    if (Math.abs(distance) < 45) return;
+    goToSlide(currentSlide + (distance < 0 ? 1 : -1));
+  }, { passive: true });
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && modal.classList.contains('is-open')) {
       closeModal();
+    } else if (e.target.matches('input, textarea, select')) {
+      return;
+    } else if (modal.classList.contains('is-open') && !stepForm.hidden && e.key === 'ArrowLeft') {
+      goToSlide(currentSlide - 1);
+    } else if (modal.classList.contains('is-open') && !stepForm.hidden && e.key === 'ArrowRight') {
+      goToSlide(currentSlide + 1);
     }
   });
 
@@ -199,6 +294,7 @@
     if (!modal.classList.contains('is-open') || !currentId) return;
     const product = PRODUCTS[currentId];
     titleEl.textContent = t(product.titleKey);
+    renderGallery(currentId, product);
     if (product.options?.length) {
       optionsLabel.textContent = t(OPTION_LABEL_KEYS[product.optionType] || 'product.modal.color');
       optionsList.querySelectorAll('.buy-modal__option').forEach((btn, i) => {

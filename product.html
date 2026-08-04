@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -180,8 +180,15 @@
       <button type="button" class="buy-modal__close" data-buy-close data-i18n-attr="aria-label:product.modal.close" aria-label="关闭">&times;</button>
 
       <div id="buyModalStepForm">
-        <div class="buy-modal__hero">
-          <img id="buyModalImage" src="" alt="">
+        <div class="buy-modal__hero" id="buyModalGallery" role="region" aria-roledescription="carousel" data-i18n-attr="aria-label:product.modal.gallery" aria-label="商品图片">
+          <div class="buy-modal__track" id="buyModalTrack"></div>
+          <button type="button" class="buy-modal__arrow buy-modal__arrow--prev" id="buyModalPrev" data-i18n-attr="aria-label:product.modal.prevImage" aria-label="上一张图片">
+            <span aria-hidden="true">&#8249;</span>
+          </button>
+          <button type="button" class="buy-modal__arrow buy-modal__arrow--next" id="buyModalNextImage" data-i18n-attr="aria-label:product.modal.nextImage" aria-label="下一张图片">
+            <span aria-hidden="true">&#8250;</span>
+          </button>
+          <div class="buy-modal__dots" id="buyModalDots"></div>
         </div>
         <div class="buy-modal__body">
           <h2 class="buy-modal__title" id="buyModalTitle"></h2>

@@ -2,6 +2,8 @@
   'use strict';
 
   const STORAGE_KEY = 'soulmark-lang';
+  const DEFAULT_LANG_VERSION_KEY = 'soulmark-lang-default-version';
+  const DEFAULT_LANG_VERSION = 'en-default-1';
 
   const translations = {
     'meta.title': {
@@ -333,6 +335,10 @@
     'vip.modal.needAccount': { zh: '请填写账号', en: 'Please enter your account' },
     'vip.modal.needPassword': { zh: '请填写密码', en: 'Please enter your password' },
     'product.modal.close': { zh: '关闭', en: 'Close' },
+    'product.modal.gallery': { zh: '商品图片', en: 'Product images' },
+    'product.modal.prevImage': { zh: '上一张图片', en: 'Previous image' },
+    'product.modal.nextImage': { zh: '下一张图片', en: 'Next image' },
+    'product.modal.image': { zh: '图片', en: 'Image' },
     'product.modal.color': { zh: '选择颜色', en: 'Choose color' },
     'product.modal.style': { zh: '选择款式', en: 'Choose style' },
     'product.modal.model': { zh: '选择机型', en: 'Choose model' },
@@ -426,7 +432,13 @@
     }
   };
 
-  let currentLang = localStorage.getItem(STORAGE_KEY) || 'zh';
+  let currentLang = localStorage.getItem(STORAGE_KEY) || 'en';
+  if (localStorage.getItem(DEFAULT_LANG_VERSION_KEY) !== DEFAULT_LANG_VERSION) {
+    currentLang = 'en';
+    localStorage.setItem(STORAGE_KEY, currentLang);
+    localStorage.setItem(DEFAULT_LANG_VERSION_KEY, DEFAULT_LANG_VERSION);
+  }
+  if (!['zh', 'en'].includes(currentLang)) currentLang = 'en';
 
   function t(key) {
     const entry = translations[key];
