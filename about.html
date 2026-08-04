@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
   <script src="js/themes.js?v=20260804-2"></script>
   <link rel="stylesheet" href="css/themes.css">
-  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/home.css?v=20260804-3">
   <link rel="stylesheet" href="css/pages.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/photos.css">
@@ -33,7 +33,7 @@
         <a href="pricing.html" class="nav__link" data-i18n="nav.pricing">价格</a>
       </nav>
       <div class="nav__actions">
-        <button class="nav__lang" id="langToggle" type="button" aria-label="Switch to English">ENG</button>
+        <button class="nav__lang" id="langToggle" type="button" aria-label="Switch website language">EN/CN</button>
         <a href="download.html" class="nav__cta">
           <span data-i18n="nav.cta">下载App</span>
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
@@ -55,7 +55,7 @@
     <a href="about.html" data-i18n="nav.about">关于我们</a>
     <a href="help.html" data-i18n="nav.help">帮助</a>
     <a href="pricing.html" data-i18n="nav.pricing">价格</a>
-    <button class="nav__mobile-lang" id="langToggleMobile" type="button">ENG</button>
+    <button class="nav__mobile-lang" id="langToggleMobile" type="button" aria-label="Switch website language">EN/CN</button>
     <a href="download.html" class="nav__mobile-cta" data-i18n="nav.cta">下载App</a>
   </div>
 
@@ -255,13 +255,41 @@
   </template>
 
   <footer class="footer">
-    <div class="container footer__inner">
-      <span class="footer__brand">识刻</span>
+    <div class="container footer__main">
+      <div class="footer__identity">
+        <a href="index.html" class="footer__logo" data-i18n-attr="aria-label:nav.logoAria" aria-label="识刻首页">
+          <img src="images/bondly-idle.png" alt="" width="44" height="44">
+          <span>Soulmark</span>
+        </a>
+        <p class="footer__tagline" data-i18n="footer.tagline">看清每一段对话，也更温柔地理解自己。</p>
+        <a href="experience.html" class="footer__download">
+          <span data-i18n="footer.cta">体验识刻</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+      <nav class="footer__links" data-i18n-attr="aria-label:footer.navAria" aria-label="页脚导航">
+        <div class="footer__group">
+          <p class="footer__group-title" data-i18n="footer.explore">探索</p>
+          <a href="product.html" data-i18n="nav.product">产品</a>
+          <a href="experience.html" data-i18n="footer.experience">互动体验</a>
+          <a href="pricing.html" data-i18n="nav.pricing">价格</a>
+          <a href="download.html" data-i18n="nav.download">下载App</a>
+        </div>
+        <div class="footer__group">
+          <p class="footer__group-title" data-i18n="footer.company">识刻</p>
+          <a href="about.html" data-i18n="nav.about">关于我们</a>
+          <a href="help.html" data-i18n="nav.help">帮助</a>
+          <a href="index.html" data-i18n="nav.home">首页</a>
+        </div>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
       <p class="footer__copy" data-i18n="footer.copy">&copy; 2026 识刻. 你的对话，永远属于你自己。</p>
+      <p class="footer__note" data-i18n="footer.note">为更平静的对话而设计。</p>
     </div>
   </footer>
 
-  <script src="js/i18n.js"></script>
+  <script src="js/i18n.js?v=20260804-3"></script>
   <script src="js/site.js"></script>
   <script src="js/about-guide.js"></script>
   <script src="js/welcome.js"></script>

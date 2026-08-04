@@ -94,11 +94,15 @@
   const optionsWrap = document.getElementById('buyModalOptions');
   const optionsLabel = document.getElementById('buyModalOptionsLabel');
   const optionsList = document.getElementById('buyModalOptionsList');
-  const addressInput = document.getElementById('buyModalAddress');
+  const shippingFields = {
+    region: document.getElementById('buyModalRegion'),
+    streetAddress: document.getElementById('buyModalStreetAddress'),
+    recipient: document.getElementById('buyModalRecipient'),
+    phone: document.getElementById('buyModalPhone')
+  };
   const errorEl = document.getElementById('buyModalError');
   const stepForm = document.getElementById('buyModalStepForm');
   const stepPay = document.getElementById('buyModalStepPay');
-  const nextBtn = document.getElementById('buyModalNext');
   const doneBtn = document.getElementById('buyModalDone');
   const closeBtns = modal.querySelectorAll('[data-buy-close]');
 
@@ -167,6 +171,10 @@
     errorEl.hidden = !msg;
   }
 
+  Object.values(shippingFields).forEach((field) => {
+    field.addEventListener('input', () => showError(''));
+  });
+
   function renderOptions(product) {
     if (!product.options?.length) {
       optionsWrap.hidden = true;
@@ -205,7 +213,9 @@
     titleEl.textContent = t(product.titleKey);
     priceEl.textContent = `¥${product.price}`;
     renderGallery(product);
-    addressInput.value = '';
+    Object.values(shippingFields).forEach((field) => {
+      field.value = '';
+    });
     showError('');
     renderOptions(product);
 
@@ -214,7 +224,7 @@
     modal.classList.add('is-open');
     modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
-    addressInput.focus();
+    shippingFields.region.focus();
   }
 
   function closeModal() {
@@ -233,11 +243,20 @@
       return;
     }
 
-    const address = addressInput.value.trim();
-    if (!address) {
-      showError(t('product.modal.needAddress'));
-      addressInput.focus();
-      return;
+    const requiredShippingFields = [
+      ['region', 'product.modal.needRegion'],
+      ['streetAddress', 'product.modal.needStreetAddress'],
+      ['recipient', 'product.modal.needRecipient'],
+      ['phone', 'product.modal.needPhone']
+    ];
+
+    for (const [fieldName, errorKey] of requiredShippingFields) {
+      const field = shippingFields[fieldName];
+      if (!field.value.trim()) {
+        showError(t(errorKey));
+        field.focus();
+        return;
+      }
     }
 
     showError('');
@@ -255,7 +274,10 @@
   closeBtns.forEach((btn) => btn.addEventListener('click', closeModal));
   galleryPrev?.addEventListener('click', () => goToSlide(currentSlide - 1));
   galleryNext?.addEventListener('click', () => goToSlide(currentSlide + 1));
-  nextBtn?.addEventListener('click', goToPay);
+  stepForm?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    goToPay();
+  });
   doneBtn?.addEventListener('click', closeModal);
 
   galleryEl?.addEventListener('touchstart', (e) => {

@@ -1170,7 +1170,25 @@
   background: var(--color-brown-50);
 }
 
-.buy-modal__field textarea {
+.buy-modal__shipping {
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+.buy-modal__shipping-title {
+  margin-bottom: 14px;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--color-brown-900);
+}
+
+.buy-modal__shipping .buy-modal__field {
+  margin-bottom: 14px;
+}
+
+.buy-modal__field input {
   width: 100%;
   padding: 12px 14px;
   font: inherit;
@@ -1179,11 +1197,9 @@
   border-radius: var(--radius-sm);
   background: var(--color-bg-warm);
   color: var(--color-text);
-  resize: vertical;
-  min-height: 84px;
 }
 
-.buy-modal__field textarea:focus {
+.buy-modal__field input:focus {
   outline: none;
   border-color: var(--color-brown-500);
   box-shadow: 0 0 0 3px var(--border-subtle);

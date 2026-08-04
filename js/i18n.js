@@ -24,7 +24,7 @@
     'nav.pricing': { zh: '价格', en: 'Pricing' },
     'nav.cta': { zh: '下载App', en: 'Get the App' },
     'nav.menuOpen': { zh: '打开菜单', en: 'Open menu' },
-    'nav.langToEn': { zh: 'Switch to English', en: '切换到中文' },
+    'nav.langToggle': { zh: '切换网站语言', en: 'Switch website language' },
     'theme.toggle': { zh: '选择主题色彩', en: 'Choose theme color' },
     'theme.menu': { zh: '主题色彩', en: 'Theme colors' },
     'theme.mobile': { zh: '主题色彩', en: 'Theme colors' },
@@ -87,6 +87,16 @@
       zh: '© 2026 识刻. 你的对话，永远属于你自己。',
       en: '© 2026 Soulmark. Your conversations always belong to you.'
     },
+    'footer.tagline': {
+      zh: '看清每一段对话，也更温柔地理解自己。',
+      en: 'See every conversation clearly, and understand yourself with more kindness.'
+    },
+    'footer.cta': { zh: '体验识刻', en: 'Experience Soulmark' },
+    'footer.explore': { zh: '探索', en: 'Explore' },
+    'footer.experience': { zh: '互动体验', en: 'Experience' },
+    'footer.company': { zh: '识刻', en: 'Soulmark' },
+    'footer.note': { zh: '为更平静的对话而设计。', en: 'Designed for calmer conversations.' },
+    'footer.navAria': { zh: '页脚导航', en: 'Footer navigation' },
     'mascot.aria': { zh: '点击和识刻打招呼', en: 'Say hi to Soulmark' },
     'mascot.msg1': { zh: '嗨，我是识刻！', en: 'Hi, I\'m Soulmark!' },
     'mascot.msg2': { zh: '有任何社交问题都找我！', en: 'Got social questions? Ask me!' },
@@ -342,14 +352,24 @@
     'product.modal.color': { zh: '选择颜色', en: 'Choose color' },
     'product.modal.style': { zh: '选择款式', en: 'Choose style' },
     'product.modal.model': { zh: '选择机型', en: 'Choose model' },
-    'product.modal.address': { zh: '收货地址', en: 'Shipping address' },
-    'product.modal.addressPlaceholder': { zh: '省市区 + 详细地址 + 收件人 + 手机号', en: 'Region + address + name + phone' },
+    'product.modal.shipping': { zh: '收货信息', en: 'Shipping information' },
+    'product.modal.region': { zh: '国家 / 省市区', en: 'Country / region' },
+    'product.modal.regionPlaceholder': { zh: '例如：中国 上海市', en: 'e.g. China, Shanghai' },
+    'product.modal.streetAddress': { zh: '详细地址', en: 'Street address' },
+    'product.modal.streetAddressPlaceholder': { zh: '街道、门牌号、楼层及房间号', en: 'Street, building, floor, and unit' },
+    'product.modal.recipient': { zh: '收件人姓名', en: 'Recipient name' },
+    'product.modal.recipientPlaceholder': { zh: '请输入收件人姓名', en: 'Enter recipient name' },
+    'product.modal.phone': { zh: '手机号', en: 'Phone number' },
+    'product.modal.phonePlaceholder': { zh: '请输入联系电话', en: 'Enter contact number' },
     'product.modal.next': { zh: '确认下单', en: 'Place order' },
     'product.modal.payTitle': { zh: '扫码支付', en: 'Scan to pay' },
     'product.modal.payHint': { zh: '请使用微信扫描收款码完成支付', en: 'Scan the QR code with WeChat to pay' },
     'product.modal.done': { zh: '完成', en: 'Done' },
     'product.modal.needOption': { zh: '请先选择选项', en: 'Please select an option' },
-    'product.modal.needAddress': { zh: '请填写收货地址', en: 'Please enter your shipping address' },
+    'product.modal.needRegion': { zh: '请填写国家或省市区', en: 'Please enter your country or region' },
+    'product.modal.needStreetAddress': { zh: '请填写详细地址', en: 'Please enter your street address' },
+    'product.modal.needRecipient': { zh: '请填写收件人姓名', en: 'Please enter the recipient name' },
+    'product.modal.needPhone': { zh: '请填写联系电话', en: 'Please enter a contact number' },
     'product.color.green': { zh: '青苹果绿', en: 'Green Apple' },
     'product.color.black': { zh: '黑色', en: 'Black' },
     'product.color.cream': { zh: '米白色', en: 'Creamy White' },
@@ -464,12 +484,10 @@
 
     const langBtn = document.getElementById('langToggle');
     const langBtnMobile = document.getElementById('langToggleMobile');
-    const btnLabel = lang === 'zh' ? 'ENG' : '中文';
-
     [langBtn, langBtnMobile].forEach(btn => {
       if (!btn) return;
-      btn.textContent = btnLabel;
-      btn.setAttribute('aria-label', t('nav.langToEn'));
+      btn.textContent = 'EN/CN';
+      btn.setAttribute('aria-label', t('nav.langToggle'));
     });
 
     document.dispatchEvent(new CustomEvent('soulmark:langchange', { detail: { lang } }));
