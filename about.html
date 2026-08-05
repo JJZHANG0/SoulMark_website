@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <script src="js/themes.js?v=20260805-4"></script>
+  <script src="js/i18n.js?v=20260805-6"></script>
   <link rel="stylesheet" href="css/themes.css?v=20260805-2">
   <link rel="stylesheet" href="css/home.css?v=20260805-3">
   <link rel="stylesheet" href="css/pages.css?v=20260805-2">
@@ -170,7 +171,7 @@
       <aside class="member-bio__panel" role="dialog" aria-modal="true" aria-labelledby="memberBioName">
         <button type="button" class="member-bio__close" data-bio-close data-i18n-attr="aria-label:about.member.closeBio" aria-label="关闭介绍">&times;</button>
         <div class="member-bio__media">
-          <img class="member-bio__photo" id="memberBioPhoto" src="images/team/chiro.png" alt="">
+          <img class="member-bio__photo" id="memberBioPhoto" src="images/team/chiro.jpg" alt="">
         </div>
         <div class="member-bio__content">
           <p class="member-bio__eyebrow" data-i18n="about.drawer.title">识刻团队</p>
@@ -188,7 +189,7 @@
       <div class="team-drawer__list">
         <article class="team-member" data-member="chiro">
           <button type="button" class="team-member__photo" data-member-open="chiro" data-i18n-attr="aria-label:about.member.openBio" aria-label="查看介绍">
-            <img src="images/team/chiro.png" alt="Chiro Deng" width="240" height="320">
+            <img src="images/team/chiro.jpg" alt="Chiro Deng" width="240" height="320">
           </button>
           <div class="team-member__identity">
             <p class="team-member__name"><span>Chiro</span><span>Deng</span></p>
@@ -228,7 +229,7 @@
         </article>
         <article class="team-member" data-member="jj">
           <button type="button" class="team-member__photo" data-member-open="jj" data-i18n-attr="aria-label:about.member.openBio" aria-label="查看介绍">
-            <img src="images/team/jj.png" alt="JJ Zhang" width="240" height="320">
+            <img src="images/team/jj.jpg" alt="JJ Zhang" width="240" height="320">
           </button>
           <div class="team-member__identity">
             <p class="team-member__name"><span>JJ</span><span>Zhang</span></p>
@@ -236,7 +237,7 @@
         </article>
         <article class="team-member" data-member="ivy">
           <button type="button" class="team-member__photo" data-member-open="ivy" data-i18n-attr="aria-label:about.member.openBio" aria-label="查看介绍">
-            <img src="images/team/ivy.png" alt="Ivy Cheng" width="240" height="320">
+            <img src="images/team/ivy.jpg" alt="Ivy Cheng" width="240" height="320">
           </button>
           <div class="team-member__identity">
             <p class="team-member__name"><span>Ivy</span><span>Cheng</span></p>
@@ -247,13 +248,13 @@
   </div>
 
   <template id="memberBios">
-    <div data-id="chiro" data-name="Chiro Deng" data-photo="images/team/chiro.png" data-role-key="about.team.chiro.role" data-bio-key="about.team.chiro.bio"></div>
+    <div data-id="chiro" data-name="Chiro Deng" data-photo="images/team/chiro.jpg" data-role-key="about.team.chiro.role" data-bio-key="about.team.chiro.bio"></div>
     <div data-id="amy" data-name="Amy Kong" data-photo="images/team/amy.png" data-role-key="about.team.amy.role" data-bio-key="about.team.amy.bio"></div>
     <div data-id="james" data-name="James Yang" data-photo="images/team/james.png" data-role-key="about.team.james.role" data-bio-key="about.team.james.bio"></div>
     <div data-id="oscar" data-name="Oscar Huang" data-photo="images/team/oscar.png" data-role-key="about.team.oscar.role" data-bio-key="about.team.oscar.bio"></div>
     <div data-id="elodie" data-name="Elodie Xie" data-photo="images/team/elodie.png" data-role-key="about.team.elodie.role" data-bio-key="about.team.elodie.bio"></div>
-    <div data-id="jj" data-name="JJ Zhang" data-photo="images/team/jj.png" data-role-key="about.team.jj.role" data-bio-key="about.team.jj.bio"></div>
-    <div data-id="ivy" data-name="Ivy Cheng" data-photo="images/team/ivy.png" data-role-key="about.team.ivy.role" data-bio-key="about.team.ivy.bio"></div>
+    <div data-id="jj" data-name="JJ Zhang" data-photo="images/team/jj.jpg" data-role-key="about.team.jj.role" data-bio-key="about.team.jj.bio"></div>
+    <div data-id="ivy" data-name="Ivy Cheng" data-photo="images/team/ivy.jpg" data-role-key="about.team.ivy.role" data-bio-key="about.team.ivy.bio"></div>
   </template>
 
   <footer class="footer">
@@ -291,7 +292,6 @@
     </div>
   </footer>
 
-  <script src="js/i18n.js?v=20260805-5"></script>
   <script src="js/site.js?v=20260805-1"></script>
   <script src="js/about-guide.js?v=20260805-3"></script>
   <script src="js/welcome.js"></script>

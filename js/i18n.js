@@ -1,6 +1,13 @@
 (function () {
   'use strict';
 
+  const root = document.documentElement;
+  const pendingStyle = document.createElement('style');
+  pendingStyle.id = 'i18n-pending-style';
+  pendingStyle.textContent = 'html.i18n-pending body { visibility: hidden; }';
+  root.classList.add('i18n-pending');
+  document.head.appendChild(pendingStyle);
+
   const STORAGE_KEY = 'soulmark-lang';
   const DEFAULT_LANG_VERSION_KEY = 'soulmark-lang-default-version';
   const DEFAULT_LANG_VERSION = 'en-default-1';
@@ -530,11 +537,20 @@
     applyLanguage(currentLang === 'zh' ? 'en' : 'zh');
   }
 
+  function revealDocument() {
+    root.classList.remove('i18n-pending');
+    pendingStyle.remove();
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
-    applyLanguage(currentLang);
-    document.getElementById('langToggle')?.addEventListener('click', toggleLanguage);
-    document.getElementById('langToggleMobile')?.addEventListener('click', toggleLanguage);
-    window.SoulmarkTheme?.syncPickerUI?.();
+    try {
+      applyLanguage(currentLang);
+      document.getElementById('langToggle')?.addEventListener('click', toggleLanguage);
+      document.getElementById('langToggleMobile')?.addEventListener('click', toggleLanguage);
+      window.SoulmarkTheme?.syncPickerUI?.();
+    } finally {
+      revealDocument();
+    }
   });
 
   window.SoulmarkI18n = { t, getLang: () => currentLang, applyLanguage, toggleLanguage };
