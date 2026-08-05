@@ -19,7 +19,7 @@
         <button type="button" class="vip-modal__close" data-vip-close data-i18n-attr="aria-label:vip.modal.close" aria-label="关闭">&times;</button>
 
         <div id="vipStepAccount" class="vip-modal__step">
-          <h2 class="vip-modal__title" id="vipModalTitle" data-i18n="vip.modal.title">开通超级大会员</h2>
+          <h2 class="vip-modal__title" id="vipModalTitle" data-i18n="vip.modal.title">开通识刻 Plus</h2>
           <div class="vip-modal__field">
             <label for="vipAccount" data-i18n="vip.modal.account">账号</label>
             <input type="text" id="vipAccount" autocomplete="username" data-i18n-attr="placeholder:vip.modal.accountPlaceholder" placeholder="手机号 / 邮箱">
@@ -42,7 +42,7 @@
         <div id="vipStepSuccess" class="vip-modal__step vip-modal__success" hidden>
           <p class="vip-modal__success-icon">✓</p>
           <h2 class="vip-modal__title" data-i18n="vip.modal.successTitle">付款成功</h2>
-          <p class="vip-modal__success-text" data-i18n="vip.modal.successText">感谢支持识刻！超级大会员权益已生效。</p>
+          <p class="vip-modal__success-text" data-i18n="vip.modal.successText">感谢支持识刻！识刻 Plus 权益已生效。</p>
           <button type="button" class="btn btn--primary vip-modal__submit" id="vipDone" data-i18n="vip.modal.done">完成</button>
         </div>
       </div>

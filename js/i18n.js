@@ -7,12 +7,12 @@
 
   const translations = {
     'meta.title': {
-      zh: '识刻 — 你的情绪，不该自己扛',
-      en: 'Soulmark — You Shouldn\'t Carry It Alone'
+      zh: '识刻 — 为 AI 时代构建关系智能',
+      en: 'Soulmark — Relationship Intelligence for the AI Era'
     },
     'meta.description': {
-      zh: '识刻帮你分析每一段对话，拆解你的自我与内耗',
-      en: 'Soulmark analyzes every conversation to help you understand yourself and stop overthinking.'
+      zh: '识刻通过长期关系记忆，帮助你区分事实与推测，看见关系中的重复模式。',
+      en: 'Soulmark builds long-term relationship memory so you can separate facts from assumptions and see patterns over time.'
     },
     'nav.logoAria': { zh: '识刻首页', en: 'Soulmark Home' },
     'nav.mainAria': { zh: '主导航', en: 'Main navigation' },
@@ -34,34 +34,87 @@
     'theme.green': { zh: '绿色', en: 'Green' },
     'theme.purple': { zh: '紫色', en: 'Purple' },
     'theme.black': { zh: '黑色', en: 'Black' },
-    'hero.eyebrow': { zh: '识刻 · 情绪对话分析', en: 'Soulmark · Conversation Insights' },
-    'hero.titleLine1': { zh: '你的情绪，', en: 'Your feelings' },
-    'hero.titleLine2': { zh: '不该自己扛', en: 'shouldn\'t weigh on you alone' },
+    'hero.eyebrow': { zh: 'AI 时代的关系智能', en: 'Relationship intelligence for the AI era' },
+    'hero.titleLine1': { zh: '看见关系里的规律，', en: 'See the pattern,' },
+    'hero.titleLine2': { zh: '不只是一句话', en: 'not just the message' },
     'hero.subtitle': {
-      zh: '识刻帮你分析每一段对话，拆解你的自我与内耗',
-      en: 'Soulmark helps you analyze every conversation — decode your patterns and quiet the overthinking.'
+      zh: '识刻把零散的对话与感受整理成长期关系记忆，帮助你区分事实、理解和推测，更清醒地行动。',
+      en: 'Soulmark turns scattered conversations and feelings into long-term relationship memory, helping you separate facts, interpretations, and assumptions — then act with clarity.'
     },
-    'hero.cta': { zh: '免费下载App', en: 'Download Free' },
+    'hero.cta': { zh: '开始建立关系记忆', en: 'Build your relationship memory' },
+    'hero.secondaryCta': { zh: '了解它如何工作', en: 'See how it works' },
     'hero.scroll': { zh: '向下探索', en: 'Scroll to explore' },
-    'features.1.title': { zh: '录下来就能分析', en: 'Record it, we\'ll analyze' },
+    'hero.preview.aria': { zh: '关系记忆示例', en: 'Relationship memory example' },
+    'hero.preview.eyebrow': { zh: '关系记忆', en: 'Relationship memory' },
+    'hero.preview.status': { zh: '持续积累中', en: 'Building over time' },
+    'hero.preview.messageLabel': { zh: '今天的对话', en: 'Today\'s conversation' },
+    'hero.preview.message': { zh: '“好的。”', en: '“Okay.”' },
+    'hero.preview.factLabel': { zh: '事实', en: 'Fact' },
+    'hero.preview.fact': { zh: '对方回复了两个字', en: 'They replied with two words' },
+    'hero.preview.patternLabel': { zh: '长期模式', en: 'Pattern over time' },
+    'hero.preview.pattern': { zh: '近 30 天出现过 4 次类似互动', en: '4 similar moments in the past 30 days' },
+    'hero.preview.clarityLabel': { zh: '下一步', en: 'Next step' },
+    'hero.preview.clarity': { zh: '先确认，不急着猜测', en: 'Clarify first. Do not assume.' },
+    'hero.preview.note': {
+      zh: '识刻始终把事实、你的理解与系统推测分开。',
+      en: 'Soulmark always keeps facts, your interpretation, and system inferences separate.'
+    },
+    'features.label': { zh: '从一个瞬间，到一段关系', en: 'From one moment to the whole relationship' },
+    'features.title': {
+      zh: '真正重要的，不是 AI 回答得多快，而是它理解得有多深。',
+      en: 'What matters is not how fast AI answers, but how deeply it understands.'
+    },
+    'features.intro': {
+      zh: '识刻不会用一条消息定义一段关系。它沿着人物、情境与时间线，把一次次互动连接起来。',
+      en: 'Soulmark never defines a relationship from one message. It connects interactions across people, context, and time.'
+    },
+    'features.1.title': { zh: '建立长期关系记忆', en: 'Build long-term relationship memory' },
     'features.1.text': {
-      zh: '上传聊天记录截图或录音，不用自己反复想',
-      en: 'Upload chat screenshots or voice notes — no more replaying conversations in your head.'
+      zh: '记录截图、语音、感受与重要事件，按人物和时间线慢慢积累。',
+      en: 'Save screenshots, voice notes, feelings, and meaningful events, organized by person and timeline.'
     },
-    'features.2.title': { zh: '认出那些让你不舒服的瞬间', en: 'Spot the moments that feel off' },
+    'features.2.title': { zh: '分清事实与推测', en: 'Separate facts from assumptions' },
     'features.2.text': {
-      zh: 'AI帮你找到人际关系中的潜在优势与劣势',
-      en: 'AI surfaces the hidden dynamics — what helps and what drains you in every relationship.'
+      zh: '把真实发生的事、你的理解与 AI 推测分开，减少无依据的自我怀疑。',
+      en: 'Keep what happened, what you understood, and what AI inferred distinct — with less unsupported self-doubt.'
     },
-    'features.3.title': { zh: '有个伙伴陪你复盘', en: 'A companion to reflect with' },
+    'features.3.title': { zh: '做出更清醒的行动', en: 'Act with greater clarity' },
     'features.3.text': {
-      zh: '和识刻陪伴聊聊，它不会评判你',
-      en: 'Talk it through with Soulmark. No judgment, just clarity.'
+      zh: '从重复模式中找到真正有效的沟通方式，也看见需要重新建立的边界。',
+      en: 'Learn which communication choices actually help, and where a clearer boundary may be needed.'
     },
-    'cta.label': { zh: '准备好了吗', en: 'Ready when you are' },
-    'cta.title1': { zh: '让识刻陪你看清', en: 'Let Soulmark help you see' },
-    'cta.title2': { zh: '每一段对话背后的情绪', en: 'what every conversation is really about' },
-    'cta.button': { zh: '识刻能做什么', en: 'What can Soulmark do' },
+    'intelligence.label': { zh: '关系智能循环', en: 'The relationship intelligence loop' },
+    'intelligence.title': {
+      zh: '理解不是一次答案，而是一段持续发生的过程。',
+      en: 'Understanding is not a one-time answer. It is an ongoing process.'
+    },
+    'intelligence.text': {
+      zh: '识刻把每一次真实行动的结果带回系统，让未来的理解更贴近你，而不是套用同一套标准评判所有人。',
+      en: 'Soulmark learns from the outcome of real actions, so future insight becomes more personal — never a single standard applied to everyone.'
+    },
+    'intelligence.messageLabel': { zh: '收到一条消息', en: 'A message arrives' },
+    'intelligence.message': { zh: '“好的。”', en: '“Okay.”' },
+    'intelligence.factLabel': { zh: '事实', en: 'Fact' },
+    'intelligence.fact': { zh: '对方今天回复得很简短', en: 'Their reply was brief today' },
+    'intelligence.thoughtLabel': { zh: '我的理解', en: 'My interpretation' },
+    'intelligence.thought': { zh: '他是不是对我失望了？', en: 'Are they disappointed in me?' },
+    'intelligence.patternLabel': { zh: '长期模式', en: 'Pattern over time' },
+    'intelligence.pattern': { zh: '类似情况集中出现在项目截止前', en: 'Similar moments cluster around project deadlines' },
+    'intelligence.stepsAria': { zh: '关系智能循环的五个步骤', en: 'Five steps in the relationship intelligence loop' },
+    'intelligence.step1': { zh: '记住', en: 'Remember' },
+    'intelligence.step1Text': { zh: '保存真实互动', en: 'Capture real moments' },
+    'intelligence.step2': { zh: '理解', en: 'Understand' },
+    'intelligence.step2Text': { zh: '看见重复模式', en: 'See recurring patterns' },
+    'intelligence.step3': { zh: '行动', en: 'Act' },
+    'intelligence.step3Text': { zh: '选择沟通与边界', en: 'Choose words and boundaries' },
+    'intelligence.step4': { zh: '反思', en: 'Reflect' },
+    'intelligence.step4Text': { zh: '记录真实结果', en: 'Record what happened' },
+    'intelligence.step5': { zh: '成长', en: 'Grow' },
+    'intelligence.step5Text': { zh: '让理解越来越准', en: 'Make insight more personal' },
+    'cta.label': { zh: '从今天开始积累', en: 'Start building today' },
+    'cta.title1': { zh: '人们记住的是一个个瞬间，', en: 'We remember individual moments.' },
+    'cta.title2': { zh: '真正塑造关系的是重复的模式。', en: 'Relationships are shaped by recurring patterns.' },
+    'cta.button': { zh: '体验识刻如何看见模式', en: 'See how Soulmark finds patterns' },
 
     'experience.meta.title': { zh: '识刻能做什么 — 识刻', en: 'What can Soulmark do — Soulmark' },
     'experience.meta.description': {
@@ -88,39 +141,39 @@
       en: '© 2026 Soulmark. Your conversations always belong to you.'
     },
     'footer.tagline': {
-      zh: '看清每一段对话，也更温柔地理解自己。',
-      en: 'See every conversation clearly, and understand yourself with more kindness.'
+      zh: '看见规律，理解关系，更清醒地行动。',
+      en: 'See the pattern. Understand the relationship. Act with clarity.'
     },
     'footer.cta': { zh: '体验识刻', en: 'Experience Soulmark' },
     'footer.explore': { zh: '探索', en: 'Explore' },
     'footer.experience': { zh: '互动体验', en: 'Experience' },
     'footer.company': { zh: '识刻', en: 'Soulmark' },
-    'footer.note': { zh: '为更平静的对话而设计。', en: 'Designed for calmer conversations.' },
+    'footer.note': { zh: '为更真实、健康、有力量的关系而设计。', en: 'Designed for more honest, healthy, and empowered relationships.' },
     'footer.navAria': { zh: '页脚导航', en: 'Footer navigation' },
     'mascot.aria': { zh: '点击和识刻打招呼', en: 'Say hi to Soulmark' },
     'mascot.msg1': { zh: '嗨，我是识刻！', en: 'Hi, I\'m Soulmark!' },
-    'mascot.msg2': { zh: '有任何社交问题都找我！', en: 'Got social questions? Ask me!' },
-    'mascot.msg3': { zh: '不要焦虑内耗呀～', en: 'Don\'t overthink it~' },
-    'mascot.msg4': { zh: '记得常来找我复盘哦～', en: 'Come debrief with me anytime~' },
+    'mascot.msg2': { zh: '我们先分清事实和猜测。', en: 'Let\'s separate facts from assumptions.' },
+    'mascot.msg3': { zh: '一次对话不是整段关系。', en: 'One conversation is not the whole relationship.' },
+    'mascot.msg4': { zh: '慢慢记录，规律才会出现。', en: 'Patterns emerge when you keep a record.' },
     'mascot.msg5': { zh: '你值得被好好理解。', en: 'You deserve to be understood.' },
     'welcome.title': {
-      zh: '嗨！我是识刻，你的社交状态好助手！',
-      en: 'Hi! I\'m Soulmark, your social wellness companion!'
+      zh: '嗨，我是识刻。我们一起把关系看清楚。',
+      en: 'Hi, I\'m Soulmark. Let\'s see your relationships more clearly.'
     },
     'welcome.text': {
-      zh: '上传聊天记录、复盘对话、看清每一段关系——有我在，你不用一个人内耗。',
-      en: 'Upload chats, debrief conversations, see your relationships clearly — you don\'t have to overthink alone.'
+      zh: '我会记住重要互动，帮你分清事实与猜测，并从时间里看见真正的模式。',
+      en: 'I remember meaningful interactions, separate facts from assumptions, and help patterns emerge over time.'
     },
     'welcome.cta': { zh: '开始探索', en: 'Let\'s explore' },
 
     'download.meta.title': { zh: '下载识刻App — 识刻', en: 'Download Soulmark App — Soulmark' },
     'download.meta.description': {
-      zh: '下载识刻，开始你的第一次对话分析',
-      en: 'Download Soulmark and run your first conversation analysis.'
+      zh: '下载识刻，开始建立你的关系记忆',
+      en: 'Download Soulmark and start building your relationship memory.'
     },
     'download.eyebrow': { zh: '识刻App', en: 'Soulmark App' },
     'download.title': { zh: '现在就下载识刻', en: 'Download Soulmark Now' },
-    'download.subtitle': { zh: '试试你的第一次对话分析', en: 'Try your first conversation analysis' },
+    'download.subtitle': { zh: '从一次真实互动开始，慢慢看见关系里的规律', en: 'Start with one real interaction and let patterns emerge over time' },
     'download.channels.label': { zh: '下载渠道', en: 'Download' },
     'download.appstore.label': { zh: '下载自', en: 'Download on the' },
     'download.platform.note': {
@@ -134,29 +187,29 @@
       zh: '第一次打开 App 会有几页引导，大约两三分钟就能看到第一次分析结果。什么都不用准备，有聊天记录或者随便一段录音就行。',
       en: 'First launch includes a short onboarding — your first analysis takes about 2–3 minutes. No prep needed: a chat screenshot or a quick voice note is enough.'
     },
-    'download.mock.title': { zh: '对话分析', en: 'Analysis' },
+    'download.mock.title': { zh: '关系洞察', en: 'Relationship insight' },
     'download.mock.chat1': { zh: '「你怎么又这样了…」', en: '"Why are you like this again…"' },
-    'download.mock.chat2': { zh: '⚠ 这句话可能让你感到被否定', en: '⚠ This line may feel dismissive' },
+    'download.mock.chat2': { zh: '事实：这句话带有否定表达', en: 'Fact: the message uses dismissive language' },
     'download.mock.insight': {
-      zh: '建议：先确认对方的真实意图，再决定要不要回应。',
-      en: 'Tip: Clarify their intent before deciding how to respond.'
+      zh: '下一步：先确认对方的真实意图，再决定如何回应。',
+      en: 'Next step: clarify their intent before deciding how to respond.'
     },
     'download.features.label': { zh: 'App 功能', en: 'App Features' },
     'download.features.title': { zh: '识刻能帮你做什么', en: 'What Soulmark Does for You' },
-    'download.f1.title': { zh: '录一段，就知道哪里不对劲', en: 'Upload once, spot what feels off' },
+    'download.f1.title': { zh: '记录重要互动', en: 'Capture meaningful interactions' },
     'download.f1.text': {
-      zh: '聊天记录截图、录音、或者随便写几段话，AI 会自动找出关系里可能让你不舒服的地方。不用自己反复琢磨，AI 帮你看一遍。',
-      en: 'Screenshots, voice notes, or a few lines of text — AI flags what might feel wrong in a relationship. No more spinning in circles.'
+      zh: '上传聊天截图、语音笔记或写下感受。识刻会按人物、情境和时间线，把零散信息整理成可以长期积累的关系记忆。',
+      en: 'Add screenshots, voice notes, or feelings. Soulmark organizes them by person, context, and timeline into memory that grows with you.'
     },
-    'download.f2.title': { zh: '有个伙伴陪你复盘', en: 'A companion to debrief with' },
+    'download.f2.title': { zh: '区分事实、理解与推测', en: 'Separate facts, interpretations, and inferences' },
     'download.f2.text': {
-      zh: '每次聊完觉得心累，可以找「识刻陪伴」聊一聊。它会引导你复盘，也可以提前模拟一场难的对话。它不会骂你笨，也不会说你想太多。',
-      en: 'When a chat leaves you drained, talk it through with Soulmark. It guides reflection and lets you rehearse hard conversations — no judgment.'
+      zh: '识刻不会替你判断谁对谁错。它把真实发生的事、你的理解和系统推测分别呈现，让结论更诚实，也更可解释。',
+      en: 'Soulmark does not decide who is right. It presents what happened, what you understood, and what the system inferred as distinct layers.'
     },
-    'download.f3.title': { zh: '慢慢看清你的关系网', en: 'See your relationship map over time' },
+    'download.f3.title': { zh: '从长期模式走向行动', en: 'Turn long-term patterns into action' },
     'download.f3.text': {
-      zh: '用久了，识刻会帮你整理出你和不同人的相处模式。哪些关系让你越来越轻松，哪些让你越来越累，时间长了会看得越来越清楚。',
-      en: 'Over time, Soulmark maps how you relate to different people — what energizes you and what drains you.'
+      zh: '随着记录积累，识刻会发现哪些场景反复触发焦虑、哪些行动真正改善了关系，以及哪些边界需要被重新建立。',
+      en: 'As memory grows, Soulmark reveals recurring triggers, actions that genuinely helped, and boundaries that may need to be rebuilt.'
     },
     'download.cta': { zh: '立即下载', en: 'Download Now' },
 
@@ -166,27 +219,27 @@
       en: 'Simple, transparent Soulmark membership pricing.'
     },
     'pricing.eyebrow': { zh: 'Pricing', en: 'Pricing' },
-    'pricing.title': { zh: '简单直接的价格', en: 'Simple, Straightforward Pricing' },
-    'pricing.subtitle': { zh: '没有隐藏收费，按你喜欢的方式选', en: 'No hidden fees — choose what fits you' },
-    'pricing.basic.tier': { zh: '普通会员', en: 'Basic' },
+    'pricing.title': { zh: '让理解随着时间增长', en: 'Insight that grows more valuable over time' },
+    'pricing.subtitle': { zh: '先免费开始，需要更长记忆与更深分析时再升级', en: 'Start free. Upgrade when you want longer memory and deeper insight.' },
+    'pricing.basic.tier': { zh: '免费版', en: 'Free' },
     'pricing.basic.price': { zh: '0 元', en: 'Free' },
     'pricing.basic.sub': { zh: '永久免费', en: 'Forever free' },
-    'pricing.basic.f1': { zh: '上传对话分析和基础话术识别', en: 'Conversation analysis & basic pattern detection' },
-    'pricing.basic.f2': { zh: '每月 3 次复盘聊天', en: '3 debrief chats per month' },
-    'pricing.basic.f3': { zh: '可以看看关系图谱的样子', en: 'Preview your relationship map' },
+    'pricing.basic.f1': { zh: '建立基础关系档案', en: 'Build foundational relationship profiles' },
+    'pricing.basic.f2': { zh: '记录重要互动与感受', en: 'Record meaningful interactions and feelings' },
+    'pricing.basic.f3': { zh: '体验完整关系反思流程', en: 'Experience the full relationship reflection flow' },
     'pricing.basic.cta': { zh: '开始免费使用', en: 'Start Free' },
     'pricing.pro.badge': { zh: '推荐', en: 'Popular' },
-    'pricing.pro.tier': { zh: '超级大会员', en: 'Super Member' },
-    'pricing.pro.price': { zh: '¥19', en: '$2.99' },
+    'pricing.pro.tier': { zh: '识刻 Plus', en: 'Soulmark Plus' },
+    'pricing.pro.price': { zh: '¥19', en: '¥19' },
     'pricing.pro.unit': { zh: '/月', en: '/mo' },
     'pricing.pro.sub': { zh: '按年付 ¥149/年（平均一个月 12 块多）', en: '¥149/year (about ¥12/month)' },
     'pricing.pro.note': { zh: '每天不到 5 毛钱', en: 'Less than ¥0.50 a day' },
-    'pricing.pro.f1': { zh: '无限次复盘聊天', en: 'Unlimited debrief chats' },
-    'pricing.pro.f2': { zh: '无限次情景模拟（沙盒复盘）', en: 'Unlimited scenario simulations' },
-    'pricing.pro.f3': { zh: '性格与社交特征深度分析', en: 'Deep personality & social trait analysis' },
-    'pricing.pro.f4': { zh: '人格自测，基于性格的个性化建议', en: 'Personality tests & tailored advice' },
-    'pricing.pro.f5': { zh: '导出分析报告', en: 'Export analysis reports' },
-    'pricing.pro.cta': { zh: '升级到超级大会员', en: 'Upgrade to Super Member' },
+    'pricing.pro.f1': { zh: '更长时间的关系记忆', en: 'Longer relationship memory' },
+    'pricing.pro.f2': { zh: '更深入的长期模式分析', en: 'Deeper long-term pattern analysis' },
+    'pricing.pro.f3': { zh: '完整关系成长报告', en: 'Complete relationship growth reports' },
+    'pricing.pro.f4': { zh: '困难沟通场景推演', en: 'Difficult-conversation rehearsal' },
+    'pricing.pro.f5': { zh: '更高级的隐私保护选项', en: 'Advanced privacy options' },
+    'pricing.pro.cta': { zh: '升级到识刻 Plus', en: 'Upgrade to Soulmark Plus' },
     'pricing.footer': {
       zh: '支持微信支付和支付宝。订阅后随时可以取消，取消后会员到期才失效，不会马上不能用。',
       en: 'WeChat Pay & Alipay supported. Cancel anytime — benefits last until the end of your billing period.'
@@ -196,23 +249,23 @@
     'about.meta.description': { zh: '了解识刻的故事与团队', en: 'The story and team behind Soulmark' },
     'about.eyebrow': { zh: 'Our Story', en: 'Our Story' },
     'about.title': { zh: '我们是谁', en: 'Who We Are' },
-    'about.subtitle': { zh: '为什么做识刻，以及我们和你一样', en: 'Why we built Soulmark — and why we get it' },
+    'about.subtitle': { zh: '我们想让科技帮助人们更好地理解彼此', en: 'We want technology to help people understand one another better' },
     'about.story1': {
-      zh: '很多人有过这种感觉——和某个人聊完天，明明没吵架，但就是很累。说不上哪里不对，但胸口闷闷的。想找人说，怕对方觉得自己想太多。想写下来，也不知道从哪里写起。',
-      en: 'Many of us know the feeling — you finish a chat without arguing, yet you feel exhausted. Something feels off, but you can\'t name it. You want to talk to someone, but worry they\'ll say you\'re overthinking.'
+      zh: '我们生活在连接最紧密的时代，沟通越来越快，理解却越来越难。一条普通消息可能在脑海里停留几个小时，一次次没有解决的误会也会慢慢改变一段关系。',
+      en: 'We live in the most connected era, yet faster communication has not made understanding easier. One ordinary message can linger for hours; unresolved misunderstandings can quietly reshape a relationship.'
     },
     'about.story2': {
-      zh: '我们也经历过这些。晚上躺在床上反复想「我是不是太敏感了」、「那句话到底是什么意思」。后来我们觉得，与其自己硬扛，不如做一个工具，帮自己把这些乱糟糟的想法理清楚。',
-      en: 'We\'ve been there too — lying awake replaying "Am I too sensitive?" and "What did they really mean?" We decided: instead of carrying it alone, build something to help sort the mess.'
+      zh: '现有工具往往只能看到一个瞬间：日记能够记住，却很难主动解释；通用 AI 能够解释，却通常无法长期记住。真正缺少的，是一个帮助个人理解关系的工具。',
+      en: 'Most tools see only a moment. Journals remember but rarely explain; general AI explains but usually does not remember for long. What is missing is a tool built to help individuals understand relationships.'
     },
     'about.story3': {
-      zh: '识刻就是这么开始的。它不是一个高高在上的专家，它更像一个陪你一起复盘的朋友。你不必再一个人想太多。',
-      en: 'That\'s how Soulmark started. Not a distant expert — more like a friend who debriefs with you. You don\'t have to overthink alone anymore.'
+      zh: '所以我们创造了识刻：一套面向个人的关系智能系统。它不替你判断谁对谁错，而是帮助你记得更准确、思考得更诚实、行动得更清醒。',
+      en: 'So we created Soulmark: a personal relationship intelligence system. It does not decide who is right. It helps you remember more accurately, think more honestly, and act with clarity.'
     },
     'about.team.title': { zh: '我们是谁', en: 'Our Team' },
     'about.team.text': {
-      zh: '我们是一群在校中学生。我们不是专家，但识刻是我们最想给自己用的产品。我们相信，很多关系里的「累」，不是你不正常，而是对方的话术本身就有问题。',
-      en: 'We\'re a team of high school students. We\'re not experts — but Soulmark is the product we wished we had. We believe the exhaustion in many relationships isn\'t you being "too much" — it\'s often the other person\'s words.'
+      zh: '我们是一支由学生、开发者与指导老师组成的年轻团队。我们不想用统一标准评判每一段关系，而是希望把长期记忆、可解释 AI 与真实行动反馈连接起来。',
+      en: 'We are a young team of students, developers, and mentors. We do not want one standard to judge every relationship; we connect long-term memory, explainable AI, and feedback from real action.'
     },
     'about.reviews.label': { zh: '用户评价', en: 'What People Say' },
     'about.reviews.title': { zh: '他们这样说', en: 'Words from Our Users' },
@@ -297,8 +350,8 @@
     },
     'about.review7.author': { zh: '— 小雨，16 岁', en: '— Yu, 16' },
     'about.review8.text': {
-      zh: '「超级大会员的情景模拟，帮我在辞职谈话前练了三遍，最后沟通出奇地顺利。」',
-      en: '"Super Member simulations — I rehearsed my resignation talk three times. It went surprisingly well."'
+      zh: '「识刻 Plus 的情景推演，帮我在辞职谈话前练了三遍，最后沟通出奇地顺利。」',
+      en: '"Soulmark Plus rehearsal helped me practice my resignation talk three times. It went surprisingly well."'
     },
     'about.review8.author': { zh: '— 阿凯，职场新人', en: '— Kai, early career' },
 
@@ -323,13 +376,13 @@
     'product.stickers.title': { zh: '火柴人贴纸套装', en: 'Stick Figure Sticker Pack' },
     'product.case.title': { zh: '识刻手机壳', en: 'Soulmark Phone Case' },
     'product.tote.title': { zh: '识刻帆布托特包', en: 'Soulmark Canvas Tote' },
-    'product.vipBanner.title': { zh: '升级超级大会员', en: 'Upgrade to Super Member' },
+    'product.vipBanner.title': { zh: '升级识刻 Plus', en: 'Upgrade to Soulmark Plus' },
     'product.vipBanner.text': {
-      zh: '无限复盘、情景模拟、深度分析——App 内全部解锁',
-      en: 'Unlimited debriefs, simulations, deep analysis — all unlocked in the app.'
+      zh: '更长关系记忆、深度模式分析与情景推演——App 内全部解锁',
+      en: 'Longer memory, deeper pattern analysis, and conversation rehearsal — all unlocked in the app.'
     },
     'product.vipBanner.cta': { zh: '去充值会员', en: 'Subscribe' },
-    'vip.modal.title': { zh: '开通超级大会员', en: 'Become a Super Member' },
+    'vip.modal.title': { zh: '开通识刻 Plus', en: 'Get Soulmark Plus' },
     'vip.modal.close': { zh: '关闭', en: 'Close' },
     'vip.modal.account': { zh: '账号', en: 'Account' },
     'vip.modal.accountPlaceholder': { zh: '手机号 / 邮箱', en: 'Phone or email' },
@@ -340,7 +393,7 @@
     'vip.modal.payHint': { zh: '请使用微信扫描收款码完成支付', en: 'Scan the QR code with WeChat to pay' },
     'vip.modal.paid': { zh: '我已付款', en: 'I have paid' },
     'vip.modal.successTitle': { zh: '付款成功', en: 'Payment Successful' },
-    'vip.modal.successText': { zh: '感谢支持识刻！超级大会员权益已生效。', en: 'Thanks for supporting Soulmark! Your Super Member benefits are active.' },
+    'vip.modal.successText': { zh: '感谢支持识刻！识刻 Plus 权益已生效。', en: 'Thanks for supporting Soulmark! Your Soulmark Plus benefits are active.' },
     'vip.modal.done': { zh: '完成', en: 'Done' },
     'vip.modal.needAccount': { zh: '请填写账号', en: 'Please enter your account' },
     'vip.modal.needPassword': { zh: '请填写密码', en: 'Please enter your password' },
@@ -399,8 +452,8 @@
       en: 'Thank you for supporting Soulmark! A confirmation email will be sent to you.'
     },
     'checkout.backHome': { zh: '返回首页', en: 'Back to Home' },
-    'checkout.vipMonthly': { zh: '超级大会员 · 月付', en: 'Super Member · Monthly' },
-    'checkout.vipYearly': { zh: '超级大会员 · 年付', en: 'Super Member · Yearly' },
+    'checkout.vipMonthly': { zh: '识刻 Plus · 月付', en: 'Soulmark Plus · Monthly' },
+    'checkout.vipYearly': { zh: '识刻 Plus · 年付', en: 'Soulmark Plus · Yearly' },
     'checkout.unknownItem': { zh: '识刻商品', en: 'Soulmark Item' },
     'checkout.meta.keychain': { zh: '联名周边 · 金属钥匙扣', en: 'Merch · Metal keychain' },
     'checkout.meta.tshirt': { zh: '联名周边 · 纯棉 T 恤', en: 'Merch · Cotton tee' },
@@ -435,10 +488,10 @@
       zh: '不能。识刻是做关系分析和对话复盘的，不是用来治病的。如果你觉得自己需要专业帮助，我们会给你推荐正规的心理咨询渠道。',
       en: 'No. Soulmark is for relationship analysis and conversation debriefs, not medical treatment. If you need professional help, we\'ll point you to licensed resources.'
     },
-    'help.q5': { zh: '普通会员和超级大会员有什么区别？', en: 'Basic vs Super Member?' },
+    'help.q5': { zh: '免费版和识刻 Plus 有什么区别？', en: 'Free vs Soulmark Plus?' },
     'help.a5': {
-      zh: '普通会员可以上传对话看基础分析，每个月可以免费复盘 3 次。超级大会员可以无限次复盘、玩情景模拟、做性格分析、拿到基于你性格的个性化建议。详见价格页。',
-      en: 'Basic: upload chats for basic analysis, 3 debriefs/month. Super Member: unlimited debriefs, simulations, personality insights, and tailored advice. See Pricing.'
+      zh: '免费版可以建立基础关系档案、记录重要互动，并体验完整反思流程。识刻 Plus 提供更长关系记忆、深度模式分析、成长报告、情景推演和高级隐私选项。详见价格页。',
+      en: 'Free includes basic profiles, meaningful interaction records, and the complete reflection flow. Soulmark Plus adds longer memory, deeper pattern analysis, growth reports, rehearsal, and advanced privacy options.'
     },
     'help.q6': { zh: '怎么取消订阅？', en: 'How do I cancel?' },
     'help.a6': {

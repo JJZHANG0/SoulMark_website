@@ -54,7 +54,7 @@
   left: 50%;
   transform: translateX(-50%) translateY(12px);
   font-family: var(--font-display);
-  font-size: clamp(1.1rem, 2.5vw, 1.45rem);
+  font-size: 1.45rem;
   font-style: italic;
   color: var(--color-brown-700);
   opacity: 0;
@@ -241,6 +241,10 @@
 }
 
 @media (max-width: 640px) {
+  .experience-success {
+    font-size: 1.15rem;
+  }
+
   .experience-spike:nth-child(odd) {
     --radius: min(32vw, 138px);
   }
