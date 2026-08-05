@@ -414,7 +414,7 @@
 .pricing-card__mascot-note {
   font-size: 0.8125rem;
   color: var(--color-text-light);
-  font-style: italic;
+  font-style: normal;
   margin-top: -16px;
   margin-bottom: 20px;
 }
@@ -428,6 +428,10 @@
   text-align: center;
   margin-top: 12px;
   font-size: 0.8125rem;
+}
+
+.pricing-card__yearly-link--placeholder {
+  visibility: hidden;
 }
 
 .pricing-card__yearly-link a,
@@ -563,7 +567,7 @@
   color: var(--color-text);
   line-height: 1.7;
   margin-bottom: 12px;
-  font-style: italic;
+  font-style: normal;
 }
 
 .review-bubble__author {

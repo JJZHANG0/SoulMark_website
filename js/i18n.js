@@ -44,21 +44,6 @@
     'hero.cta': { zh: '开始建立关系记忆', en: 'Build your relationship memory' },
     'hero.secondaryCta': { zh: '了解它如何工作', en: 'See how it works' },
     'hero.scroll': { zh: '向下探索', en: 'Scroll to explore' },
-    'hero.preview.aria': { zh: '关系记忆示例', en: 'Relationship memory example' },
-    'hero.preview.eyebrow': { zh: '关系记忆', en: 'Relationship memory' },
-    'hero.preview.status': { zh: '持续积累中', en: 'Building over time' },
-    'hero.preview.messageLabel': { zh: '今天的对话', en: 'Today\'s conversation' },
-    'hero.preview.message': { zh: '“好的。”', en: '“Okay.”' },
-    'hero.preview.factLabel': { zh: '事实', en: 'Fact' },
-    'hero.preview.fact': { zh: '对方回复了两个字', en: 'They replied with two words' },
-    'hero.preview.patternLabel': { zh: '长期模式', en: 'Pattern over time' },
-    'hero.preview.pattern': { zh: '近 30 天出现过 4 次类似互动', en: '4 similar moments in the past 30 days' },
-    'hero.preview.clarityLabel': { zh: '下一步', en: 'Next step' },
-    'hero.preview.clarity': { zh: '先确认，不急着猜测', en: 'Clarify first. Do not assume.' },
-    'hero.preview.note': {
-      zh: '识刻始终把事实、你的理解与系统推测分开。',
-      en: 'Soulmark always keeps facts, your interpretation, and system inferences separate.'
-    },
     'features.label': { zh: '从一个瞬间，到一段关系', en: 'From one moment to the whole relationship' },
     'features.title': {
       zh: '真正重要的，不是 AI 回答得多快，而是它理解得有多深。',

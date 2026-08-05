@@ -511,7 +511,7 @@
 
 .team-member__name span:last-child {
   font-size: 1.35rem;
-  font-style: italic;
+  font-style: normal;
   font-weight: 400;
   color: var(--color-brown-500);
   letter-spacing: 0.04em;
