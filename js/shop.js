@@ -63,6 +63,26 @@
         { id: 'coffee', labelKey: 'product.style.coffee' },
         { id: 'texture', labelKey: 'product.style.texture' }
       ]
+    },
+    mug: {
+      price: 59,
+      titleKey: 'product.mug.title',
+      images: ['images/products/mug.webp', 'images/products/mug-alt.webp']
+    },
+    notebook: {
+      price: 45,
+      titleKey: 'product.notebook.title',
+      images: ['images/products/notebook.webp', 'images/products/notebook-alt.webp']
+    },
+    cap: {
+      price: 79,
+      titleKey: 'product.cap.title',
+      images: ['images/products/cap.webp', 'images/products/cap-alt.webp']
+    },
+    plush: {
+      price: 99,
+      titleKey: 'product.plush.title',
+      images: ['images/products/plush.webp', 'images/products/plush-alt.webp']
     }
   };
 

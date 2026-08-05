@@ -342,8 +342,8 @@
 
     'product.meta.title': { zh: '周边好物 — 识刻', en: 'Merch — Soulmark' },
     'product.meta.description': {
-      zh: '识刻联名周边：钥匙扣、T恤、雨伞等',
-      en: 'Soulmark merch: keychains, tees, umbrellas, and more.'
+      zh: '识刻联名周边：钥匙扣、服饰、文具与陪伴好物',
+      en: 'Soulmark merch: accessories, apparel, stationery, and comforting companions.'
     },
     'product.eyebrow': { zh: '识刻 Shop', en: 'Soulmark Shop' },
     'product.title': { zh: '小识刻，想多陪陪你', en: 'Little Soulmark, always nearby' },
@@ -351,7 +351,7 @@
       zh: '联名周边与实用小物，把陪伴感带到日常里',
       en: 'Merch and everyday items that bring Soulmark\'s warmth into daily life.'
     },
-    'product.count': { zh: '6 件精选周边', en: '6 curated items' },
+    'product.count': { zh: '10 件精选周边', en: '10 curated items' },
     'product.appLink': { zh: '了解识刻 App →', en: 'About the Soulmark App →' },
     'product.shipping': { zh: '满 ¥99 包邮', en: 'Free shipping over ¥99' },
     'product.buy': { zh: '立即购买', en: 'Buy Now' },
@@ -361,6 +361,10 @@
     'product.stickers.title': { zh: '火柴人贴纸套装', en: 'Stick Figure Sticker Pack' },
     'product.case.title': { zh: '识刻手机壳', en: 'Soulmark Phone Case' },
     'product.tote.title': { zh: '识刻帆布托特包', en: 'Soulmark Canvas Tote' },
+    'product.mug.title': { zh: '识刻陶瓷马克杯', en: 'Soulmark Ceramic Mug' },
+    'product.notebook.title': { zh: '识刻随身笔记本', en: 'Soulmark Pocket Notebook' },
+    'product.cap.title': { zh: '识刻刺绣棒球帽', en: 'Soulmark Embroidered Cap' },
+    'product.plush.title': { zh: '小识刻毛绒公仔', en: 'Little Soulmark Plush' },
     'product.vipBanner.title': { zh: '升级识刻 Plus', en: 'Upgrade to Soulmark Plus' },
     'product.vipBanner.text': {
       zh: '更长关系记忆、深度模式分析与情景推演——App 内全部解锁',
