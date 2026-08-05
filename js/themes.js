@@ -1,22 +1,31 @@
 (function () {
   'use strict';
 
-  const ACCENTS = ['cyan', 'pink'];
-  const THEME_SESSION_KEY = 'soulmark-theme-session-v4';
+  const ACCENTS = ['blue', 'pink'];
+  const THEME_SESSION_KEY = 'soulmark-theme-session-v5';
+  const LEGACY_THEME_SESSION_KEY = 'soulmark-theme-session-v4';
   const THEME_DURATION_MS = 30 * 60 * 1000;
   const systemMode = window.matchMedia?.('(prefers-color-scheme: dark)');
 
-  function randomAccent() {
-    return ACCENTS[Math.floor(Math.random() * ACCENTS.length)];
+  function normalizeAccent(accent) {
+    if (accent === 'cyan') return 'blue';
+    return ACCENTS.includes(accent) ? accent : null;
+  }
+
+  function randomAccent(previousAccent) {
+    const available = previousAccent
+      ? ACCENTS.filter((accent) => accent !== previousAccent)
+      : ACCENTS;
+    return available[Math.floor(Math.random() * available.length)];
   }
 
   function preferredMode() {
     return systemMode?.matches ? 'night' : 'day';
   }
 
-  function createSession() {
+  function createSession(previousAccent) {
     return {
-      accent: randomAccent(),
+      accent: randomAccent(previousAccent),
       expiresAt: Date.now() + THEME_DURATION_MS
     };
   }
@@ -26,11 +35,14 @@
 
     try {
       const saved = JSON.parse(localStorage.getItem(THEME_SESSION_KEY));
-      if (ACCENTS.includes(saved?.accent) && saved.expiresAt > now) {
-        return saved;
+      const savedAccent = normalizeAccent(saved?.accent);
+      if (savedAccent && saved.expiresAt > now) {
+        return { ...saved, accent: savedAccent };
       }
 
-      const next = createSession();
+      const legacy = JSON.parse(localStorage.getItem(LEGACY_THEME_SESSION_KEY));
+      const previousAccent = savedAccent || normalizeAccent(legacy?.accent);
+      const next = createSession(previousAccent);
       localStorage.setItem(THEME_SESSION_KEY, JSON.stringify(next));
       return next;
     } catch (error) {
@@ -72,7 +84,7 @@
   }
 
   function applyTheme(accentId) {
-    currentSession.accent = ACCENTS.includes(accentId) ? accentId : 'cyan';
+    currentSession.accent = normalizeAccent(accentId) || 'blue';
     applyAppearance(true);
   }
 

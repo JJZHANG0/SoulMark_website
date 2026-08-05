@@ -78,6 +78,7 @@
 }
 
 :root,
+[data-accent="blue"],
 [data-accent="cyan"] {
   --color-accent: #10C9C5;
   --color-accent-strong: #168CF4;
