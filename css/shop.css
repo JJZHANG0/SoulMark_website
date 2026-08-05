@@ -1260,7 +1260,7 @@
   box-shadow: var(--shadow-soft);
 }
 
-/* ── About first-visit guide ── */
+/* ── About entry guide ── */
 
 .about-guide-active .page-hero__action {
   position: relative;

@@ -284,7 +284,7 @@
       en: '"Sometimes you just need a quiet place to sort through the mess in your head."'
     },
     'about.teamBtn': { zh: 'Meet the Team', en: 'Meet the Team' },
-    'about.guide.hint': { zh: '先点这里，认识团队', en: 'Start here — Meet the Team' },
+    'about.guide.hint': { zh: '请点击 TEAM，查看团队', en: 'Click TEAM to meet the team' },
     'about.member.openBio': { zh: '查看介绍', en: 'View bio' },
     'about.member.closeBio': { zh: '关闭介绍', en: 'Close bio' },
     'about.drawer.title': { zh: '识刻团队', en: 'The Soulmark Team' },
