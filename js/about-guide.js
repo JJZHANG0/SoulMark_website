@@ -5,43 +5,31 @@
   if (!body.classList.contains('page-about')) return;
 
   const teamOpen = document.getElementById('teamDrawerOpen');
-  const teamDrawer = document.getElementById('teamDrawer');
   const hint = document.getElementById('aboutGuideHint');
 
-  // Every entry to About starts the team guide for that visit.
+  let completed = false;
+
+  function keepGuideFocus(event) {
+    if (!completed && event.target !== teamOpen) {
+      teamOpen?.focus({ preventScroll: true });
+    }
+  }
+
+  // Every entry to About requires the visitor to open the team drawer first.
   body.classList.add('about-guide-active');
   hint?.removeAttribute('hidden');
-
-  let opened = false;
-  let completed = false;
+  teamOpen?.setAttribute('aria-describedby', 'aboutGuideHint');
+  document.addEventListener('focusin', keepGuideFocus);
+  window.setTimeout(() => teamOpen?.focus({ preventScroll: true }), 320);
 
   function completeGuide() {
     if (completed) return;
     completed = true;
     body.classList.remove('about-guide-active');
     hint?.setAttribute('hidden', '');
+    teamOpen?.removeAttribute('aria-describedby');
+    document.removeEventListener('focusin', keepGuideFocus);
   }
 
-  teamOpen?.addEventListener('click', () => {
-    opened = true;
-  });
-
-  const observeClose = () => {
-    if (!teamDrawer || !opened) return;
-    if (!teamDrawer.classList.contains('is-open')) {
-      completeGuide();
-    }
-  };
-
-  if (teamDrawer) {
-    const observer = new MutationObserver(observeClose);
-    observer.observe(teamDrawer, { attributes: true, attributeFilter: ['class'] });
-  }
-
-  document.getElementById('teamDrawerClose')?.addEventListener('click', () => {
-    if (opened) completeGuide();
-  });
-  document.getElementById('teamDrawerOverlay')?.addEventListener('click', () => {
-    if (opened) completeGuide();
-  });
+  teamOpen?.addEventListener('click', completeGuide);
 })();

@@ -25,8 +25,6 @@
     'nav.cta': { zh: '下载App', en: 'Get the App' },
     'nav.menuOpen': { zh: '打开菜单', en: 'Open menu' },
     'nav.langToggle': { zh: '切换网站语言', en: 'Switch website language' },
-    'theme.mode.toDay': { zh: '切换至日间模式', en: 'Switch to Day mode' },
-    'theme.mode.toNight': { zh: '切换至夜间模式', en: 'Switch to Night mode' },
     'hero.eyebrow': { zh: 'AI 时代的关系智能', en: 'Relationship intelligence for the AI era' },
     'hero.titleLine1': { zh: '看见关系里的规律，', en: 'See the pattern,' },
     'hero.titleLine2': { zh: '不只是一句话', en: 'not just the message' },
