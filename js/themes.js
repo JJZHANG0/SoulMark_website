@@ -2,8 +2,7 @@
   'use strict';
 
   const ACCENTS = ['blue', 'pink'];
-  const THEME_SESSION_KEY = 'soulmark-theme-session-v5';
-  const LEGACY_THEME_SESSION_KEY = 'soulmark-theme-session-v4';
+  const THEME_SESSION_KEY = 'soulmark-theme-session-v6';
   const THEME_DURATION_MS = 30 * 60 * 1000;
   const systemMode = window.matchMedia?.('(prefers-color-scheme: dark)');
 
@@ -12,20 +11,17 @@
     return ACCENTS.includes(accent) ? accent : null;
   }
 
-  function randomAccent(previousAccent) {
-    const available = previousAccent
-      ? ACCENTS.filter((accent) => accent !== previousAccent)
-      : ACCENTS;
-    return available[Math.floor(Math.random() * available.length)];
+  function randomAccent() {
+    return ACCENTS[Math.floor(Math.random() * ACCENTS.length)];
   }
 
   function preferredMode() {
     return systemMode?.matches ? 'night' : 'day';
   }
 
-  function createSession(previousAccent) {
+  function createSession() {
     return {
-      accent: randomAccent(previousAccent),
+      accent: randomAccent(),
       expiresAt: Date.now() + THEME_DURATION_MS
     };
   }
@@ -34,16 +30,14 @@
     const now = Date.now();
 
     try {
-      const saved = JSON.parse(localStorage.getItem(THEME_SESSION_KEY));
+      const saved = JSON.parse(sessionStorage.getItem(THEME_SESSION_KEY));
       const savedAccent = normalizeAccent(saved?.accent);
       if (savedAccent && saved.expiresAt > now) {
         return { ...saved, accent: savedAccent };
       }
 
-      const legacy = JSON.parse(localStorage.getItem(LEGACY_THEME_SESSION_KEY));
-      const previousAccent = savedAccent || normalizeAccent(legacy?.accent);
-      const next = createSession(previousAccent);
-      localStorage.setItem(THEME_SESSION_KEY, JSON.stringify(next));
+      const next = createSession();
+      sessionStorage.setItem(THEME_SESSION_KEY, JSON.stringify(next));
       return next;
     } catch (error) {
       return createSession();
@@ -56,7 +50,7 @@
   function saveSession() {
     currentSession.expiresAt = Date.now() + THEME_DURATION_MS;
     try {
-      localStorage.setItem(THEME_SESSION_KEY, JSON.stringify(currentSession));
+      sessionStorage.setItem(THEME_SESSION_KEY, JSON.stringify(currentSession));
     } catch (error) {
       // The active page still keeps its accent when storage is unavailable.
     }
