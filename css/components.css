@@ -16,7 +16,7 @@
 }
 
 .nav__inner {
-  width: min(var(--content-max), calc(100% - 48px));
+  width: min(var(--content-max), calc(100% - var(--page-gutter) - var(--page-gutter)));
 }
 
 .nav__links {
