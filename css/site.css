@@ -4,35 +4,18 @@
   font-weight: 100 900;
   font-display: swap;
 }
-@font-face {
-  font-family: Instrument;
-  src: url(../assets/fonts/instrument.woff2) format('woff2');
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: Instrument;
-  src: url(../assets/fonts/instrument-italic.woff2) format('woff2');
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-}
 :root {
   --paper: #f7f7f6;
   --bg: #060709;
   --ghost: #b0b2bb;
   --line: #ffffff26;
-  --serif: Instrument, Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif;
+  --sans: Inter, 'Helvetica Neue', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif;
   --gutter: 7.3vw;
   --max: 1510px;
   --bar: 88px;
   color-scheme: dark;
-  font:
-    400 100%/1.55 Inter,
-    'Helvetica Neue',
-    'PingFang SC',
-    'Microsoft Yahei',
-    sans-serif;
+  font: 400 100%/1.55 var(--sans);
+  font-synthesis: none;
   color: var(--paper);
   background: var(--bg);
   scroll-behavior: smooth;
@@ -109,7 +92,7 @@ canvas {
   color: #101020;
   background: #d2def8;
 }
-[lang='zh-CN'] em {
+em {
   font-style: normal;
 }
 svg.defs {
@@ -392,13 +375,13 @@ svg.defs {
 .hero h1,
 h2,
 .display {
-  font-family: var(--serif);
-  font-weight: 400;
-  line-height: 1.01;
-  letter-spacing: -0.034em;
+  font-family: var(--sans);
+  font-weight: 615;
+  line-height: 1.09;
+  letter-spacing: -0.049em;
 }
 .hero h1 {
-  font-size: clamp(4.35rem, min(6.57vw, 11.8vh), 8rem);
+  font-size: clamp(2.7rem, min(4.82vw, 8.9vh), 5.55rem);
   white-space: nowrap;
 }
 .hero h1 em {
@@ -406,13 +389,12 @@ h2,
   background: linear-gradient(98deg, #bfdbff 0%, #cec5e4 53%, #e6c9d6 100%);
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  padding-right: 0.07em;
 }
 .lead,
 .intro {
   font-size: clamp(1.05rem, 1.27vw, 1.29rem);
   line-height: 1.6;
-  font-weight: 380;
+  font-weight: 400;
   color: #b8bac3;
   letter-spacing: -0.012em;
   max-width: 27em;
@@ -566,13 +548,12 @@ html[lang='zh-CN'] .overline {
 :root[lang='zh-CN'] .hero h1,
 :root[lang='zh-CN'] h2,
 :root[lang='zh-CN'] .display {
-  font-family: 'Songti SC', 'STSong', 'Noto Serif CJK SC', serif;
-  font-weight: 400;
-  letter-spacing: 0.025em;
-  line-height: 1.17;
+  font-weight: 600;
+  letter-spacing: -0.022em;
+  line-height: 1.22;
 }
 :root[lang='zh-CN'] .hero h1 {
-  font-size: clamp(4.25rem, 6.4vw, 7.75rem);
+  font-size: clamp(3.25rem, 5.55vw, 6.7rem);
 }
 :root[lang='zh-CN'] .lead {
   max-width: 23em;
@@ -598,7 +579,7 @@ html[lang='zh-CN'] .overline {
   gap: 6%;
 }
 h2 {
-  font-size: clamp(3.7rem, 5.9vw, 7.1rem);
+  font-size: clamp(2.85rem, 4.48vw, 5.1rem);
 }
 .kicker {
   margin-bottom: 25px;
@@ -875,24 +856,23 @@ details[open] summary:before {
 blockquote,
 .memory {
   margin-top: 27px;
-  font-size: clamp(1.6rem, 2.1vw, 2.55rem);
-  font-family: var(--serif);
-  font-style: italic;
-  line-height: 1.24;
+  font-size: clamp(1.175rem, 1.55vw, 1.65rem);
+  font-weight: 490;
+  line-height: 1.46;
+  letter-spacing: -0.022em;
   color: #dfe2ed;
-  max-width: 16em;
-  min-height: 2.55em;
+  max-width: 22em;
+  min-height: 3em;
 }
 html[lang='zh-CN'] blockquote,
 html[lang='zh-CN'] .memory {
   line-height: 1.6;
-  font-style: normal;
-  font-size: 1.35rem;
+  font-size: 1.18rem;
+  letter-spacing: 0;
 }
 .memory {
-  font:
-    400 1.05rem/1.65 Inter,
-    sans-serif;
+  font: 400 1.05rem/1.65 var(--sans);
+  letter-spacing: -0.01em;
   max-width: 26em;
   min-height: 5em;
 }
@@ -1060,7 +1040,7 @@ body:has(dialog[open]) {
     max-width: min(43vw, 25em);
   }
   .hero h1 {
-    font-size: 6.8vw;
+    font-size: 4.85vw;
   }
   .hero-copy {
     padding-block: 144px 118px;
@@ -1131,7 +1111,7 @@ body:has(dialog[open]) {
     min-height: max(660px, 100svh);
   }
   .hero h1 {
-    font-size: 7.4vw;
+    font-size: 5.3vw;
   }
   .silver {
     height: min(100%, 93vw);
@@ -1169,7 +1149,7 @@ body:has(dialog[open]) {
   }
   .chapter h2,
   .tour h2 {
-    font-size: 3.65rem;
+    font-size: clamp(2.2rem, 4.95vw, 2.8rem);
   }
   .chapter .split {
     gap: 4%;
@@ -1230,7 +1210,7 @@ body:has(dialog[open]) {
     padding-block: max(350px, 45svh) 102px;
   }
   .hero h1 {
-    font-size: clamp(2.8rem, 11.05vw, 4.65rem);
+    font-size: clamp(1.7rem, 9.1vw, 3.75rem);
   }
   .overline {
     font-size: 0.7rem;
@@ -1312,7 +1292,7 @@ body:has(dialog[open]) {
     width: 1px;
   }
   :root[lang='zh-CN'] .hero h1 {
-    font-size: clamp(3rem, 12.2vw, 4.8rem);
+    font-size: clamp(2.35rem, 11.45vw, 4.4rem);
   }
   .split,
   .tour .split {
@@ -1328,7 +1308,7 @@ body:has(dialog[open]) {
   .chapter h2,
   .tour h2,
   h2 {
-    font-size: clamp(3.4rem, 12.5vw, 5rem);
+    font-size: clamp(2.25rem, 10.15vw, 4rem);
   }
   .kicker {
     margin-bottom: 16px;
@@ -1438,7 +1418,7 @@ body:has(dialog[open]) {
     padding-block: max(345px, 44svh) 96px;
   }
   .hero h1 {
-    font-size: 12.35vw;
+    font-size: 9.1vw;
   }
 }
 @media (max-width: 365px) {

@@ -53,24 +53,23 @@
   background: var(--quiz-ink);
 }
 .quiz .quiz__heading {
-  font-family: var(--serif, Georgia, serif);
-  font-size: clamp(2rem, 7.5cqi, 2.75rem);
-  line-height: 1.09;
-  font-weight: 400;
-  text-wrap: balance;
-  letter-spacing: -0.012em;
+  font-family: var(--sans);
+  font-size: clamp(1.45rem, 5.6cqi, 2.12rem);
+  line-height: 1.22;
+  font-weight: 580;
+  text-wrap: pretty;
+  letter-spacing: -0.033em;
   color: var(--quiz-ink);
   margin: 1.35rem 0 1.7rem;
   outline: none;
 }
 .quiz:lang(zh) .quiz__heading,
 .quiz:lang(zh) .quiz__prompt {
-  font-family: 'Songti SC', 'Noto Serif SC', 'Source Han Serif SC', STSong, serif;
-  letter-spacing: 0.02em;
+  letter-spacing: 0;
   line-height: 1.4;
 }
 .quiz:lang(zh) .quiz__heading {
-  font-size: clamp(1.6rem, 6cqi, 2.125rem);
+  font-size: clamp(1.4rem, 5.3cqi, 2rem);
 }
 .quiz .quiz__options {
   border-top: 1px solid var(--quiz-line);
@@ -213,7 +212,8 @@
   text-wrap: pretty;
 }
 .quiz .quiz__prompt {
-  font: 400 clamp(1.6rem, 5.4cqi, 2rem) / 1.18 var(--serif, Georgia, serif);
+  font: 550 clamp(1.2rem, 4cqi, 1.5rem) / 1.4 var(--sans);
+  letter-spacing: -0.02em;
   margin: 1.5rem 0;
   color: var(--quiz-ink);
   text-wrap: pretty;

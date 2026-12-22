@@ -7,11 +7,7 @@
   margin: 0 auto;
   padding: clamp(130px, 10vw, 170px) 0 clamp(84px, 10vw, 160px);
   color: var(--shop-ink);
-  font:
-    400 16px/1.5 Inter,
-    -apple-system,
-    BlinkMacSystemFont,
-    sans-serif;
+  font: 400 1rem/1.5 var(--sans);
   font-variant-numeric: tabular-nums;
   text-align: left;
 }
@@ -28,13 +24,12 @@
 }
 .shop h1,
 .shop h2 {
-  font: 400 clamp(70px, 6.4vw, 92px) / 1.04 var(--serif, Georgia, serif);
-  letter-spacing: -0.028em;
+  font: 610 clamp(2.9rem, 5.1vw, 4.8rem) / 1.1 var(--sans);
+  letter-spacing: -0.046em;
   color: var(--shop-ink);
   text-wrap: balance;
 }
 .shop:lang(zh) :is(h1, h2) {
-  font-family: var(--serif, Georgia), 'Songti SC', 'Noto Serif SC', STSong, serif;
   letter-spacing: -0.015em;
   line-height: 1.19;
 }
@@ -249,7 +244,7 @@
   object-fit: cover;
 }
 .shop .shop-summary h2 {
-  font-size: clamp(40px, 4.2vw, 64px);
+  font-size: clamp(1.5rem, 2.72vw, 2.9rem);
 }
 .shop .shop-summary p {
   margin-top: 15px;
@@ -315,7 +310,7 @@
     max-width: 57ch;
   }
   .shop .shop-info h1 {
-    font-size: 56px;
+    font-size: 2.35rem;
   }
   .shop .shop-review {
     max-width: 660px;
@@ -342,7 +337,7 @@
   }
   .shop h1,
   .shop .shop-info h1 {
-    font-size: clamp(46px, 11vw, 64px);
+    font-size: clamp(2rem, 9.3vw, 3.55rem);
   }
   .shop .shop-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -361,7 +356,7 @@
     margin-bottom: 15px;
   }
   .shop .shop-summary h2 {
-    font-size: clamp(32px, 8vw, 46px);
+    font-size: clamp(1.3rem, 5.4vw, 2.2rem);
   }
   .shop .shop-info > p {
     margin: 16px 0 25px;

@@ -186,7 +186,7 @@ export function start() {
     companion.select(focus)
   })
   whenClose('#network', async () => {
-    const { mountNetwork } = await import('./network.js')
+    const { mountNetwork } = await import('./network.js?v=1222b')
     network = mountNetwork($('#network'), selectPerson)
     network.select(person)
   })

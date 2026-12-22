@@ -46,6 +46,7 @@ const stars = Array.from({ length: 176 }, (_, i) => {
 })
 
 export function mountNetwork(container, onPick) {
+  const fontFamily = getComputedStyle(container).fontFamily
   const stage = document.createElement('div')
   stage.style.cssText =
     'position:relative;width:100%;height:100%;overflow:hidden;isolation:isolate;touch-action:pan-y pinch-zoom;user-select:none;cursor:grab'
@@ -62,7 +63,7 @@ export function mountNetwork(container, onPick) {
       all:unset;position:absolute;top:0;left:0;box-sizing:border-box;
       display:flex;align-items:end;justify-content:center;
       width:70px;height:68px;line-height:20px;cursor:pointer;
-      color:#eef4ff;font:500 15px/20px -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
+      color:#eef4ff;font:500 15px/20px ${fontFamily};
       letter-spacing:0.01em;text-shadow:0 0 4px #090b10,0 1px 8px #090b10,0 1px 12px #090b10;
       border-radius:16px;outline-offset:2px;touch-action:pan-y pinch-zoom;`
     button.addEventListener('click', (event) => {
@@ -255,7 +256,7 @@ export function mountNetwork(container, onPick) {
     ctx.fillStyle = '#0d1420'
     ctx.textAlign = 'center'
     ctx.textBaseline = 'middle'
-    ctx.font = `500 ${small ? 15 : 18}px -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif`
+    ctx.font = `500 ${small ? 15 : 18}px ${fontFamily}`
     ctx.fillText(root.lang.startsWith('zh') ? '我' : 'Me', 0, 1)
   }
 

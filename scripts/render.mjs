@@ -20,8 +20,8 @@ for (const file of readdirSync('src').filter((x) => x.endsWith('.html') && x !==
   const main = readFileSync('src/' + file, 'utf8')
   const css = page === 'experience' ? 'first-look' : ['product', 'checkout'].includes(page) ? 'shop' : ''
   const head =
-    (page === 'index' ? '' : '<link rel="stylesheet" href="css/chapters.css">') +
-    (css ? '<link rel="stylesheet" href="css/' + css + '.css">' : '') +
+    (page === 'index' ? '' : '<link rel="stylesheet" href="css/chapters.css?v=1222b">') +
+    (css ? '<link rel="stylesheet" href="css/' + css + '.css?v=1222b">' : '') +
     (page === 'index'
       ? '<link rel="preload" as="image" type="image/webp" href="assets/art/face.webp" fetchpriority="high">'
       : '')

@@ -104,9 +104,9 @@ motionMedia.addEventListener('change', (e) => {
 })
 addEventListener('languagechange', sync)
 sync()
-if (page === 'index') import('./home.js').then((m) => m.start())
+if (page === 'index') import('./home.js?v=1222b').then((m) => m.start())
 if (page === 'experience') {
-  import('./first-look.js').then((m) => m.mountQuiz($('.quiz')))
+  import('./first-look.js?v=1222b').then((m) => m.mountQuiz($('.quiz')))
   import('./orbits.js').then((m) => m.mountOrbits($('#knot'), true))
 }
 if (page === 'product' || page === 'checkout') import('./shop.js')

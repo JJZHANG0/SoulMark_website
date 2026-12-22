@@ -1,5 +1,5 @@
 .display {
-  font-size: clamp(4.4rem, 7.8vw, 9rem);
+  font-size: clamp(3.3rem, 5.9vw, 6.6rem);
 }
 .story-intro {
   min-height: min(940px, 93svh);
@@ -36,7 +36,7 @@
   padding-block: clamp(86px, 10vw, 170px);
 }
 .essay h2 {
-  font-size: clamp(3rem, 4.7vw, 6rem);
+  font-size: clamp(1.95rem, 3.76vw, 4rem);
 }
 .prose p {
   color: #c5c7d0;
@@ -133,7 +133,7 @@
   animation: appear 0.35s both;
 }
 .privacy-info h2 {
-  font-size: clamp(2.3rem, 3.2vw, 3.5rem);
+  font-size: clamp(1.6rem, 2.25vw, 2.6rem);
   margin-bottom: 18px;
 }
 .privacy-info h2:not(:first-child) {
@@ -183,7 +183,7 @@
   align-self: start;
 }
 .thought .display {
-  font-size: clamp(3.6rem, 5vw, 6rem);
+  font-size: clamp(2.45rem, 4vw, 4.5rem);
 }
 .thought p {
   margin: 21px auto 0;
@@ -225,7 +225,7 @@ html[data-page='experience'] .try {
     grid-template-columns: 0.8fr 1.2fr;
   }
   .display {
-    font-size: clamp(3.6rem, 8vw, 5.2rem);
+    font-size: clamp(2.45rem, 5.85vw, 3.6rem);
   }
   .portraits {
     grid-template-columns: repeat(3, 1fr);
@@ -251,7 +251,7 @@ html[data-page='experience'] .try {
 }
 @media (max-width: 700px) {
   .display {
-    font-size: clamp(3.45rem, 13vw, 5rem);
+    font-size: clamp(2.35rem, 10.8vw, 4.25rem);
   }
   .story-intro {
     padding: 300px 0 80px;
@@ -326,7 +326,7 @@ html[data-page='experience'] .try {
     width: 100%;
   }
   .thought .display {
-    font-size: clamp(2.65rem, 10vw, 3.7rem);
+    font-size: clamp(1.75rem, 8.5vw, 3.15rem);
     text-wrap: nowrap;
   }
   :root[lang='zh-CN'] .thought .display {
@@ -366,6 +366,6 @@ html[data-page='experience'] .try {
     padding-top: 106px;
   }
   .thought .display {
-    font-size: 3.3rem;
+    font-size: clamp(2.25rem, 4vw, 3.3rem);
   }
 }

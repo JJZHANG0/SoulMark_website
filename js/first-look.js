@@ -97,9 +97,8 @@ async function downloadLetter(letter, lang, container) {
   const canvas = document.createElement('canvas')
   canvas.width = 1440
   const ctx = canvas.getContext('2d')
-  const serif = getComputedStyle(container).getPropertyValue('--serif').trim() || 'Georgia, serif'
   const body = getComputedStyle(container).fontFamily
-  const titleFont = lang === 'zh' ? '84px "Songti SC", "Noto Serif SC", serif' : '110px ' + serif
+  const titleFont = '600 76px ' + body
   const pad = 116,
     width = canvas.width - pad * 2
   const lines = []
@@ -119,11 +118,11 @@ async function downloadLetter(letter, lang, container) {
     lines.push({ line: line.trim(), font, y, color })
     y += lineHeight + 40
   }
-  typeset(letter.heading, titleFont, 118, '#fcfaf6')
+  typeset(letter.heading, titleFont, 98, '#fcfaf6')
   y += 12
   for (const paragraph of letter.paragraphs) typeset(paragraph, '43px ' + body, 69, '#dadbe0')
   y += 20
-  typeset(letter.question, lang === 'zh' ? '50px "Songti SC", serif' : '64px ' + serif, 78, '#faf9f6')
+  typeset(letter.question, '550 51px ' + body, 74, '#faf9f6')
   canvas.height = Math.max(1600, y + 172)
   ctx.fillStyle = '#090a0d'
   ctx.fillRect(0, 0, canvas.width, canvas.height)
