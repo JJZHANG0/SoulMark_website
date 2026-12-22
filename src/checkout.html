@@ -1,0 +1,37 @@
+<section class="shop" data-shop="checkout">
+  <div class="shop-lead">
+    <h1>[[Checkout preview|结算预览]]</h1>
+    <p>[[This demo uses the original Soulmark prices. It collects no personal information and cannot place orders, activate plans or charge you.|这里沿用 Soulmark 的历史价格，仅供演示。页面不会收集个人信息、提交订单、开通会员或收取费用。]]</p>
+  </div>
+  <div class="shop-review" data-review hidden>
+    <div class="shop-summary">
+      <img data-thumb alt="" hidden>
+      <div>
+        <h2 data-name></h2>
+        <p data-description></p>
+      </div>
+    </div>
+    <div class="shop-totals">
+      <div class="shop-row" data-plans hidden>
+        <button type="button" data-plan="monthly">[[Monthly|月度]]</button>
+        <button type="button" data-plan="yearly">[[Yearly|年度]]</button>
+      </div>
+      <div class="shop-row" data-units>
+        <span>[[Unit price × quantity|单价 × 数量]]</span>
+        <span data-price></span>
+      </div>
+      <div class="shop-row">
+        <span>[[Preview total|演示总额]]</span>
+        <strong data-total aria-live="polite"></strong>
+      </div>
+      <div class="shop-controls">
+        <a data-edit href="product.html">[[Edit selection|修改选择]]</a>
+        <a data-done href="product.html">[[Exit preview|退出预览]]</a>
+      </div>
+    </div>
+  </div>
+  <div class="shop-empty" data-empty hidden>
+    <p>[[Choose an item from the collection to preview its total.|请先在周边收藏中选择一件物品，再预览总额。]]</p>
+    <a class="shop-back" href="product.html">[[Browse the collection|浏览周边收藏]]</a>
+  </div>
+</section>

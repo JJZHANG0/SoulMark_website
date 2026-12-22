@@ -1,201 +1,89 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-page="help">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" href="images/bondly-idle.png" type="image/png">
-  <title data-i18n="help.meta.title">帮助 — 识刻</title>
-  <meta name="description" data-i18n-attr="content:help.meta.description" content="识刻常见问题与意见反馈">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <script src="js/themes.js?v=20260805-4"></script>
-  <script src="js/i18n.js?v=20260805-6"></script>
-  <link rel="stylesheet" href="css/themes.css?v=20260805-2">
-  <link rel="stylesheet" href="css/home.css?v=20260805-3">
-  <link rel="stylesheet" href="css/pages.css?v=20260805-2">
-  <link rel="stylesheet" href="css/components.css?v=20260805-3">
-  <link rel="stylesheet" href="css/photos.css?v=20260805-2">
-  <link rel="stylesheet" href="css/app-theme.css?v=20260805-3">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title data-zh="INVERTER · 常见问题">INVERTER · FAQ</title>
+<meta name="description" content="INVERTER is an AI companion for iPhone. Reflect on everyday moments, talk through your feelings and revisit the people in your life.">
+<meta name="theme-color" content="#050609">
+<meta property="og:title" content="INVERTER · FAQ">
+<meta property="og:image" content="https://soulmark.cn/assets/art/face.webp">
+<meta property="og:description" content="A moment to understand others and yourself. Explore INVERTER for iPhone.">
+<link rel="canonical" href="https://soulmark.cn/help.html">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=1222a">
+<link rel="stylesheet" href="css/chapters.css">
+<script>
+try {
+  const lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('soulmark-lang')
+  if (lang === 'zh' || lang === 'zh-CN') document.documentElement.lang = 'zh-CN'
+  document.documentElement.dataset.motion = localStorage.getItem('inverter-motion') || (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'off' : 'on')
+} catch {}
+</script>
+<script type="module" src="js/site.js?v=1222a"></script>
 </head>
 <body>
-
-  <header class="nav" id="nav">
-    <div class="nav__inner">
-      <a href="index.html" class="nav__logo" data-i18n-attr="aria-label:nav.logoAria" aria-label="识刻首页">
-        <img class="nav__logo-mark" src="images/bondly-idle.png" alt="" width="32" height="32">
-        <span>识刻</span>
-      </a>
-      <nav class="nav__links" data-i18n-attr="aria-label:nav.mainAria" aria-label="主导航">
-        <a href="index.html" class="nav__link" data-i18n="nav.home">Home</a>
-        <a href="about.html" class="nav__link" data-i18n="nav.about">About</a>
-        <a href="download.html" class="nav__link" data-i18n="nav.download">Download</a>
-        <a href="pricing.html" class="nav__link" data-i18n="nav.pricing">Pricing</a>
-        <a href="product.html" class="nav__link" data-i18n="nav.accessories">Accessories</a>
-        <a href="help.html" class="nav__link" data-i18n="nav.faq">FAQ</a>
-      </nav>
-      <div class="nav__actions">
-        <button class="nav__lang" id="langToggle" type="button" aria-label="Switch website language">EN/CN</button>
-        <a href="download.html" class="nav__cta">
-          <span data-i18n="nav.cta">下载App</span>
-          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M8 2v8M8 10l3-3M8 10L5 7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M3 12h10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-          </svg>
-        </a>
-      </div>
-      <button class="nav__toggle" id="navToggle" data-i18n-attr="aria-label:nav.menuOpen" aria-label="打开菜单" aria-expanded="false">
-        <span></span><span></span>
-      </button>
-    </div>
-  </header>
-
-  <div class="nav__mobile" id="navMobile" aria-hidden="true">
-    <a href="index.html" data-i18n="nav.home">Home</a>
-    <a href="about.html" data-i18n="nav.about">About</a>
-    <a href="download.html" data-i18n="nav.download">Download</a>
-    <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
-    <a href="product.html" data-i18n="nav.accessories">Accessories</a>
-    <a href="help.html" data-i18n="nav.faq">FAQ</a>
-    <button class="nav__mobile-lang" id="langToggleMobile" type="button" aria-label="Switch website language">EN/CN</button>
-    <a href="download.html" class="nav__mobile-cta" data-i18n="nav.cta">下载App</a>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="logo" viewBox="0 0 32 32"><path d="M2.5 12 10 4.5 17.5 12M10 4.5v23M14.5 20 22 27.5 29.5 20M22 4.5v23" fill="none" stroke="currentColor" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+ <symbol id="globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4.2" ry="9.25"/><path d="M3 12h18"/></g></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.9c0-1 1-1.5 1.86-.98l11.05 7.1c.72.45.72 1.5 0 1.96l-11.05 7.1A1.2 1.2 0 0 1 7 19.1Z" fill="currentColor"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M8.5 5.5v13m7-13v13" stroke="currentColor" stroke-linecap="round" stroke-width="2.75"/></symbol>
+</svg>
+<a class="skip" href="#content"><span lang="en">Skip to content</span><span lang="zh-CN">跳转到正文</span></a>
+<header class="mast">
+ <div class="bar">
+  <a class="wordmark" href="index.html" aria-label="INVERTER"><svg aria-hidden="true"><use href="#logo"/></svg>INVERTER</a>
+  <nav id="nav" aria-label="Main">
+   <a href="index.html#overview" data-current="index"><span lang="en">Overview</span><span lang="zh-CN">概览</span></a>
+   <a href="index.html#inside" data-current="features"><span lang="en">Features</span><span lang="zh-CN">功能</span></a>
+   <a href="about.html" data-current="about"><span lang="en">Our story</span><span lang="zh-CN">我们的故事</span></a>
+   <a href="help.html" data-current="help"><span lang="en">FAQ</span><span lang="zh-CN">常见问题</span></a>
+  <a class="mobile-try" href="experience.html"><span lang="en">Try INVERTER</span><span lang="zh-CN">初见十问</span></a>
+  </nav>
+  <div class="tools">
+   <div class="lang-choice">
+    <button class="chooser" aria-expanded="false" aria-controls="language" aria-label="Language / 语言"><svg aria-hidden="true"><use href="#globe"/></svg><span lang="en">EN</span><span lang="zh-CN">中文</span><svg class="down" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/></svg></button>
+    <div id="language" hidden><button data-lang="en">English</button><button data-lang="zh-CN">简体中文</button></div>
+   </div>
+   <a class="pill small try" href="experience.html"><span lang="en">Try INVERTER</span><span lang="zh-CN">体验初见</span></a>
+   <button class="menu" aria-controls="nav" aria-label="Menu / 菜单" aria-expanded="false"><i></i><i></i></button>
   </div>
+ </div>
+</header>
+<main id="content">
+<section class="wrap reading">
+ <div class="reading-title">
+  <div class="kicker"><span lang="en">Frequently asked questions</span><span lang="zh-CN">常见问题</span></div>
+  <h1 class="display"><span lang="en">Good to<br><em>know.</em></span><span lang="zh-CN">想了解的<br><em>几件事。</em></span></h1>
+  <a class="underline" href="mailto:help@soulmark.com">help@soulmark.com</a>
+ </div>
+ <div class="faqs">
+ <details open><summary><span lang="en">What is INVERTER?</span><span lang="zh-CN">INVERTER 是什么？</span></summary><p><span lang="en">INVERTER is an iPhone app for reflecting on everyday relationships. You can record a moment, talk it through with an AI companion and revisit the people involved.</span><span lang="zh-CN">INVERTER 是一款陪你回顾日常关系的 iPhone 应用。你可以记录一个片段，和 AI 伙伴聊聊，再回看与某个人的共同经历。</span></p></details>
+ <details><summary><span lang="en">Can I try it here?</span><span lang="zh-CN">可以在网站上体验吗？</span></summary><p><span lang="en">Yes. First Look asks ten questions and creates a letter from your choices. The web version combines prewritten reflections in this tab. You can change answers and download your letter before leaving.</span><span lang="zh-CN">可以。初见十问会根据你的选择生成一封短笺。网页版只在当前标签页内组合预写文句，你可以在离开之前修改回答并下载短笺。</span></p></details>
+ <details><summary><span lang="en">Can I install the app?</span><span lang="zh-CN">现在能安装 App 吗？</span></summary><p><span lang="en">The iPhone prototype is designed for iOS 17 or later. A public App Store link is not yet available. You can explore the web experience and the product guide today.</span><span lang="zh-CN">当前 iPhone 原型面向 iOS 17 及以上系统，暂未提供公开商店链接。现在可以使用网页版体验，也可以阅读产品手册。</span></p></details>
+ <details><summary><span lang="en">Does the app understand a screenshot?</span><span lang="zh-CN">能识别聊天截图吗？</span></summary><p><span lang="en">You can attach a screenshot as a reminder. Images stay on your iPhone. Describe the part you want to discuss in your own words so the AI can respond to that text.</span><span lang="zh-CN">你可以添加截图作为记录。图片留在 iPhone 上，当前版本不识别图片内容。想要讨论的部分，请用自己的话描述给 AI。</span></p></details>
+ <details><summary><span lang="en">What do the colors on the map mean?</span><span lang="zh-CN">关系图中的颜色是什么意思？</span></summary><p><span lang="en">You choose how close a person feels. Blue and pink mark the two ends of that scale. Gray means you haven’t made a choice yet.</span><span lang="zh-CN">亲密度由你标注。冰蓝到暖粉表示从较疏到较近，灰色代表你还没有选择。</span></p></details>
+ <details><summary><span lang="en">How does a daily insight appear?</span><span lang="zh-CN">每日洞察是怎么来的？</span></summary><p><span lang="en">When you explicitly name the same concern in at least two reflections, an insight can appear on Home. Tap it to review the entries it came from.</span><span lang="zh-CN">当至少两条记录提及相同的在意点，首页可能出现一条洞察。轻点它，就能查看对应的原始记录。</span></p></details>
+ <details><summary><span lang="en">Can I use voice and text?</span><span lang="zh-CN">支持语音和文字吗？</span></summary><p><span lang="en">Yes. The iPhone app supports English and Mandarin. Voice recognition runs on your device. You can return to typing when recognition is unavailable.</span><span lang="zh-CN">iPhone 版支持中文和英文，语音识别在设备上完成。无法使用语音识别时，你可以切换成文字。</span></p></details>
+ <details><summary><span lang="en">What can the AI remember?</span><span lang="zh-CN">AI 会记住什么？</span></summary><p><span lang="en">Long-term memory is off by default. You can enable facts, feelings and exploration results separately. Turning a category off stops new memories. You can delete existing ones in the app.</span><span lang="zh-CN">长期记忆默认关闭。事实、个人感受和探索结果可以分别开启。关闭某一类会停止新增记忆，已有记忆可在应用内单独删除。</span></p></details>
+ <div class="actions"><a class="pill" href="experience.html"><span lang="en">Try First Look</span><span lang="zh-CN">体验初见</span></a><a class="underline" href="privacy.html"><span lang="en">Privacy and data</span><span lang="zh-CN">隐私与数据</span></a></div>
+ </div>
+</section>
 
-  <main class="page-main">
-
-    <section class="page-hero page-hero--compact page-hero--meadow">
-      <div class="page-hero__bg">
-        <img src="images/scene-meadow.jpg" alt="">
-        <div class="page-hero__overlay"></div>
-      </div>
-      <div class="container page-hero__content">
-        <p class="page-hero__eyebrow reveal" data-i18n="help.eyebrow">Help Center</p>
-        <h1 class="page-hero__title reveal reveal-delay-1" data-i18n="help.title">常见问题</h1>
-        <p class="page-hero__subtitle reveal reveal-delay-2" data-i18n="help.subtitle">你想知道的，都在这里</p>
-      </div>
-    </section>
-
-    <section class="page-section section-sun-accent">
-      <div class="container">
-        <div class="help-photo-accent reveal" aria-hidden="true">
-          <img src="images/hero-plants.jpg" alt="">
-        </div>
-        <div class="faq-list">
-
-          <article class="faq-item reveal">
-            <button class="faq-item__question" aria-expanded="false">
-              <span data-i18n="help.q1">要下载什么东西才能用？</span>
-              <span class="faq-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-item__answer">
-              <div class="faq-item__answer-inner" data-i18n="help.a1">只用下载识刻的 App 就行，不用买手环，也不用连别的设备。手机上就能完成所有分析。</div>
-            </div>
-          </article>
-
-          <article class="faq-item reveal reveal-delay-1">
-            <button class="faq-item__question" aria-expanded="false">
-              <span data-i18n="help.q2">上传聊天记录安全吗？</span>
-              <span class="faq-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-item__answer">
-              <div class="faq-item__answer-inner" data-i18n="help.a2">所有分析都可以在手机上完成，你也可以选择不让数据上传到云端。任何时候都可以删除你的记录。你的对话，永远是你自己的。</div>
-            </div>
-          </article>
-
-          <article class="faq-item reveal reveal-delay-1">
-            <button class="faq-item__question" aria-expanded="false">
-              <span data-i18n="help.q3">我能匿名用吗？</span>
-              <span class="faq-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-item__answer">
-              <div class="faq-item__answer-inner" data-i18n="help.a3">可以。你可以不绑定真实信息，随便起个昵称就行。</div>
-            </div>
-          </article>
-
-          <article class="faq-item reveal">
-            <button class="faq-item__question" aria-expanded="false">
-              <span data-i18n="help.q4">这个能代替心理咨询吗？</span>
-              <span class="faq-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-item__answer">
-              <div class="faq-item__answer-inner" data-i18n="help.a4">不能。识刻是做关系分析和对话复盘的，不是用来治病的。如果你觉得自己需要专业帮助，我们会给你推荐正规的心理咨询渠道。</div>
-            </div>
-          </article>
-
-          <article class="faq-item reveal">
-            <button class="faq-item__question" aria-expanded="false">
-              <span data-i18n="help.q5">免费版和识刻 Plus 有什么区别？</span>
-              <span class="faq-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-item__answer">
-              <div class="faq-item__answer-inner" data-i18n="help.a5">免费版可以建立基础关系档案、记录重要互动，并体验完整反思流程。识刻 Plus 提供更长关系记忆、深度模式分析、成长报告、情景推演和高级隐私选项。详见价格页。</div>
-            </div>
-          </article>
-
-          <article class="faq-item reveal">
-            <button class="faq-item__question" aria-expanded="false">
-              <span data-i18n="help.q6">怎么取消订阅？</span>
-              <span class="faq-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-item__answer">
-              <div class="faq-item__answer-inner" data-i18n="help.a6">在 App Store 或者支付宝/微信的支付设置里直接取消就行。取消之后，会员还能一直用到到期的那天。</div>
-            </div>
-          </article>
-
-        </div>
-
-        <div class="contact-block reveal">
-          <h2 class="contact-block__title" data-i18n="help.contact.title">意见反馈</h2>
-          <p class="contact-block__text" data-i18n="help.contact.text">还有什么想问的？发邮件给我们，我们会手动回复你。</p>
-          <a href="mailto:help@soulmark.com" class="contact-block__email">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/>
-              <path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-            </svg>
-            help@soulmark.com
-          </a>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="footer">
-    <div class="container footer__main">
-      <div class="footer__identity">
-        <a href="index.html" class="footer__logo" data-i18n-attr="aria-label:nav.logoAria" aria-label="识刻首页">
-          <img src="images/bondly-idle.png" alt="" width="44" height="44">
-          <span>Soulmark</span>
-        </a>
-        <p class="footer__tagline" data-i18n="footer.tagline">看见规律，理解关系，更清醒地行动。</p>
-        <a href="experience.html" class="footer__download">
-          <span data-i18n="footer.cta">体验识刻</span>
-          <span aria-hidden="true">&rarr;</span>
-        </a>
-      </div>
-      <nav class="footer__links" data-i18n-attr="aria-label:footer.navAria" aria-label="页脚导航">
-        <div class="footer__group">
-          <p class="footer__group-title" data-i18n="footer.explore">探索</p>
-          <a href="product.html" data-i18n="nav.accessories">Accessories</a>
-          <a href="experience.html" data-i18n="footer.experience">互动体验</a>
-          <a href="pricing.html" data-i18n="nav.pricing">价格</a>
-          <a href="download.html" data-i18n="nav.download">下载App</a>
-        </div>
-        <div class="footer__group">
-          <p class="footer__group-title" data-i18n="footer.company">识刻</p>
-          <a href="about.html" data-i18n="nav.about">关于我们</a>
-          <a href="help.html" data-i18n="nav.faq">FAQ</a>
-          <a href="index.html" data-i18n="nav.home">首页</a>
-        </div>
-      </nav>
-    </div>
-    <div class="container footer__bottom">
-      <p class="footer__copy" data-i18n="footer.copy">&copy; 2026 识刻. 你的对话，永远属于你自己。</p>
-      <p class="footer__note" data-i18n="footer.note">为更真实、健康、有力量的关系而设计。</p>
-    </div>
-  </footer>
-
-  <script src="js/site.js?v=20260805-1"></script>
-  <script src="js/welcome.js"></script>
+</main>
+<footer>
+ <div class="wrap">
+  <div class="foot-main">
+   <div><a class="wordmark" href="index.html"><svg aria-hidden="true"><use href="#logo"/></svg>INVERTER</a><p><span lang="en">Understand others.<br>Understand yourself.</span><span lang="zh-CN">理解他人，<br>理解自己。</span></p></div>
+   <div><strong><span lang="en">Product</span><span lang="zh-CN">产品</span></strong><a href="index.html#inside"><span lang="en">Features</span><span lang="zh-CN">功能概览</span></a><a href="experience.html"><span lang="en">First Look</span><span lang="zh-CN">初见十问</span></a><a href="download.html"><span lang="en">iPhone app</span><span lang="zh-CN">iPhone 版</span></a><a href="pricing.html"><span lang="en">Plans</span><span lang="zh-CN">版本与价格</span></a></div>
+   <div><strong><span lang="en">Resources</span><span lang="zh-CN">资料</span></strong><a href="assets/inverter-guide.pdf" target="_blank" rel="noopener"><span lang="en">Product guide (PDF)</span><span lang="zh-CN">产品手册（英文 PDF）</span></a><a href="assets/inverter-brochure.pdf" target="_blank" rel="noopener"><span lang="en">Brochure (PDF)</span><span lang="zh-CN">产品折页（英文 PDF）</span></a><a href="help.html"><span lang="en">FAQ</span><span lang="zh-CN">常见问题</span></a><a href="privacy.html"><span lang="en">Privacy</span><span lang="zh-CN">隐私与数据</span></a></div>
+   <div><strong><span lang="en">Studio</span><span lang="zh-CN">关于</span></strong><a href="about.html"><span lang="en">Our story</span><span lang="zh-CN">我们的故事</span></a><a href="about.html#team"><span lang="en">Team</span><span lang="zh-CN">团队</span></a><a href="product.html"><span lang="en">Collection</span><span lang="zh-CN">周边收藏</span></a><a href="mailto:help@soulmark.com"><span lang="en">Contact</span><span lang="zh-CN">联系我们</span></a></div>
+  </div>
+  <div class="foot-end"><span>© 2026 INVERTER</span><button class="motion-text" data-motion-toggle><span lang="en">Pause motion</span><span lang="zh-CN">暂停动画</span></button></div>
+ </div>
+</footer>
 </body>
 </html>

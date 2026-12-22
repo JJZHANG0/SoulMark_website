@@ -1,330 +1,117 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-page="product">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" href="images/bondly-idle.png" type="image/png">
-  <title data-i18n="product.meta.title">周边好物 — 识刻</title>
-  <meta name="description" data-i18n-attr="content:product.meta.description" content="识刻联名周边：钥匙扣、服饰、文具与陪伴好物">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <script src="js/themes.js?v=20260805-4"></script>
-  <script src="js/i18n.js?v=20260805-6"></script>
-  <link rel="stylesheet" href="css/themes.css?v=20260805-2">
-  <link rel="stylesheet" href="css/home.css?v=20260805-3">
-  <link rel="stylesheet" href="css/pages.css?v=20260805-2">
-  <link rel="stylesheet" href="css/components.css?v=20260805-3">
-  <link rel="stylesheet" href="css/photos.css?v=20260805-2">
-  <link rel="stylesheet" href="css/shop.css?v=20260805-4">
-  <link rel="stylesheet" href="css/app-theme.css?v=20260805-3">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title data-zh="INVERTER · 周边收藏">INVERTER · Collection</title>
+<meta name="description" content="INVERTER is an AI companion for iPhone. Reflect on everyday moments, talk through your feelings and revisit the people in your life.">
+<meta name="theme-color" content="#050609">
+<meta property="og:title" content="INVERTER · Collection">
+<meta property="og:image" content="https://soulmark.cn/assets/art/face.webp">
+<meta property="og:description" content="A moment to understand others and yourself. Explore INVERTER for iPhone.">
+<link rel="canonical" href="https://soulmark.cn/product.html">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=1222a">
+<link rel="stylesheet" href="css/chapters.css"><link rel="stylesheet" href="css/shop.css">
+<script>
+try {
+  const lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('soulmark-lang')
+  if (lang === 'zh' || lang === 'zh-CN') document.documentElement.lang = 'zh-CN'
+  document.documentElement.dataset.motion = localStorage.getItem('inverter-motion') || (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'off' : 'on')
+} catch {}
+</script>
+<script type="module" src="js/site.js?v=1222a"></script>
 </head>
 <body>
-
-  <header class="nav" id="nav">
-    <div class="nav__inner">
-      <a href="index.html" class="nav__logo" data-i18n-attr="aria-label:nav.logoAria" aria-label="识刻首页">
-        <img class="nav__logo-mark" src="images/bondly-idle.png" alt="" width="32" height="32">
-        <span>识刻</span>
-      </a>
-      <nav class="nav__links" data-i18n-attr="aria-label:nav.mainAria" aria-label="主导航">
-        <a href="index.html" class="nav__link" data-i18n="nav.home">Home</a>
-        <a href="about.html" class="nav__link" data-i18n="nav.about">About</a>
-        <a href="download.html" class="nav__link" data-i18n="nav.download">Download</a>
-        <a href="pricing.html" class="nav__link" data-i18n="nav.pricing">Pricing</a>
-        <a href="product.html" class="nav__link" data-i18n="nav.accessories">Accessories</a>
-        <a href="help.html" class="nav__link" data-i18n="nav.faq">FAQ</a>
-      </nav>
-      <div class="nav__actions">
-        <button class="nav__lang" id="langToggle" type="button" aria-label="Switch website language">EN/CN</button>
-        <a href="download.html" class="nav__cta">
-          <span data-i18n="nav.cta">下载App</span>
-          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M8 2v8M8 10l3-3M8 10L5 7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M3 12h10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-          </svg>
-        </a>
-      </div>
-      <button class="nav__toggle" id="navToggle" data-i18n-attr="aria-label:nav.menuOpen" aria-label="打开菜单" aria-expanded="false">
-        <span></span><span></span>
-      </button>
-    </div>
-  </header>
-
-  <div class="nav__mobile" id="navMobile" aria-hidden="true">
-    <a href="index.html" data-i18n="nav.home">Home</a>
-    <a href="about.html" data-i18n="nav.about">About</a>
-    <a href="download.html" data-i18n="nav.download">Download</a>
-    <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
-    <a href="product.html" data-i18n="nav.accessories">Accessories</a>
-    <a href="help.html" data-i18n="nav.faq">FAQ</a>
-    <button class="nav__mobile-lang" id="langToggleMobile" type="button" aria-label="Switch website language">EN/CN</button>
-    <a href="download.html" class="nav__mobile-cta" data-i18n="nav.cta">下载App</a>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="logo" viewBox="0 0 32 32"><path d="M2.5 12 10 4.5 17.5 12M10 4.5v23M14.5 20 22 27.5 29.5 20M22 4.5v23" fill="none" stroke="currentColor" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+ <symbol id="globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4.2" ry="9.25"/><path d="M3 12h18"/></g></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.9c0-1 1-1.5 1.86-.98l11.05 7.1c.72.45.72 1.5 0 1.96l-11.05 7.1A1.2 1.2 0 0 1 7 19.1Z" fill="currentColor"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M8.5 5.5v13m7-13v13" stroke="currentColor" stroke-linecap="round" stroke-width="2.75"/></symbol>
+</svg>
+<a class="skip" href="#content"><span lang="en">Skip to content</span><span lang="zh-CN">跳转到正文</span></a>
+<header class="mast">
+ <div class="bar">
+  <a class="wordmark" href="index.html" aria-label="INVERTER"><svg aria-hidden="true"><use href="#logo"/></svg>INVERTER</a>
+  <nav id="nav" aria-label="Main">
+   <a href="index.html#overview" data-current="index"><span lang="en">Overview</span><span lang="zh-CN">概览</span></a>
+   <a href="index.html#inside" data-current="features"><span lang="en">Features</span><span lang="zh-CN">功能</span></a>
+   <a href="about.html" data-current="about"><span lang="en">Our story</span><span lang="zh-CN">我们的故事</span></a>
+   <a href="help.html" data-current="help"><span lang="en">FAQ</span><span lang="zh-CN">常见问题</span></a>
+  <a class="mobile-try" href="experience.html"><span lang="en">Try INVERTER</span><span lang="zh-CN">初见十问</span></a>
+  </nav>
+  <div class="tools">
+   <div class="lang-choice">
+    <button class="chooser" aria-expanded="false" aria-controls="language" aria-label="Language / 语言"><svg aria-hidden="true"><use href="#globe"/></svg><span lang="en">EN</span><span lang="zh-CN">中文</span><svg class="down" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/></svg></button>
+    <div id="language" hidden><button data-lang="en">English</button><button data-lang="zh-CN">简体中文</button></div>
+   </div>
+   <a class="pill small try" href="experience.html"><span lang="en">Try INVERTER</span><span lang="zh-CN">体验初见</span></a>
+   <button class="menu" aria-controls="nav" aria-label="Menu / 菜单" aria-expanded="false"><i></i><i></i></button>
   </div>
-
-  <main class="page-main">
-
-    <section class="page-hero page-hero--compact page-hero--plants">
-      <div class="page-hero__bg">
-        <img src="images/hero-plants.jpg" alt="">
-        <div class="page-hero__overlay"></div>
-      </div>
-      <div class="container page-hero__content">
-        <p class="page-hero__eyebrow reveal" data-i18n="product.eyebrow">识刻 Shop</p>
-        <h1 class="page-hero__title reveal reveal-delay-1" data-i18n="product.title">小识刻，想多陪陪你</h1>
-        <p class="page-hero__subtitle reveal reveal-delay-2" data-i18n="product.subtitle">联名周边与实用小物，把陪伴感带到日常里</p>
-      </div>
-    </section>
-
-    <section class="page-section section-sun-accent">
-      <div class="container">
-        <div class="shop-toolbar reveal">
-          <p class="shop-toolbar__count" data-i18n="product.count">10 件精选周边</p>
-          <a href="download.html" class="btn btn--outline" data-i18n="product.appLink">了解识刻 App →</a>
+ </div>
+</header>
+<main id="content">
+<section class="shop" data-shop="collection">
+  <div data-collection>
+    <div class="shop-lead">
+      <h1><span lang="en">The Soulmark collection</span><span lang="zh-CN">Soulmark 周边收藏</span></h1>
+      <p><span lang="en">Ten everyday objects from INVERTER’s earlier days as Soulmark. The original prices are shown for reference. Checkout is a demo.</span><span lang="zh-CN">这里收录了 INVERTER 前身 Soulmark 的十件日常物品。原价仅供参考，结算仅供演示。</span></p>
+    </div>
+    <div class="shop-grid" data-grid></div>
+  </div>
+  <div data-detail hidden>
+    <a class="shop-back" href="product.html"><span lang="en">Back to the collection</span><span lang="zh-CN">返回周边收藏</span></a>
+    <div class="shop-detail">
+      <div class="shop-gallery" data-gallery>
+        <div class="shop-photo" data-photos></div>
+        <div class="shop-controls">
+          <button type="button" data-prev><span lang="en">Previous</span><span lang="zh-CN">上一张</span></button>
+          <span data-position aria-live="polite"></span>
+          <button type="button" data-next><span lang="en">Next</span><span lang="zh-CN">下一张</span></button>
         </div>
-
-        <div class="shop-grid">
-
-          <article class="shop-card reveal">
-            <div class="shop-card__image">
-              <img src="images/products/keychain.png" alt="" width="400" height="400">
-            </div>
-            <div class="shop-card__body">
-              <h2 class="shop-card__title" data-i18n="product.keychain.title">识刻联名钥匙扣</h2>
-              <p class="shop-card__stars">★★★★★</p>
-              <p class="shop-card__price">¥39</p>
-              <p class="shop-card__price-note" data-i18n="product.shipping">满 ¥99 包邮</p>
-              <button type="button" class="btn btn--primary shop-card__buy" data-buy="keychain" data-i18n="product.buy">立即购买</button>
-            </div>
-          </article>
-
-          <article class="shop-card reveal reveal-delay-1">
-            <div class="shop-card__image">
-              <img src="images/products/tshirt.png" alt="" width="400" height="400">
-            </div>
-            <div class="shop-card__body">
-              <h2 class="shop-card__title" data-i18n="product.tshirt.title">识刻纯棉 T 恤</h2>
-              <p class="shop-card__stars">★★★★☆</p>
-              <p class="shop-card__price">¥89</p>
-              <p class="shop-card__price-note" data-i18n="product.shipping">满 ¥99 包邮</p>
-              <button type="button" class="btn btn--primary shop-card__buy" data-buy="tshirt" data-i18n="product.buy">立即购买</button>
-            </div>
-          </article>
-
-          <article class="shop-card reveal">
-            <div class="shop-card__image">
-              <img src="images/products/umbrella.png" alt="" width="400" height="400">
-            </div>
-            <div class="shop-card__body">
-              <h2 class="shop-card__title" data-i18n="product.umbrella.title">识刻遮阳雨伞</h2>
-              <p class="shop-card__stars">★★★★★</p>
-              <p class="shop-card__price">¥79</p>
-              <p class="shop-card__price-note" data-i18n="product.shipping">满 ¥99 包邮</p>
-              <button type="button" class="btn btn--primary shop-card__buy" data-buy="umbrella" data-i18n="product.buy">立即购买</button>
-            </div>
-          </article>
-
-          <article class="shop-card reveal reveal-delay-1">
-            <div class="shop-card__image">
-              <img src="images/products/stickers.png" alt="" width="400" height="400">
-            </div>
-            <div class="shop-card__body">
-              <h2 class="shop-card__title" data-i18n="product.stickers.title">火柴人贴纸套装</h2>
-              <p class="shop-card__stars">★★★★★</p>
-              <p class="shop-card__price">¥25</p>
-              <p class="shop-card__price-note" data-i18n="product.shipping">满 ¥99 包邮</p>
-              <button type="button" class="btn btn--primary shop-card__buy" data-buy="stickers" data-i18n="product.buy">立即购买</button>
-            </div>
-          </article>
-
-          <article class="shop-card reveal">
-            <div class="shop-card__image">
-              <img src="images/products/case.png" alt="" width="400" height="400">
-            </div>
-            <div class="shop-card__body">
-              <h2 class="shop-card__title" data-i18n="product.case.title">识刻手机壳</h2>
-              <p class="shop-card__stars">★★★★☆</p>
-              <p class="shop-card__price">¥49</p>
-              <p class="shop-card__price-note" data-i18n="product.shipping">满 ¥99 包邮</p>
-              <button type="button" class="btn btn--primary shop-card__buy" data-buy="case" data-i18n="product.buy">立即购买</button>
-            </div>
-          </article>
-
-          <article class="shop-card reveal reveal-delay-1">
-            <div class="shop-card__image">
-              <img src="images/products/tote.png" alt="" width="400" height="400">
-            </div>
-            <div class="shop-card__body">
-              <h2 class="shop-card__title" data-i18n="product.tote.title">识刻帆布托特包</h2>
-              <p class="shop-card__stars">★★★★★</p>
-              <p class="shop-card__price">¥69</p>
-              <p class="shop-card__price-note" data-i18n="product.shipping">满 ¥99 包邮</p>
-              <button type="button" class="btn btn--primary shop-card__buy" data-buy="tote" data-i18n="product.buy">立即购买</button>
-            </div>
-          </article>
-
-          <article class="shop-card reveal">
-            <div class="shop-card__image">
-              <img src="images/products/mug.webp" alt="" width="400" height="400">
-            </div>
-            <div class="shop-card__body">
-              <h2 class="shop-card__title" data-i18n="product.mug.title">识刻陶瓷马克杯</h2>
-              <p class="shop-card__stars">★★★★★</p>
-              <p class="shop-card__price">¥59</p>
-              <p class="shop-card__price-note" data-i18n="product.shipping">满 ¥99 包邮</p>
-              <button type="button" class="btn btn--primary shop-card__buy" data-buy="mug" data-i18n="product.buy">立即购买</button>
-            </div>
-          </article>
-
-          <article class="shop-card reveal reveal-delay-1">
-            <div class="shop-card__image">
-              <img src="images/products/notebook.webp" alt="" width="400" height="400">
-            </div>
-            <div class="shop-card__body">
-              <h2 class="shop-card__title" data-i18n="product.notebook.title">识刻随身笔记本</h2>
-              <p class="shop-card__stars">★★★★★</p>
-              <p class="shop-card__price">¥45</p>
-              <p class="shop-card__price-note" data-i18n="product.shipping">满 ¥99 包邮</p>
-              <button type="button" class="btn btn--primary shop-card__buy" data-buy="notebook" data-i18n="product.buy">立即购买</button>
-            </div>
-          </article>
-
-          <article class="shop-card reveal">
-            <div class="shop-card__image">
-              <img src="images/products/cap.webp" alt="" width="400" height="400">
-            </div>
-            <div class="shop-card__body">
-              <h2 class="shop-card__title" data-i18n="product.cap.title">识刻刺绣棒球帽</h2>
-              <p class="shop-card__stars">★★★★☆</p>
-              <p class="shop-card__price">¥79</p>
-              <p class="shop-card__price-note" data-i18n="product.shipping">满 ¥99 包邮</p>
-              <button type="button" class="btn btn--primary shop-card__buy" data-buy="cap" data-i18n="product.buy">立即购买</button>
-            </div>
-          </article>
-
-          <article class="shop-card reveal reveal-delay-1">
-            <div class="shop-card__image">
-              <img src="images/products/plush.webp" alt="" width="400" height="400">
-            </div>
-            <div class="shop-card__body">
-              <h2 class="shop-card__title" data-i18n="product.plush.title">小识刻毛绒公仔</h2>
-              <p class="shop-card__stars">★★★★★</p>
-              <p class="shop-card__price">¥99</p>
-              <p class="shop-card__price-note" data-i18n="product.shipping">满 ¥99 包邮</p>
-              <button type="button" class="btn btn--primary shop-card__buy" data-buy="plush" data-i18n="product.buy">立即购买</button>
-            </div>
-          </article>
-
+      </div>
+      <div class="shop-info">
+        <h1 data-name></h1>
+        <p data-description></p>
+        <div class="shop-row">
+          <span><span lang="en">Original price</span><span lang="zh-CN">原价</span></span>
+          <span data-price></span>
         </div>
-
-        <div class="shop-banner reveal">
-          <div>
-            <p class="shop-banner__title" data-i18n="product.vipBanner.title">升级识刻 Plus</p>
-            <p class="shop-banner__text" data-i18n="product.vipBanner.text">更长关系记忆、深度模式分析与情景推演——App 内全部解锁</p>
+        <label class="shop-row" data-options hidden>
+          <span data-label></span>
+          <select data-select></select>
+        </label>
+        <div class="shop-row">
+          <span><span lang="en">Quantity</span><span lang="zh-CN">数量</span></span>
+          <div class="shop-stepper">
+            <button type="button" data-minus>−</button>
+            <output data-quantity></output>
+            <button type="button" data-plus>+</button>
           </div>
-          <button type="button" class="btn btn--primary" data-vip-open data-vip-plan="monthly" data-i18n="product.vipBanner.cta">去充值会员</button>
         </div>
-      </div>
-    </section>
-
-  </main>
-
-  <div class="buy-modal" id="buyModal" aria-hidden="true">
-    <div class="buy-modal__overlay" data-buy-close></div>
-    <div class="buy-modal__panel" role="dialog" aria-modal="true" aria-labelledby="buyModalTitle">
-      <button type="button" class="buy-modal__close" data-buy-close data-i18n-attr="aria-label:product.modal.close" aria-label="关闭">&times;</button>
-
-      <form id="buyModalStepForm" novalidate>
-        <div class="buy-modal__hero" id="buyModalGallery" role="region" aria-roledescription="carousel" data-i18n-attr="aria-label:product.modal.gallery" aria-label="商品图片">
-          <div class="buy-modal__track" id="buyModalTrack"></div>
-          <button type="button" class="buy-modal__arrow buy-modal__arrow--prev" id="buyModalPrev" data-i18n-attr="aria-label:product.modal.prevImage" aria-label="上一张图片">
-            <span aria-hidden="true">&#8249;</span>
-          </button>
-          <button type="button" class="buy-modal__arrow buy-modal__arrow--next" id="buyModalNextImage" data-i18n-attr="aria-label:product.modal.nextImage" aria-label="下一张图片">
-            <span aria-hidden="true">&#8250;</span>
-          </button>
-          <div class="buy-modal__dots" id="buyModalDots"></div>
-        </div>
-        <div class="buy-modal__body">
-          <h2 class="buy-modal__title" id="buyModalTitle"></h2>
-          <p class="buy-modal__price" id="buyModalPrice"></p>
-
-          <div class="buy-modal__field" id="buyModalOptions" hidden>
-            <p class="buy-modal__label" id="buyModalOptionsLabel" data-i18n="product.modal.color">选择颜色</p>
-            <div class="buy-modal__options" id="buyModalOptionsList"></div>
-          </div>
-
-          <fieldset class="buy-modal__shipping">
-            <legend class="buy-modal__shipping-title" data-i18n="product.modal.shipping">收货信息</legend>
-            <div class="buy-modal__field">
-              <label class="buy-modal__label" for="buyModalRegion" data-i18n="product.modal.region">国家 / 省市区</label>
-              <input type="text" id="buyModalRegion" name="shipping_region" autocomplete="shipping address-level1" data-i18n-attr="placeholder:product.modal.regionPlaceholder" placeholder="例如：中国 上海市" required>
-            </div>
-            <div class="buy-modal__field">
-              <label class="buy-modal__label" for="buyModalStreetAddress" data-i18n="product.modal.streetAddress">详细地址</label>
-              <input type="text" id="buyModalStreetAddress" name="shipping_address" autocomplete="shipping street-address" data-i18n-attr="placeholder:product.modal.streetAddressPlaceholder" placeholder="街道、门牌号、楼层及房间号" required>
-            </div>
-            <div class="buy-modal__field">
-              <label class="buy-modal__label" for="buyModalRecipient" data-i18n="product.modal.recipient">收件人姓名</label>
-              <input type="text" id="buyModalRecipient" name="shipping_recipient" autocomplete="shipping name" data-i18n-attr="placeholder:product.modal.recipientPlaceholder" placeholder="请输入收件人姓名" required>
-            </div>
-            <div class="buy-modal__field">
-              <label class="buy-modal__label" for="buyModalPhone" data-i18n="product.modal.phone">手机号</label>
-              <input type="tel" id="buyModalPhone" name="shipping_phone" autocomplete="shipping tel" inputmode="tel" data-i18n-attr="placeholder:product.modal.phonePlaceholder" placeholder="请输入联系电话" required>
-            </div>
-          </fieldset>
-
-          <p class="buy-modal__error" id="buyModalError" hidden></p>
-          <button type="submit" class="btn btn--primary buy-modal__submit" id="buyModalNext" data-i18n="product.modal.next">确认下单</button>
-        </div>
-      </form>
-
-      <div id="buyModalStepPay" class="buy-modal__pay" hidden>
-        <p class="buy-modal__pay-title" data-i18n="product.modal.payTitle">扫码支付</p>
-        <p class="buy-modal__pay-hint" data-i18n="product.modal.payHint">请使用微信扫描收款码完成支付</p>
-        <img class="buy-modal__qr" src="images/products/payment-qr.png" alt="微信支付收款码" width="280" height="400">
-        <button type="button" class="btn btn--primary buy-modal__submit" id="buyModalDone" data-i18n="product.modal.done">完成</button>
+        <a class="shop-action" data-checkout href="checkout.html">
+          <span><span lang="en">Preview checkout</span><span lang="zh-CN">预览结算</span></span><span data-total></span>
+        </a>
+        <p class="shop-note"><span lang="en">This archived collection is for viewing only. You can try checkout without placing an order.</span><span lang="zh-CN">Soulmark 旧款周边仅供展示，可预览结算流程，不会生成订单。</span></p>
       </div>
     </div>
   </div>
+</section>
 
-  <footer class="footer">
-    <div class="container footer__main">
-      <div class="footer__identity">
-        <a href="index.html" class="footer__logo" data-i18n-attr="aria-label:nav.logoAria" aria-label="识刻首页">
-          <img src="images/bondly-idle.png" alt="" width="44" height="44">
-          <span>Soulmark</span>
-        </a>
-        <p class="footer__tagline" data-i18n="footer.tagline">看见规律，理解关系，更清醒地行动。</p>
-        <a href="experience.html" class="footer__download">
-          <span data-i18n="footer.cta">体验识刻</span>
-          <span aria-hidden="true">&rarr;</span>
-        </a>
-      </div>
-      <nav class="footer__links" data-i18n-attr="aria-label:footer.navAria" aria-label="页脚导航">
-        <div class="footer__group">
-          <p class="footer__group-title" data-i18n="footer.explore">探索</p>
-          <a href="product.html" data-i18n="nav.accessories">Accessories</a>
-          <a href="experience.html" data-i18n="footer.experience">互动体验</a>
-          <a href="pricing.html" data-i18n="nav.pricing">价格</a>
-          <a href="download.html" data-i18n="nav.download">下载App</a>
-        </div>
-        <div class="footer__group">
-          <p class="footer__group-title" data-i18n="footer.company">识刻</p>
-          <a href="about.html" data-i18n="nav.about">关于我们</a>
-          <a href="help.html" data-i18n="nav.faq">FAQ</a>
-          <a href="index.html" data-i18n="nav.home">首页</a>
-        </div>
-      </nav>
-    </div>
-    <div class="container footer__bottom">
-      <p class="footer__copy" data-i18n="footer.copy">&copy; 2026 识刻. 你的对话，永远属于你自己。</p>
-      <p class="footer__note" data-i18n="footer.note">为更真实、健康、有力量的关系而设计。</p>
-    </div>
-  </footer>
-
-  <script src="js/site.js?v=20260805-1"></script>
-  <script src="js/shop.js?v=20260805-1"></script>
-  <script src="js/vip.js?v=20260805-1"></script>
+</main>
+<footer>
+ <div class="wrap">
+  <div class="foot-main">
+   <div><a class="wordmark" href="index.html"><svg aria-hidden="true"><use href="#logo"/></svg>INVERTER</a><p><span lang="en">Understand others.<br>Understand yourself.</span><span lang="zh-CN">理解他人，<br>理解自己。</span></p></div>
+   <div><strong><span lang="en">Product</span><span lang="zh-CN">产品</span></strong><a href="index.html#inside"><span lang="en">Features</span><span lang="zh-CN">功能概览</span></a><a href="experience.html"><span lang="en">First Look</span><span lang="zh-CN">初见十问</span></a><a href="download.html"><span lang="en">iPhone app</span><span lang="zh-CN">iPhone 版</span></a><a href="pricing.html"><span lang="en">Plans</span><span lang="zh-CN">版本与价格</span></a></div>
+   <div><strong><span lang="en">Resources</span><span lang="zh-CN">资料</span></strong><a href="assets/inverter-guide.pdf" target="_blank" rel="noopener"><span lang="en">Product guide (PDF)</span><span lang="zh-CN">产品手册（英文 PDF）</span></a><a href="assets/inverter-brochure.pdf" target="_blank" rel="noopener"><span lang="en">Brochure (PDF)</span><span lang="zh-CN">产品折页（英文 PDF）</span></a><a href="help.html"><span lang="en">FAQ</span><span lang="zh-CN">常见问题</span></a><a href="privacy.html"><span lang="en">Privacy</span><span lang="zh-CN">隐私与数据</span></a></div>
+   <div><strong><span lang="en">Studio</span><span lang="zh-CN">关于</span></strong><a href="about.html"><span lang="en">Our story</span><span lang="zh-CN">我们的故事</span></a><a href="about.html#team"><span lang="en">Team</span><span lang="zh-CN">团队</span></a><a href="product.html"><span lang="en">Collection</span><span lang="zh-CN">周边收藏</span></a><a href="mailto:help@soulmark.com"><span lang="en">Contact</span><span lang="zh-CN">联系我们</span></a></div>
+  </div>
+  <div class="foot-end"><span>© 2026 INVERTER</span><button class="motion-text" data-motion-toggle><span lang="en">Pause motion</span><span lang="zh-CN">暂停动画</span></button></div>
+ </div>
+</footer>
 </body>
 </html>

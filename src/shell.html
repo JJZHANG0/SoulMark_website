@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" data-page="%%page%%">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title data-zh="INVERTER · %%zh%%">INVERTER · %%en%%</title>
+<meta name="description" content="INVERTER is an AI companion for iPhone. Reflect on everyday moments, talk through your feelings and revisit the people in your life.">
+<meta name="theme-color" content="#050609">
+<meta property="og:title" content="INVERTER · %%en%%">
+<meta property="og:image" content="https://soulmark.cn/assets/art/face.webp">
+<meta property="og:description" content="A moment to understand others and yourself. Explore INVERTER for iPhone.">
+<link rel="canonical" href="https://soulmark.cn/%%url%%">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=1222a">
+<!--head-->
+<script>
+try {
+  const lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('soulmark-lang')
+  if (lang === 'zh' || lang === 'zh-CN') document.documentElement.lang = 'zh-CN'
+  document.documentElement.dataset.motion = localStorage.getItem('inverter-motion') || (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'off' : 'on')
+} catch {}
+</script>
+<script type="module" src="js/site.js?v=1222a"></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="logo" viewBox="0 0 32 32"><path d="M2.5 12 10 4.5 17.5 12M10 4.5v23M14.5 20 22 27.5 29.5 20M22 4.5v23" fill="none" stroke="currentColor" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+ <symbol id="globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4.2" ry="9.25"/><path d="M3 12h18"/></g></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.9c0-1 1-1.5 1.86-.98l11.05 7.1c.72.45.72 1.5 0 1.96l-11.05 7.1A1.2 1.2 0 0 1 7 19.1Z" fill="currentColor"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M8.5 5.5v13m7-13v13" stroke="currentColor" stroke-linecap="round" stroke-width="2.75"/></symbol>
+</svg>
+<a class="skip" href="#content">[[Skip to content|跳转到正文]]</a>
+<header class="mast">
+ <div class="bar">
+  <a class="wordmark" href="index.html" aria-label="INVERTER"><svg aria-hidden="true"><use href="#logo"/></svg>INVERTER</a>
+  <nav id="nav" aria-label="Main">
+   <a href="%%home%%#overview" data-current="index">[[Overview|概览]]</a>
+   <a href="%%home%%#inside" data-current="features">[[Features|功能]]</a>
+   <a href="about.html" data-current="about">[[Our story|我们的故事]]</a>
+   <a href="help.html" data-current="help">[[FAQ|常见问题]]</a>
+  <a class="mobile-try" href="experience.html">[[Try INVERTER|初见十问]]</a>
+  </nav>
+  <div class="tools">
+   <div class="lang-choice">
+    <button class="chooser" aria-expanded="false" aria-controls="language" aria-label="Language / 语言"><svg aria-hidden="true"><use href="#globe"/></svg>[[EN|中文]]<svg class="down" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/></svg></button>
+    <div id="language" hidden><button data-lang="en">English</button><button data-lang="zh-CN">简体中文</button></div>
+   </div>
+   <a class="pill small try" href="experience.html">[[Try INVERTER|体验初见]]</a>
+   <button class="menu" aria-controls="nav" aria-label="Menu / 菜单" aria-expanded="false"><i></i><i></i></button>
+  </div>
+ </div>
+</header>
+<main id="content">
+<!--body-->
+</main>
+<footer>
+ <div class="wrap">
+  <div class="foot-main">
+   <div><a class="wordmark" href="index.html"><svg aria-hidden="true"><use href="#logo"/></svg>INVERTER</a><p>[[Understand others.<br>Understand yourself.|理解他人，<br>理解自己。]]</p></div>
+   <div><strong>[[Product|产品]]</strong><a href="index.html#inside">[[Features|功能概览]]</a><a href="experience.html">[[First Look|初见十问]]</a><a href="download.html">[[iPhone app|iPhone 版]]</a><a href="pricing.html">[[Plans|版本与价格]]</a></div>
+   <div><strong>[[Resources|资料]]</strong><a href="assets/inverter-guide.pdf" target="_blank" rel="noopener">[[Product guide (PDF)|产品手册（英文 PDF）]]</a><a href="assets/inverter-brochure.pdf" target="_blank" rel="noopener">[[Brochure (PDF)|产品折页（英文 PDF）]]</a><a href="help.html">[[FAQ|常见问题]]</a><a href="privacy.html">[[Privacy|隐私与数据]]</a></div>
+   <div><strong>[[Studio|关于]]</strong><a href="about.html">[[Our story|我们的故事]]</a><a href="about.html#team">[[Team|团队]]</a><a href="product.html">[[Collection|周边收藏]]</a><a href="mailto:help@soulmark.com">[[Contact|联系我们]]</a></div>
+  </div>
+  <div class="foot-end"><span>© 2026 INVERTER</span><button class="motion-text" data-motion-toggle>[[Pause motion|暂停动画]]</button></div>
+ </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<section class="hero" id="overview">
+ <div class="hero-art" aria-hidden="true">
+  <img class="silver" src="assets/art/face.webp" width="1672" height="941" alt="" fetchpriority="high">
+  <canvas id="orbit"></canvas>
+ </div>
+ <div class="wrap hero-copy">
+  <div class="overline"><svg class="frequency" viewBox="0 0 44 26" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.45" aria-hidden="true"><path d="M2 11v4m4-7v10m4-14v18m4-16v14m4-10v6m4-9v12m4-17v22m4-19v16m4-13v10m4-7v4m4-3v2"/></svg>[[AI companion for iPhone|iPhone 上的 AI 伙伴]]</div>
+  <h1>[[Understand others.<br>Understand <em>yourself.</em>|理解他人，<br>理解<em>自己。</em>]]</h1>
+  <p class="lead">[[INVERTER helps you reflect on everyday moments, make sense of your feelings, and see your relationships more clearly.|INVERTER 陪你回看日常片段，理清自己的感受，也看清你和他人之间的关系。]]</p>
+  <div class="actions"><a href="#inside" class="pill">[[Explore the app|探索应用]]</a>
+   <button type="button" class="watch" data-film><span class="ring"><svg aria-hidden="true"><use href="#play"/></svg></span>[[Watch film|观看短片]]</button>
+  </div>
+ </div>
+ <div class="bottom-rail">
+  <a class="scroll" href="#inside"><span class="mouse"></span>[[Scroll to explore|向下探索]]</a>
+  <div class="environment">
+   <button class="sound" type="button" aria-pressed="false"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="sound-label">[[Sound off|声音关]]</span></button>
+   <button type="button" class="motion" data-motion-toggle aria-label="Pause motion"><svg aria-hidden="true"><use href="#pause"/></svg></button>
+  </div>
+ </div>
+</section>
+<section class="tour" id="inside">
+ <div class="wrap split">
+  <div class="copy">
+   <div class="kicker">[[Inside the app|产品一览]]</div>
+   <h2>[[Begin with<br><em>one moment.</em>|从<em>一个瞬间</em><br>开始。]]</h2>
+   <div class="tour-steps">
+    <button data-screen="home" aria-expanded="true"><span class="rowhead">[[Capture a moment|记下一个片段]]</span><span class="explain">[[Write, speak, or add a photo. Look back at what happened, what you felt, and what you still want to ask.|写下几行字，说一段话，或附上一张照片。回顾发生了什么、当时的感受，还有哪些问题想问。]]</span></button>
+    <button data-screen="inner" aria-expanded="false"><span class="rowhead">[[Notice a pattern|看见反复出现的感受]]</span><span class="explain">[[Follow your emotional timeline. When a need shows up in more than one entry, you can trace a daily insight back to the original moments.|沿着情绪时间线往回看。当同一个在意点出现两次以上时，你可以从每日洞察追溯到原始记录。]]</span></button>
+    <button data-screen="practice" aria-expanded="false"><span class="rowhead">[[Find the words|练习说出口]]</span><span class="explain">[[Think of a time someone interrupted you. Try a sentence you could say next time, like “Could I finish that thought first?”|想起一次被打断的经历，试着写下一句你下次愿意说出口的话，比如“能让我先说完吗？”]]</span></button>
+    <button data-screen="report" aria-expanded="false"><span class="rowhead">[[Keep a reflection|留下一份回顾]]</span><span class="explain">[[After a conversation, revisit what mattered and choose a small step to try. Save the recap or share it on your terms.|对话结束后，回看自己真正重视的事情，选一个可以尝试的小行动。你可以保存或分享这份回顾。]]</span></button>
+   </div>
+  </div>
+  <div class="device-stage">
+   <div class="device-orbits" aria-hidden="true"><b></b><b></b><b></b></div>
+   <div class="phone"><img src="assets/screens/home.webp" alt="INVERTER Home" loading="lazy" width="850" height="1847"></div>
+  </div>
+ </div>
+</section>
+<section class="talk chapter" id="companion">
+ <div class="wrap split">
+  <div class="model companion" id="companion-model"></div>
+  <div class="copy">
+   <div class="kicker">[[AI companion|AI 陪伴]]</div>
+   <h2>[[What’s on<br><em>your mind?</em>|此刻，你在<br><em>想些什么？</em>]]</h2>
+   <p class="intro">[[Talk by voice or text. Choose a focus to see how your companion might start the conversation.|用语音或文字聊聊。选择一个方向，看看你的 AI 伙伴会怎样开始对话。]]</p>
+   <div class="modes">
+    <button data-mode="0" aria-pressed="true">[[Emotions|情绪梳理]]</button>
+    <button data-mode="1" aria-pressed="false">[[Relationships|关系边界]]</button>
+    <button data-mode="2" aria-pressed="false">[[Self insight|自我理解]]</button>
+    <button data-mode="3" aria-pressed="false">[[Courage|行动勇气]]</button>
+   </div>
+   <blockquote id="mode-text" aria-live="polite">[[“What feeling stayed with you after the conversation ended?”|“对话结束后，哪种感受还留在你心里？”]]</blockquote>
+  </div>
+ </div>
+</section>
+<section class="connect chapter" id="connections">
+ <div class="wrap split">
+  <div class="copy">
+   <div class="kicker">[[Relationship map|三维关系图]]</div>
+   <h2>[[The people<br><em>in your orbit.</em>|你的<em>关系星图。</em>]]</h2>
+   <p class="intro">[[You choose how close each person feels. Rotate the map and choose a name to revisit a shared moment.|由你来标注彼此的亲近程度。旋转星图，选择一个名字，重温你们共同的回忆。]]</p>
+   <div class="people"><button data-person="0" aria-pressed="true">Maya</button><button data-person="1" aria-pressed="false">Alex</button><button data-person="2" aria-pressed="false">Sam</button></div>
+   <p class="memory" aria-live="polite">[[Maya called after her first day at work. I want to ask how the rest of her week went.|Maya 上班第一天给我打了电话。下次，我想问问她这一周过得怎么样。]]</p>
+  </div>
+  <div class="model" id="network"></div>
+ </div>
+</section>
+<section class="private chapter" id="privacy">
+ <img src="assets/art/hand.webp" alt="" width="1672" height="941" loading="lazy">
+ <div class="wrap"><div class="copy">
+  <div class="kicker">[[Privacy|隐私与选择]]</div>
+  <h2>[[What should<br>stay <em>with you?</em>|哪些事，<br><em>值得留在心里？</em>]]</h2>
+  <p class="intro">[[Your iPhone stores your reflections. Long-term memory is off by default. You decide which details INVERTER can remember.|复盘记录保存在你的 iPhone 上。长期记忆默认关闭，哪些细节可以被记住，由你决定。]]</p>
+  <a href="privacy.html" class="underline">[[How your data works|了解数据如何使用]]</a>
+ </div></div>
+</section>
+<section class="invitation">
+ <div class="wrap"><div class="kicker">[[First Look|初见]]</div><h2>[[Ten questions.<br>A letter <em>to you.</em>|十个问题，<br>一封<em>给你的信。</em>]]</h2><a class="pill" href="experience.html">[[Try INVERTER|体验初见]]</a></div>
+</section>
+<dialog class="cinema" aria-label="INVERTER film">
+ <button type="button" class="close" aria-label="Close / 关闭"></button>
+ <video playsinline controls preload="none" aria-label="INVERTER product film" poster="assets/art/face.webp" data-src="assets/media/film.mp4"></video>
+</dialog>

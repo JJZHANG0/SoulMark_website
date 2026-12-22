@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-page="privacy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title data-zh="INVERTER · 隐私与数据">INVERTER · Privacy</title>
+<meta name="description" content="INVERTER is an AI companion for iPhone. Reflect on everyday moments, talk through your feelings and revisit the people in your life.">
+<meta name="theme-color" content="#050609">
+<meta property="og:title" content="INVERTER · Privacy">
+<meta property="og:image" content="https://soulmark.cn/assets/art/face.webp">
+<meta property="og:description" content="A moment to understand others and yourself. Explore INVERTER for iPhone.">
+<link rel="canonical" href="https://soulmark.cn/privacy.html">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=1222a">
+<link rel="stylesheet" href="css/chapters.css">
+<script>
+try {
+  const lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('soulmark-lang')
+  if (lang === 'zh' || lang === 'zh-CN') document.documentElement.lang = 'zh-CN'
+  document.documentElement.dataset.motion = localStorage.getItem('inverter-motion') || (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'off' : 'on')
+} catch {}
+</script>
+<script type="module" src="js/site.js?v=1222a"></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="logo" viewBox="0 0 32 32"><path d="M2.5 12 10 4.5 17.5 12M10 4.5v23M14.5 20 22 27.5 29.5 20M22 4.5v23" fill="none" stroke="currentColor" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+ <symbol id="globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4.2" ry="9.25"/><path d="M3 12h18"/></g></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.9c0-1 1-1.5 1.86-.98l11.05 7.1c.72.45.72 1.5 0 1.96l-11.05 7.1A1.2 1.2 0 0 1 7 19.1Z" fill="currentColor"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M8.5 5.5v13m7-13v13" stroke="currentColor" stroke-linecap="round" stroke-width="2.75"/></symbol>
+</svg>
+<a class="skip" href="#content"><span lang="en">Skip to content</span><span lang="zh-CN">跳转到正文</span></a>
+<header class="mast">
+ <div class="bar">
+  <a class="wordmark" href="index.html" aria-label="INVERTER"><svg aria-hidden="true"><use href="#logo"/></svg>INVERTER</a>
+  <nav id="nav" aria-label="Main">
+   <a href="index.html#overview" data-current="index"><span lang="en">Overview</span><span lang="zh-CN">概览</span></a>
+   <a href="index.html#inside" data-current="features"><span lang="en">Features</span><span lang="zh-CN">功能</span></a>
+   <a href="about.html" data-current="about"><span lang="en">Our story</span><span lang="zh-CN">我们的故事</span></a>
+   <a href="help.html" data-current="help"><span lang="en">FAQ</span><span lang="zh-CN">常见问题</span></a>
+  <a class="mobile-try" href="experience.html"><span lang="en">Try INVERTER</span><span lang="zh-CN">初见十问</span></a>
+  </nav>
+  <div class="tools">
+   <div class="lang-choice">
+    <button class="chooser" aria-expanded="false" aria-controls="language" aria-label="Language / 语言"><svg aria-hidden="true"><use href="#globe"/></svg><span lang="en">EN</span><span lang="zh-CN">中文</span><svg class="down" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/></svg></button>
+    <div id="language" hidden><button data-lang="en">English</button><button data-lang="zh-CN">简体中文</button></div>
+   </div>
+   <a class="pill small try" href="experience.html"><span lang="en">Try INVERTER</span><span lang="zh-CN">体验初见</span></a>
+   <button class="menu" aria-controls="nav" aria-label="Menu / 菜单" aria-expanded="false"><i></i><i></i></button>
+  </div>
+ </div>
+</header>
+<main id="content">
+<section class="wrap reading">
+ <div class="reading-title">
+  <div class="kicker"><span lang="en">Privacy and data</span><span lang="zh-CN">隐私与数据</span></div>
+  <h1 class="display"><span lang="en">You choose<br>what <em>stays.</em></span><span lang="zh-CN">留下什么，<br><em>由你选择。</em></span></h1>
+ </div>
+ <div class="prose privacy-info">
+  <h2><span lang="en">On this website</span><span lang="zh-CN">在这个网站上</span></h2>
+  <p><span lang="en">First Look combines prewritten passages in your browser. Your answers stay in the current tab and disappear when you reload. A downloaded letter stays on your device until you remove it.</span><span lang="zh-CN">网页版初见使用预写文句在浏览器内生成短笺。答案仅保留于当前标签页，刷新即清空。下载的信件保存在设备上，直到你自行删除。</span></p>
+  <p><span lang="en">Your browser can remember your language and motion preferences. The product tour uses sample names and moments. The checkout preview collects no payment or shipping details.</span><span lang="zh-CN">浏览器可以记住你的语言和动画偏好。产品演示中的人物与记录是示例。结算预览不收集支付或收货信息。</span></p>
+  <h2><span lang="en">On your iPhone</span><span lang="zh-CN">在你的 iPhone 上</span></h2>
+  <p><span lang="en">The app keeps your reflections and photo attachments on your phone. Speech recognition runs on the device. You can export a copy of your local archive as a JSON file.</span><span lang="zh-CN">应用把复盘记录和照片附件保存在手机上，在设备端识别语音。你可以将本地档案导出为 JSON 文件。</span></p>
+  <h2><span lang="en">When you use AI</span><span lang="zh-CN">使用 AI 功能时</span></h2>
+  <p><span lang="en">To ask questions and prepare reflections, INVERTER sends relevant text through its service to Qwen. The app keeps attached photos on your phone. These features need an internet connection.</span><span lang="zh-CN">为了生成提问和回顾，INVERTER 通过服务端向千问发送相关文字。附件照片保留在你的手机上。使用这些功能需要连接网络。</span></p>
+  <h2><span lang="en">Long-term memory</span><span lang="zh-CN">长期记忆</span></h2>
+  <p><span lang="en">Memory is off by default. You control facts, personal feelings and exploration results separately. Saving a memory from a reflection also asks for confirmation. To remove an existing memory, delete it separately in the app.</span><span lang="zh-CN">长期记忆默认关闭。你可以单独管理事实、感受和探索结果。从复盘中保存记忆时还需要你确认。要移除已有记忆，请在应用内单独删除。</span></p>
+  <a class="underline" href="help.html"><span lang="en">Read the FAQ</span><span lang="zh-CN">查看常见问题</span></a>
+ </div>
+</section>
+
+</main>
+<footer>
+ <div class="wrap">
+  <div class="foot-main">
+   <div><a class="wordmark" href="index.html"><svg aria-hidden="true"><use href="#logo"/></svg>INVERTER</a><p><span lang="en">Understand others.<br>Understand yourself.</span><span lang="zh-CN">理解他人，<br>理解自己。</span></p></div>
+   <div><strong><span lang="en">Product</span><span lang="zh-CN">产品</span></strong><a href="index.html#inside"><span lang="en">Features</span><span lang="zh-CN">功能概览</span></a><a href="experience.html"><span lang="en">First Look</span><span lang="zh-CN">初见十问</span></a><a href="download.html"><span lang="en">iPhone app</span><span lang="zh-CN">iPhone 版</span></a><a href="pricing.html"><span lang="en">Plans</span><span lang="zh-CN">版本与价格</span></a></div>
+   <div><strong><span lang="en">Resources</span><span lang="zh-CN">资料</span></strong><a href="assets/inverter-guide.pdf" target="_blank" rel="noopener"><span lang="en">Product guide (PDF)</span><span lang="zh-CN">产品手册（英文 PDF）</span></a><a href="assets/inverter-brochure.pdf" target="_blank" rel="noopener"><span lang="en">Brochure (PDF)</span><span lang="zh-CN">产品折页（英文 PDF）</span></a><a href="help.html"><span lang="en">FAQ</span><span lang="zh-CN">常见问题</span></a><a href="privacy.html"><span lang="en">Privacy</span><span lang="zh-CN">隐私与数据</span></a></div>
+   <div><strong><span lang="en">Studio</span><span lang="zh-CN">关于</span></strong><a href="about.html"><span lang="en">Our story</span><span lang="zh-CN">我们的故事</span></a><a href="about.html#team"><span lang="en">Team</span><span lang="zh-CN">团队</span></a><a href="product.html"><span lang="en">Collection</span><span lang="zh-CN">周边收藏</span></a><a href="mailto:help@soulmark.com"><span lang="en">Contact</span><span lang="zh-CN">联系我们</span></a></div>
+  </div>
+  <div class="foot-end"><span>© 2026 INVERTER</span><button class="motion-text" data-motion-toggle><span lang="en">Pause motion</span><span lang="zh-CN">暂停动画</span></button></div>
+ </div>
+</footer>
+</body>
+</html>

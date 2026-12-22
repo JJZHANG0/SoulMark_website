@@ -1,299 +1,101 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-page="about">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" href="images/bondly-idle.png" type="image/png">
-  <title data-i18n="about.meta.title">关于我们 — 识刻</title>
-  <meta name="description" data-i18n-attr="content:about.meta.description" content="了解识刻的故事与团队">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <script src="js/themes.js?v=20260805-4"></script>
-  <script src="js/i18n.js?v=20260805-6"></script>
-  <link rel="stylesheet" href="css/themes.css?v=20260805-2">
-  <link rel="stylesheet" href="css/home.css?v=20260805-3">
-  <link rel="stylesheet" href="css/pages.css?v=20260805-2">
-  <link rel="stylesheet" href="css/components.css?v=20260805-3">
-  <link rel="stylesheet" href="css/photos.css?v=20260805-2">
-  <link rel="stylesheet" href="css/shop.css?v=20260805-4">
-  <link rel="stylesheet" href="css/app-theme.css?v=20260805-3">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title data-zh="INVERTER · 我们的故事">INVERTER · Our story</title>
+<meta name="description" content="INVERTER is an AI companion for iPhone. Reflect on everyday moments, talk through your feelings and revisit the people in your life.">
+<meta name="theme-color" content="#050609">
+<meta property="og:title" content="INVERTER · Our story">
+<meta property="og:image" content="https://soulmark.cn/assets/art/face.webp">
+<meta property="og:description" content="A moment to understand others and yourself. Explore INVERTER for iPhone.">
+<link rel="canonical" href="https://soulmark.cn/about.html">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=1222a">
+<link rel="stylesheet" href="css/chapters.css">
+<script>
+try {
+  const lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('soulmark-lang')
+  if (lang === 'zh' || lang === 'zh-CN') document.documentElement.lang = 'zh-CN'
+  document.documentElement.dataset.motion = localStorage.getItem('inverter-motion') || (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'off' : 'on')
+} catch {}
+</script>
+<script type="module" src="js/site.js?v=1222a"></script>
 </head>
-<body class="page-about">
-
-  <header class="nav" id="nav">
-    <div class="nav__inner">
-      <a href="index.html" class="nav__logo" data-i18n-attr="aria-label:nav.logoAria" aria-label="识刻首页">
-        <img class="nav__logo-mark" src="images/bondly-idle.png" alt="" width="32" height="32">
-        <span>识刻</span>
-      </a>
-      <nav class="nav__links" data-i18n-attr="aria-label:nav.mainAria" aria-label="主导航">
-        <a href="index.html" class="nav__link" data-i18n="nav.home">Home</a>
-        <a href="about.html" class="nav__link" data-i18n="nav.about">About</a>
-        <a href="download.html" class="nav__link" data-i18n="nav.download">Download</a>
-        <a href="pricing.html" class="nav__link" data-i18n="nav.pricing">Pricing</a>
-        <a href="product.html" class="nav__link" data-i18n="nav.accessories">Accessories</a>
-        <a href="help.html" class="nav__link" data-i18n="nav.faq">FAQ</a>
-      </nav>
-      <div class="nav__actions">
-        <button class="nav__lang" id="langToggle" type="button" aria-label="Switch website language">EN/CN</button>
-        <a href="download.html" class="nav__cta">
-          <span data-i18n="nav.cta">下载App</span>
-          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M8 2v8M8 10l3-3M8 10L5 7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M3 12h10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-          </svg>
-        </a>
-      </div>
-      <button class="nav__toggle" id="navToggle" data-i18n-attr="aria-label:nav.menuOpen" aria-label="打开菜单" aria-expanded="false">
-        <span></span><span></span>
-      </button>
-    </div>
-  </header>
-
-  <div class="nav__mobile" id="navMobile" aria-hidden="true">
-    <a href="index.html" data-i18n="nav.home">Home</a>
-    <a href="about.html" data-i18n="nav.about">About</a>
-    <a href="download.html" data-i18n="nav.download">Download</a>
-    <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
-    <a href="product.html" data-i18n="nav.accessories">Accessories</a>
-    <a href="help.html" data-i18n="nav.faq">FAQ</a>
-    <button class="nav__mobile-lang" id="langToggleMobile" type="button" aria-label="Switch website language">EN/CN</button>
-    <a href="download.html" class="nav__mobile-cta" data-i18n="nav.cta">下载App</a>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="logo" viewBox="0 0 32 32"><path d="M2.5 12 10 4.5 17.5 12M10 4.5v23M14.5 20 22 27.5 29.5 20M22 4.5v23" fill="none" stroke="currentColor" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+ <symbol id="globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4.2" ry="9.25"/><path d="M3 12h18"/></g></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.9c0-1 1-1.5 1.86-.98l11.05 7.1c.72.45.72 1.5 0 1.96l-11.05 7.1A1.2 1.2 0 0 1 7 19.1Z" fill="currentColor"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M8.5 5.5v13m7-13v13" stroke="currentColor" stroke-linecap="round" stroke-width="2.75"/></symbol>
+</svg>
+<a class="skip" href="#content"><span lang="en">Skip to content</span><span lang="zh-CN">跳转到正文</span></a>
+<header class="mast">
+ <div class="bar">
+  <a class="wordmark" href="index.html" aria-label="INVERTER"><svg aria-hidden="true"><use href="#logo"/></svg>INVERTER</a>
+  <nav id="nav" aria-label="Main">
+   <a href="index.html#overview" data-current="index"><span lang="en">Overview</span><span lang="zh-CN">概览</span></a>
+   <a href="index.html#inside" data-current="features"><span lang="en">Features</span><span lang="zh-CN">功能</span></a>
+   <a href="about.html" data-current="about"><span lang="en">Our story</span><span lang="zh-CN">我们的故事</span></a>
+   <a href="help.html" data-current="help"><span lang="en">FAQ</span><span lang="zh-CN">常见问题</span></a>
+  <a class="mobile-try" href="experience.html"><span lang="en">Try INVERTER</span><span lang="zh-CN">初见十问</span></a>
+  </nav>
+  <div class="tools">
+   <div class="lang-choice">
+    <button class="chooser" aria-expanded="false" aria-controls="language" aria-label="Language / 语言"><svg aria-hidden="true"><use href="#globe"/></svg><span lang="en">EN</span><span lang="zh-CN">中文</span><svg class="down" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/></svg></button>
+    <div id="language" hidden><button data-lang="en">English</button><button data-lang="zh-CN">简体中文</button></div>
+   </div>
+   <a class="pill small try" href="experience.html"><span lang="en">Try INVERTER</span><span lang="zh-CN">体验初见</span></a>
+   <button class="menu" aria-controls="nav" aria-label="Menu / 菜单" aria-expanded="false"><i></i><i></i></button>
   </div>
+ </div>
+</header>
+<main id="content">
+<section class="story-intro">
+ <img src="assets/art/hand.webp" alt="" width="1672" height="941" fetchpriority="high">
+ <div class="wrap">
+  <div class="kicker"><span lang="en">Our story</span><span lang="zh-CN">我们的故事</span></div>
+  <h1 class="display"><span lang="en">What did you<br><em>hear?</em></span><span lang="zh-CN">那一刻，<br>你<em>听到了什么？</em></span></h1>
+  <p><span lang="en">“I’m okay.” Sometimes we mean it. Sometimes we hope someone will stay a little longer.</span><span lang="zh-CN">“我没事。”有时确实如此。有时，我们只希望对方能多陪一会儿。</span></p>
+ </div>
+</section>
+<section class="essay wrap">
+ <h2><span lang="en">A pause between<br>feeling and <em>replying.</em></span><span lang="zh-CN">在感受和回应之间，<br><em>停留片刻。</em></span></h2>
+ <div class="prose">
+  <p><span lang="en">A friend leaves a message unanswered. We know they haven’t replied. We might feel hurt. What we don’t know yet is why.</span><span lang="zh-CN">朋友没有回消息。我们知道对方还没回复，也许心里有些失落。至于为什么，我们还不知道。</span></p>
+  <p><span lang="en">We built INVERTER to give each part of that experience its own space. Start with what happened. Name what you felt. Notice the story you began telling yourself.</span><span lang="zh-CN">我们做 INVERTER，是为了让这段经历的每一部分都能被看见。从发生的事说起，给感受起个名字，再看看自己如何解释它。</span></p>
+  <p><span lang="en">An AI companion can ask a useful question. You decide what fits, what to keep, and what you want to say to the other person.</span><span lang="zh-CN">AI 伙伴可以提出一个有用的问题。什么贴近你，什么值得留下，想和对方说些什么，由你决定。</span></p>
+  <a class="underline" href="experience.html"><span lang="en">Try First Look</span><span lang="zh-CN">体验初见十问</span></a>
+ </div>
+</section>
+<section class="team wrap" id="team">
+ <div class="kicker"><span lang="en">The team</span><span lang="zh-CN">我们的团队</span></div>
+ <h2><span lang="en">Behind <em>INVERTER.</em></span><span lang="zh-CN"><em>INVERTER</em> 背后的人。</span></h2>
+ <div class="portraits">
+ <figure><img loading="lazy" src="images/team/chiro.jpg" width="360" height="430" alt="Barker Deng"><figcaption>Barker Deng<small><span lang="en">Product lead</span><span lang="zh-CN">产品负责人</span></small></figcaption></figure>
+ <figure><img loading="lazy" src="images/team/amy.png" width="360" height="430" alt="Amy Kong"><figcaption>Amy Kong<small><span lang="en">Web & business</span><span lang="zh-CN">网站与商业</span></small></figcaption></figure>
+ <figure><img loading="lazy" src="images/team/james.png" width="360" height="430" alt="James Yang"><figcaption>James Yang<small><span lang="en">AI evaluation</span><span lang="zh-CN">AI 数据调试</span></small></figcaption></figure>
+ <figure><img loading="lazy" src="images/team/oscar.png" width="360" height="430" alt="Oscar Huang"><figcaption>Oscar Huang<small><span lang="en">Backend development</span><span lang="zh-CN">后端开发</span></small></figcaption></figure>
+ <figure><img loading="lazy" src="images/team/elodie.png" width="360" height="430" alt="Elodie Xie"><figcaption>Elodie Xie<small><span lang="en">Business operations</span><span lang="zh-CN">商业运营</span></small></figcaption></figure>
+ <figure><img loading="lazy" src="images/team/jj.jpg" width="360" height="430" alt="JJ Zhang"><figcaption>JJ Zhang<small><span lang="en">Technical advisor</span><span lang="zh-CN">技术指导</span></small></figcaption></figure>
+ <figure><img loading="lazy" src="images/team/ivy.jpg" width="360" height="430" alt="Ivy Cheng"><figcaption>Ivy Cheng<small><span lang="en">Business mentor</span><span lang="zh-CN">商业指导</span></small></figcaption></figure>
+ </div>
+</section>
 
-  <main class="page-main">
-
-    <section class="page-hero page-hero--woman">
-      <div class="page-hero__bg">
-        <img src="images/about-woman.jpg" alt="">
-        <div class="page-hero__overlay page-hero__overlay--deep"></div>
-      </div>
-      <div class="container page-hero__content">
-        <div class="page-hero__row">
-          <div>
-            <p class="page-hero__eyebrow reveal" data-i18n="about.eyebrow">Our Story</p>
-            <h1 class="page-hero__title reveal reveal-delay-1" data-i18n="about.title">我们是谁</h1>
-            <p class="page-hero__subtitle reveal reveal-delay-2" data-i18n="about.subtitle">我们想让科技帮助人们更好地理解彼此</p>
-          </div>
-          <div class="page-hero__action reveal reveal-delay-2">
-            <span class="about-guide-hint" id="aboutGuideHint" data-i18n="about.guide.hint" hidden>请点击 TEAM，查看团队</span>
-            <button type="button" class="btn btn--outline" id="teamDrawerOpen" data-i18n="about.teamBtn">Meet the Team</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-section section-sun-accent">
-      <div class="container">
-        <div class="story-block reveal">
-          <p data-i18n="about.story1">我们生活在连接最紧密的时代，沟通越来越快，理解却越来越难。一条普通消息可能在脑海里停留几个小时，一次次没有解决的误会也会慢慢改变一段关系。</p>
-          <p data-i18n="about.story2">现有工具往往只能看到一个瞬间：日记能够记住，却很难主动解释；通用 AI 能够解释，却通常无法长期记住。真正缺少的，是一个帮助个人理解关系的工具。</p>
-          <p data-i18n="about.story3">所以我们创造了识刻：一套面向个人的关系智能系统。它不替你判断谁对谁错，而是帮助你记得更准确、思考得更诚实、行动得更清醒。</p>
-        </div>
-
-        <div class="split-media reveal">
-          <blockquote class="split-media__caption" data-i18n="about.photo.caption">「有时候，你只需要一个安静的地方，把乱糟糟的想法理一理。」</blockquote>
-          <div class="split-media__image">
-            <div class="photo-frame">
-              <img src="images/scene-meadow.jpg" alt="">
-            </div>
-          </div>
-        </div>
-
-        <div class="team-card reveal">
-          <div class="team-card__photo team-card__photo--real">
-            <img src="images/hero-plants.jpg" alt="">
-            <span>Amy P</span>
-          </div>
-          <div>
-            <h2 class="team-card__title" data-i18n="about.team.title">我们是谁</h2>
-            <p class="team-card__text" data-i18n="about.team.text">我们是一支由学生、开发者与指导老师组成的年轻团队。我们不想用统一标准评判每一段关系，而是希望把长期记忆、可解释 AI 与真实行动反馈连接起来。</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="reviews-section page-section--alt">
-      <div class="container">
-        <p class="page-section__label reveal" data-i18n="about.reviews.label">用户评价</p>
-        <h2 class="page-section__title reveal" data-i18n="about.reviews.title">他们这样说</h2>
-
-        <div class="reviews-masonry reveal">
-          <blockquote class="review-bubble review-bubble--s7 review-bubble--lg review-bubble--tilt-l">
-            <p class="review-bubble__text" data-i18n="about.review1.text">「聊完架不再整晚反刍了，识刻帮我把那句话为什么刺痛我说清楚了。」</p>
-            <cite class="review-bubble__author" data-i18n="about.review1.author">— 小林，大学生</cite>
-          </blockquote>
-
-          <blockquote class="review-bubble review-bubble--s5 review-bubble--sm review-bubble--tilt-r">
-            <p class="review-bubble__text" data-i18n="about.review2.text">「模拟对话功能救了我，开会前先练一遍，心里踏实多了。」</p>
-            <cite class="review-bubble__author" data-i18n="about.review2.author">— Jason，产品经理</cite>
-          </blockquote>
-
-          <blockquote class="review-bubble review-bubble--s4 review-bubble--sm review-bubble--tilt-none">
-            <p class="review-bubble__text" data-i18n="about.review3.text">「不会评判你，这一点太重要了。」</p>
-            <cite class="review-bubble__author" data-i18n="about.review3.author">— 阿雯，17 岁</cite>
-          </blockquote>
-
-          <blockquote class="review-bubble review-bubble--s8 review-bubble--lg review-bubble--tilt-r">
-            <p class="review-bubble__text" data-i18n="about.review4.text">「关系图谱让我看清谁总在消耗我，开始把精力留给对的人。用久了真的会变轻松。」</p>
-            <cite class="review-bubble__author" data-i18n="about.review4.author">— Mei，设计师</cite>
-          </blockquote>
-
-          <blockquote class="review-bubble review-bubble--s5 review-bubble--sm review-bubble--tilt-l">
-            <p class="review-bubble__text" data-i18n="about.review5.text">「上传截图就能分析，不用自己反复琢磨到失眠。」</p>
-            <cite class="review-bubble__author" data-i18n="about.review5.author">— 小陈，留学生</cite>
-          </blockquote>
-
-          <blockquote class="review-bubble review-bubble--s6 review-bubble--tilt-none">
-            <p class="review-bubble__text" data-i18n="about.review6.text">「第一次用就被「话术识别」惊到了——原来那句「随便你」背后藏着这么多意思。」</p>
-            <cite class="review-bubble__author" data-i18n="about.review6.author">— 小周，高二</cite>
-          </blockquote>
-
-          <blockquote class="review-bubble review-bubble--s4 review-bubble--sm review-bubble--tilt-r">
-            <p class="review-bubble__text" data-i18n="about.review7.text">「爸妈终于理解我不是「想太多」。」</p>
-            <cite class="review-bubble__author" data-i18n="about.review7.author">— 小雨，16 岁</cite>
-          </blockquote>
-
-          <blockquote class="review-bubble review-bubble--s7 review-bubble--tilt-l">
-            <p class="review-bubble__text" data-i18n="about.review8.text">「识刻 Plus 的情景推演，帮我在辞职谈话前练了三遍，最后沟通出奇地顺利。」</p>
-            <cite class="review-bubble__author" data-i18n="about.review8.author">— 阿凯，职场新人</cite>
-          </blockquote>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <div class="team-drawer" id="teamDrawer" aria-hidden="true">
-    <div class="team-drawer__overlay" id="teamDrawerOverlay"></div>
-    <div class="member-bio" id="memberBio" aria-hidden="true">
-      <aside class="member-bio__panel" role="dialog" aria-modal="true" aria-labelledby="memberBioName">
-        <button type="button" class="member-bio__close" data-bio-close data-i18n-attr="aria-label:about.member.closeBio" aria-label="关闭介绍">&times;</button>
-        <div class="member-bio__media">
-          <img class="member-bio__photo" id="memberBioPhoto" src="images/team/chiro.jpg" alt="">
-        </div>
-        <div class="member-bio__content">
-          <p class="member-bio__eyebrow" data-i18n="about.drawer.title">识刻团队</p>
-          <h3 class="member-bio__name" id="memberBioName"></h3>
-          <p class="member-bio__role" id="memberBioRole"></p>
-          <p class="member-bio__text" id="memberBioText"></p>
-        </div>
-      </aside>
-    </div>
-    <aside class="team-drawer__panel" role="dialog" aria-labelledby="teamDrawerTitle">
-      <div class="team-drawer__header">
-        <h2 class="team-drawer__title" id="teamDrawerTitle" data-i18n="about.drawer.title">识刻团队</h2>
-        <button type="button" class="team-drawer__close" id="teamDrawerClose" data-i18n-attr="aria-label:about.drawer.close" aria-label="关闭">&times;</button>
-      </div>
-      <div class="team-drawer__list">
-        <article class="team-member" data-member="chiro">
-          <button type="button" class="team-member__photo" data-member-open="chiro" data-i18n-attr="aria-label:about.member.openBio" aria-label="查看介绍">
-            <img src="images/team/chiro.jpg" alt="Barker Deng" width="240" height="320">
-          </button>
-          <div class="team-member__identity">
-            <p class="team-member__name">BARKER DENG</p>
-          </div>
-        </article>
-        <article class="team-member" data-member="amy">
-          <button type="button" class="team-member__photo" data-member-open="amy" data-i18n-attr="aria-label:about.member.openBio" aria-label="查看介绍">
-            <img src="images/team/amy.png" alt="Amy Kong" width="240" height="320">
-          </button>
-          <div class="team-member__identity">
-            <p class="team-member__name">AMY KONG</p>
-          </div>
-        </article>
-        <article class="team-member" data-member="james">
-          <button type="button" class="team-member__photo" data-member-open="james" data-i18n-attr="aria-label:about.member.openBio" aria-label="查看介绍">
-            <img src="images/team/james.png" alt="James Yang" width="240" height="320">
-          </button>
-          <div class="team-member__identity">
-            <p class="team-member__name">JAMES YANG</p>
-          </div>
-        </article>
-        <article class="team-member" data-member="oscar">
-          <button type="button" class="team-member__photo" data-member-open="oscar" data-i18n-attr="aria-label:about.member.openBio" aria-label="查看介绍">
-            <img src="images/team/oscar.png" alt="Oscar Huang" width="240" height="320">
-          </button>
-          <div class="team-member__identity">
-            <p class="team-member__name">OSCAR HUANG</p>
-          </div>
-        </article>
-        <article class="team-member" data-member="elodie">
-          <button type="button" class="team-member__photo" data-member-open="elodie" data-i18n-attr="aria-label:about.member.openBio" aria-label="查看介绍">
-            <img src="images/team/elodie.png" alt="Elodie Xie" width="240" height="320">
-          </button>
-          <div class="team-member__identity">
-            <p class="team-member__name">ELODIE XIE</p>
-          </div>
-        </article>
-        <article class="team-member" data-member="jj">
-          <button type="button" class="team-member__photo" data-member-open="jj" data-i18n-attr="aria-label:about.member.openBio" aria-label="查看介绍">
-            <img src="images/team/jj.jpg" alt="JJ Zhang" width="240" height="320">
-          </button>
-          <div class="team-member__identity">
-            <p class="team-member__name">JJ ZHANG</p>
-          </div>
-        </article>
-        <article class="team-member" data-member="ivy">
-          <button type="button" class="team-member__photo" data-member-open="ivy" data-i18n-attr="aria-label:about.member.openBio" aria-label="查看介绍">
-            <img src="images/team/ivy.jpg" alt="Ivy Cheng" width="240" height="320">
-          </button>
-          <div class="team-member__identity">
-            <p class="team-member__name">IVY CHENG</p>
-          </div>
-        </article>
-      </div>
-    </aside>
+</main>
+<footer>
+ <div class="wrap">
+  <div class="foot-main">
+   <div><a class="wordmark" href="index.html"><svg aria-hidden="true"><use href="#logo"/></svg>INVERTER</a><p><span lang="en">Understand others.<br>Understand yourself.</span><span lang="zh-CN">理解他人，<br>理解自己。</span></p></div>
+   <div><strong><span lang="en">Product</span><span lang="zh-CN">产品</span></strong><a href="index.html#inside"><span lang="en">Features</span><span lang="zh-CN">功能概览</span></a><a href="experience.html"><span lang="en">First Look</span><span lang="zh-CN">初见十问</span></a><a href="download.html"><span lang="en">iPhone app</span><span lang="zh-CN">iPhone 版</span></a><a href="pricing.html"><span lang="en">Plans</span><span lang="zh-CN">版本与价格</span></a></div>
+   <div><strong><span lang="en">Resources</span><span lang="zh-CN">资料</span></strong><a href="assets/inverter-guide.pdf" target="_blank" rel="noopener"><span lang="en">Product guide (PDF)</span><span lang="zh-CN">产品手册（英文 PDF）</span></a><a href="assets/inverter-brochure.pdf" target="_blank" rel="noopener"><span lang="en">Brochure (PDF)</span><span lang="zh-CN">产品折页（英文 PDF）</span></a><a href="help.html"><span lang="en">FAQ</span><span lang="zh-CN">常见问题</span></a><a href="privacy.html"><span lang="en">Privacy</span><span lang="zh-CN">隐私与数据</span></a></div>
+   <div><strong><span lang="en">Studio</span><span lang="zh-CN">关于</span></strong><a href="about.html"><span lang="en">Our story</span><span lang="zh-CN">我们的故事</span></a><a href="about.html#team"><span lang="en">Team</span><span lang="zh-CN">团队</span></a><a href="product.html"><span lang="en">Collection</span><span lang="zh-CN">周边收藏</span></a><a href="mailto:help@soulmark.com"><span lang="en">Contact</span><span lang="zh-CN">联系我们</span></a></div>
   </div>
-
-  <template id="memberBios">
-    <div data-id="chiro" data-name="BARKER DENG" data-photo="images/team/chiro.jpg" data-role-key="about.team.chiro.role" data-bio-key="about.team.chiro.bio"></div>
-    <div data-id="amy" data-name="AMY KONG" data-photo="images/team/amy.png" data-role-key="about.team.amy.role" data-bio-key="about.team.amy.bio"></div>
-    <div data-id="james" data-name="JAMES YANG" data-photo="images/team/james.png" data-role-key="about.team.james.role" data-bio-key="about.team.james.bio"></div>
-    <div data-id="oscar" data-name="OSCAR HUANG" data-photo="images/team/oscar.png" data-role-key="about.team.oscar.role" data-bio-key="about.team.oscar.bio"></div>
-    <div data-id="elodie" data-name="ELODIE XIE" data-photo="images/team/elodie.png" data-role-key="about.team.elodie.role" data-bio-key="about.team.elodie.bio"></div>
-    <div data-id="jj" data-name="JJ ZHANG" data-photo="images/team/jj.jpg" data-role-key="about.team.jj.role" data-bio-key="about.team.jj.bio"></div>
-    <div data-id="ivy" data-name="IVY CHENG" data-photo="images/team/ivy.jpg" data-role-key="about.team.ivy.role" data-bio-key="about.team.ivy.bio"></div>
-  </template>
-
-  <footer class="footer">
-    <div class="container footer__main">
-      <div class="footer__identity">
-        <a href="index.html" class="footer__logo" data-i18n-attr="aria-label:nav.logoAria" aria-label="识刻首页">
-          <img src="images/bondly-idle.png" alt="" width="44" height="44">
-          <span>Soulmark</span>
-        </a>
-        <p class="footer__tagline" data-i18n="footer.tagline">看见规律，理解关系，更清醒地行动。</p>
-        <a href="experience.html" class="footer__download">
-          <span data-i18n="footer.cta">体验识刻</span>
-          <span aria-hidden="true">&rarr;</span>
-        </a>
-      </div>
-      <nav class="footer__links" data-i18n-attr="aria-label:footer.navAria" aria-label="页脚导航">
-        <div class="footer__group">
-          <p class="footer__group-title" data-i18n="footer.explore">探索</p>
-          <a href="product.html" data-i18n="nav.accessories">Accessories</a>
-          <a href="experience.html" data-i18n="footer.experience">互动体验</a>
-          <a href="pricing.html" data-i18n="nav.pricing">价格</a>
-          <a href="download.html" data-i18n="nav.download">下载App</a>
-        </div>
-        <div class="footer__group">
-          <p class="footer__group-title" data-i18n="footer.company">识刻</p>
-          <a href="about.html" data-i18n="nav.about">关于我们</a>
-          <a href="help.html" data-i18n="nav.faq">FAQ</a>
-          <a href="index.html" data-i18n="nav.home">首页</a>
-        </div>
-      </nav>
-    </div>
-    <div class="container footer__bottom">
-      <p class="footer__copy" data-i18n="footer.copy">&copy; 2026 识刻. 你的对话，永远属于你自己。</p>
-      <p class="footer__note" data-i18n="footer.note">为更真实、健康、有力量的关系而设计。</p>
-    </div>
-  </footer>
-
-  <script src="js/site.js?v=20260805-1"></script>
-  <script src="js/about-guide.js?v=20260805-3"></script>
-  <script src="js/welcome.js"></script>
+  <div class="foot-end"><span>© 2026 INVERTER</span><button class="motion-text" data-motion-toggle><span lang="en">Pause motion</span><span lang="zh-CN">暂停动画</span></button></div>
+ </div>
+</footer>
 </body>
 </html>

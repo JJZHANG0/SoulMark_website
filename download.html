@@ -1,230 +1,83 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-page="download">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" href="images/bondly-idle.png" type="image/png">
-  <title data-i18n="download.meta.title">下载识刻 App — 识刻</title>
-  <meta name="description" data-i18n-attr="content:download.meta.description" content="下载识刻，开始建立你的关系记忆">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <script src="js/themes.js?v=20260805-4"></script>
-  <script src="js/i18n.js?v=20260805-6"></script>
-  <link rel="stylesheet" href="css/themes.css?v=20260805-2">
-  <link rel="stylesheet" href="css/home.css?v=20260805-3">
-  <link rel="stylesheet" href="css/pages.css?v=20260805-2">
-  <link rel="stylesheet" href="css/components.css?v=20260805-3">
-  <link rel="stylesheet" href="css/photos.css?v=20260805-2">
-  <link rel="stylesheet" href="css/app-theme.css?v=20260805-3">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title data-zh="INVERTER · iPhone 版">INVERTER · INVERTER for iPhone</title>
+<meta name="description" content="INVERTER is an AI companion for iPhone. Reflect on everyday moments, talk through your feelings and revisit the people in your life.">
+<meta name="theme-color" content="#050609">
+<meta property="og:title" content="INVERTER · INVERTER for iPhone">
+<meta property="og:image" content="https://soulmark.cn/assets/art/face.webp">
+<meta property="og:description" content="A moment to understand others and yourself. Explore INVERTER for iPhone.">
+<link rel="canonical" href="https://soulmark.cn/download.html">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=1222a">
+<link rel="stylesheet" href="css/chapters.css">
+<script>
+try {
+  const lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('soulmark-lang')
+  if (lang === 'zh' || lang === 'zh-CN') document.documentElement.lang = 'zh-CN'
+  document.documentElement.dataset.motion = localStorage.getItem('inverter-motion') || (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'off' : 'on')
+} catch {}
+</script>
+<script type="module" src="js/site.js?v=1222a"></script>
 </head>
 <body>
-
-  <header class="nav" id="nav">
-    <div class="nav__inner">
-      <a href="index.html" class="nav__logo" data-i18n-attr="aria-label:nav.logoAria" aria-label="识刻首页">
-        <img class="nav__logo-mark" src="images/bondly-idle.png" alt="" width="32" height="32">
-        <span>识刻</span>
-      </a>
-      <nav class="nav__links" data-i18n-attr="aria-label:nav.mainAria" aria-label="主导航">
-        <a href="index.html" class="nav__link" data-i18n="nav.home">Home</a>
-        <a href="about.html" class="nav__link" data-i18n="nav.about">About</a>
-        <a href="download.html" class="nav__link" data-i18n="nav.download">Download</a>
-        <a href="pricing.html" class="nav__link" data-i18n="nav.pricing">Pricing</a>
-        <a href="product.html" class="nav__link" data-i18n="nav.accessories">Accessories</a>
-        <a href="help.html" class="nav__link" data-i18n="nav.faq">FAQ</a>
-      </nav>
-      <div class="nav__actions">
-        <button class="nav__lang" id="langToggle" type="button" aria-label="Switch website language">EN/CN</button>
-        <a href="download.html" class="nav__cta">
-          <span data-i18n="nav.cta">下载App</span>
-          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M8 2v8M8 10l3-3M8 10L5 7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M3 12h10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-          </svg>
-        </a>
-      </div>
-      <button class="nav__toggle" id="navToggle" data-i18n-attr="aria-label:nav.menuOpen" aria-label="打开菜单" aria-expanded="false">
-        <span></span><span></span>
-      </button>
-    </div>
-  </header>
-
-  <div class="nav__mobile" id="navMobile" aria-hidden="true">
-    <a href="index.html" data-i18n="nav.home">Home</a>
-    <a href="about.html" data-i18n="nav.about">About</a>
-    <a href="download.html" data-i18n="nav.download">Download</a>
-    <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
-    <a href="product.html" data-i18n="nav.accessories">Accessories</a>
-    <a href="help.html" data-i18n="nav.faq">FAQ</a>
-    <button class="nav__mobile-lang" id="langToggleMobile" type="button" aria-label="Switch website language">EN/CN</button>
-    <a href="download.html" class="nav__mobile-cta" data-i18n="nav.cta">下载App</a>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="logo" viewBox="0 0 32 32"><path d="M2.5 12 10 4.5 17.5 12M10 4.5v23M14.5 20 22 27.5 29.5 20M22 4.5v23" fill="none" stroke="currentColor" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+ <symbol id="globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4.2" ry="9.25"/><path d="M3 12h18"/></g></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.9c0-1 1-1.5 1.86-.98l11.05 7.1c.72.45.72 1.5 0 1.96l-11.05 7.1A1.2 1.2 0 0 1 7 19.1Z" fill="currentColor"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M8.5 5.5v13m7-13v13" stroke="currentColor" stroke-linecap="round" stroke-width="2.75"/></symbol>
+</svg>
+<a class="skip" href="#content"><span lang="en">Skip to content</span><span lang="zh-CN">跳转到正文</span></a>
+<header class="mast">
+ <div class="bar">
+  <a class="wordmark" href="index.html" aria-label="INVERTER"><svg aria-hidden="true"><use href="#logo"/></svg>INVERTER</a>
+  <nav id="nav" aria-label="Main">
+   <a href="index.html#overview" data-current="index"><span lang="en">Overview</span><span lang="zh-CN">概览</span></a>
+   <a href="index.html#inside" data-current="features"><span lang="en">Features</span><span lang="zh-CN">功能</span></a>
+   <a href="about.html" data-current="about"><span lang="en">Our story</span><span lang="zh-CN">我们的故事</span></a>
+   <a href="help.html" data-current="help"><span lang="en">FAQ</span><span lang="zh-CN">常见问题</span></a>
+  <a class="mobile-try" href="experience.html"><span lang="en">Try INVERTER</span><span lang="zh-CN">初见十问</span></a>
+  </nav>
+  <div class="tools">
+   <div class="lang-choice">
+    <button class="chooser" aria-expanded="false" aria-controls="language" aria-label="Language / 语言"><svg aria-hidden="true"><use href="#globe"/></svg><span lang="en">EN</span><span lang="zh-CN">中文</span><svg class="down" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/></svg></button>
+    <div id="language" hidden><button data-lang="en">English</button><button data-lang="zh-CN">简体中文</button></div>
+   </div>
+   <a class="pill small try" href="experience.html"><span lang="en">Try INVERTER</span><span lang="zh-CN">体验初见</span></a>
+   <button class="menu" aria-controls="nav" aria-label="Menu / 菜单" aria-expanded="false"><i></i><i></i></button>
   </div>
+ </div>
+</header>
+<main id="content">
+<section class="wrap split app-preview">
+ <div class="copy">
+  <div class="kicker"><span lang="en">For iPhone · iOS 17+</span><span lang="zh-CN">适用于 iPhone · iOS 17 及以上</span></div>
+  <h1 class="display"><span lang="en">A moment<br><em>of your own.</em></span><span lang="zh-CN">留一刻，<br><em>给自己。</em></span></h1>
+  <p class="intro"><span lang="en">The iPhone app is in development. While a public download is still to come, try First Look in your browser or browse the product guide.</span><span lang="zh-CN">iPhone 应用正在开发中，暂未提供公开下载。你可以先在浏览器体验初见十问，或翻阅产品手册。</span></p>
+  <div class="actions"><a class="pill" href="experience.html"><span lang="en">Try First Look</span><span lang="zh-CN">体验初见</span></a><a class="underline" href="assets/inverter-guide.pdf" target="_blank" rel="noopener"><span lang="en">Product guide (PDF)</span><span lang="zh-CN">产品手册（英文 PDF）</span></a></div>
+ </div>
+ <div class="duo">
+  <div class="phone"><img src="assets/screens/darkvoice.webp" alt="Voice session" width="850" height="1847"></div>
+  <div class="phone"><img src="assets/screens/home.webp" alt="Home" width="850" height="1847"></div>
+ </div>
+</section>
 
-  <main class="page-main">
-
-    <section class="page-hero page-hero--friends">
-      <div class="page-hero__bg">
-        <img src="images/hero-friends.jpg" alt="">
-        <div class="page-hero__overlay"></div>
-      </div>
-      <div class="container page-hero__content">
-        <p class="page-hero__eyebrow reveal" data-i18n="download.eyebrow">识刻 App</p>
-        <h1 class="page-hero__title reveal reveal-delay-1" data-i18n="download.title">现在就下载识刻</h1>
-        <p class="page-hero__subtitle reveal reveal-delay-2" data-i18n="download.subtitle">从一次真实互动开始，慢慢看见关系里的规律</p>
-      </div>
-    </section>
-
-    <section class="page-section section-sun-accent" id="app-intro">
-      <div class="container download-grid">
-        <div class="reveal">
-          <p class="page-section__label" data-i18n="download.channels.label">下载渠道</p>
-          <div class="download-channels">
-            <a href="#" class="download-btn">
-              <svg class="download-btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
-              </svg>
-              <span class="download-btn__text">
-                <span class="download-btn__label" data-i18n="download.appstore.label">下载自</span>
-                <span class="download-btn__store">App Store</span>
-              </span>
-            </a>
-          </div>
-          <p class="download-platform-note" data-i18n="download.platform.note">目前仅支持苹果（iOS）。Google Play 与安卓版本有待开发。</p>
-          <div class="qr-block">
-            <div class="qr-block__code" aria-hidden="true">
-              <span></span><span></span><span></span><span></span><span></span>
-              <span></span><span></span><span></span><span></span><span></span>
-              <span></span><span></span><span></span><span></span><span></span>
-              <span></span><span></span><span></span><span></span><span></span>
-              <span></span><span></span><span></span><span></span><span></span>
-            </div>
-            <p class="qr-block__hint">
-              <span data-i18n="download.qr.line1">扫一扫下载（目前仅支持 iOS）</span><br>
-              <span data-i18n="download.qr.line2">也可以去 App Store 搜「识刻」</span>
-            </p>
-          </div>
-          <a href="pricing.html" class="btn btn--primary" style="margin-top: 8px;">
-            <span data-i18n="download.pricingLink">查看会员价格</span>
-          </a>
-          <p class="download-note" data-i18n="download.note">第一次打开 App 会有几页引导，大约两三分钟就能看到第一次分析结果。什么都不用准备，有聊天记录或者随便一段录音就行。</p>
-        </div>
-
-        <div class="phone-mockup reveal reveal-delay-1">
-          <div class="phone-mockup__frame">
-            <div class="phone-mockup__screen">
-              <div class="phone-mockup__status"><span>9:41</span><span>识刻</span></div>
-              <div class="phone-mockup__app">
-                <p class="phone-mockup__app-title" data-i18n="download.mock.title">关系洞察</p>
-                <div class="phone-mockup__chat" data-i18n="download.mock.chat1">「你怎么又这样了…」</div>
-                <div class="phone-mockup__chat phone-mockup__chat--highlight" data-i18n="download.mock.chat2">事实：这句话带有否定表达</div>
-                <div class="phone-mockup__insight" data-i18n="download.mock.insight">下一步：先确认对方的真实意图，再决定如何回应。</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-section page-section--alt" id="app-features">
-      <div class="container">
-        <p class="page-section__label reveal" data-i18n="download.features.label">App 功能</p>
-        <h2 class="page-section__title reveal" data-i18n="download.features.title">识刻能帮你做什么</h2>
-
-        <div class="app-features-list">
-          <article class="app-feature-row reveal">
-            <div class="app-feature-row__text">
-              <h3 class="app-feature-row__title" data-i18n="download.f1.title">记录重要互动</h3>
-              <p class="app-feature-row__text" data-i18n="download.f1.text">上传聊天截图、语音笔记或写下感受。识刻会按人物、情境和时间线，把零散信息整理成可以长期积累的关系记忆。</p>
-            </div>
-            <div class="app-feature-row__visual">
-              <div class="app-feature-visual app-feature-visual--photo photo--tunnel">
-                <img src="images/scene-tunnel.jpg" alt="">
-              </div>
-            </div>
-          </article>
-
-          <article class="app-feature-row reveal">
-            <div class="app-feature-row__text">
-              <h3 class="app-feature-row__title" data-i18n="download.f2.title">区分事实、理解与推测</h3>
-              <p class="app-feature-row__text" data-i18n="download.f2.text">识刻不会替你判断谁对谁错。它把真实发生的事、你的理解和系统推测分别呈现，让结论更诚实，也更可解释。</p>
-            </div>
-            <div class="app-feature-row__visual">
-              <div class="app-feature-visual app-feature-visual--photo photo--woman">
-                <img src="images/about-woman.jpg" alt="">
-              </div>
-            </div>
-          </article>
-
-          <article class="app-feature-row reveal">
-            <div class="app-feature-row__text">
-              <h3 class="app-feature-row__title" data-i18n="download.f3.title">从长期模式走向行动</h3>
-              <p class="app-feature-row__text" data-i18n="download.f3.text">随着记录积累，识刻会发现哪些场景反复触发焦虑、哪些行动真正改善了关系，以及哪些边界需要被重新建立。</p>
-            </div>
-            <div class="app-feature-row__visual">
-              <div class="app-feature-visual app-feature-visual--photo photo--friends">
-                <img src="images/hero-friends.jpg" alt="">
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <div class="moment-strip" aria-hidden="true">
-      <img src="images/scene-meadow.jpg" alt="">
-      <div class="moment-strip__overlay"></div>
-    </div>
-
-    <section class="page-section">
-      <div class="container reveal">
-        <a href="download.html" class="btn btn--primary btn--large">
-          <span data-i18n="download.cta">立即下载</span>
-          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </a>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="footer">
-    <div class="container footer__main">
-      <div class="footer__identity">
-        <a href="index.html" class="footer__logo" data-i18n-attr="aria-label:nav.logoAria" aria-label="识刻首页">
-          <img src="images/bondly-idle.png" alt="" width="44" height="44">
-          <span>Soulmark</span>
-        </a>
-        <p class="footer__tagline" data-i18n="footer.tagline">看见规律，理解关系，更清醒地行动。</p>
-        <a href="experience.html" class="footer__download">
-          <span data-i18n="footer.cta">体验识刻</span>
-          <span aria-hidden="true">&rarr;</span>
-        </a>
-      </div>
-      <nav class="footer__links" data-i18n-attr="aria-label:footer.navAria" aria-label="页脚导航">
-        <div class="footer__group">
-          <p class="footer__group-title" data-i18n="footer.explore">探索</p>
-          <a href="product.html" data-i18n="nav.accessories">Accessories</a>
-          <a href="experience.html" data-i18n="footer.experience">互动体验</a>
-          <a href="pricing.html" data-i18n="nav.pricing">价格</a>
-          <a href="download.html" data-i18n="nav.download">下载App</a>
-        </div>
-        <div class="footer__group">
-          <p class="footer__group-title" data-i18n="footer.company">识刻</p>
-          <a href="about.html" data-i18n="nav.about">关于我们</a>
-          <a href="help.html" data-i18n="nav.faq">FAQ</a>
-          <a href="index.html" data-i18n="nav.home">首页</a>
-        </div>
-      </nav>
-    </div>
-    <div class="container footer__bottom">
-      <p class="footer__copy" data-i18n="footer.copy">&copy; 2026 识刻. 你的对话，永远属于你自己。</p>
-      <p class="footer__note" data-i18n="footer.note">为更真实、健康、有力量的关系而设计。</p>
-    </div>
-  </footer>
-
-  <script src="js/site.js?v=20260805-1"></script>
-  <script src="js/welcome.js"></script>
+</main>
+<footer>
+ <div class="wrap">
+  <div class="foot-main">
+   <div><a class="wordmark" href="index.html"><svg aria-hidden="true"><use href="#logo"/></svg>INVERTER</a><p><span lang="en">Understand others.<br>Understand yourself.</span><span lang="zh-CN">理解他人，<br>理解自己。</span></p></div>
+   <div><strong><span lang="en">Product</span><span lang="zh-CN">产品</span></strong><a href="index.html#inside"><span lang="en">Features</span><span lang="zh-CN">功能概览</span></a><a href="experience.html"><span lang="en">First Look</span><span lang="zh-CN">初见十问</span></a><a href="download.html"><span lang="en">iPhone app</span><span lang="zh-CN">iPhone 版</span></a><a href="pricing.html"><span lang="en">Plans</span><span lang="zh-CN">版本与价格</span></a></div>
+   <div><strong><span lang="en">Resources</span><span lang="zh-CN">资料</span></strong><a href="assets/inverter-guide.pdf" target="_blank" rel="noopener"><span lang="en">Product guide (PDF)</span><span lang="zh-CN">产品手册（英文 PDF）</span></a><a href="assets/inverter-brochure.pdf" target="_blank" rel="noopener"><span lang="en">Brochure (PDF)</span><span lang="zh-CN">产品折页（英文 PDF）</span></a><a href="help.html"><span lang="en">FAQ</span><span lang="zh-CN">常见问题</span></a><a href="privacy.html"><span lang="en">Privacy</span><span lang="zh-CN">隐私与数据</span></a></div>
+   <div><strong><span lang="en">Studio</span><span lang="zh-CN">关于</span></strong><a href="about.html"><span lang="en">Our story</span><span lang="zh-CN">我们的故事</span></a><a href="about.html#team"><span lang="en">Team</span><span lang="zh-CN">团队</span></a><a href="product.html"><span lang="en">Collection</span><span lang="zh-CN">周边收藏</span></a><a href="mailto:help@soulmark.com"><span lang="en">Contact</span><span lang="zh-CN">联系我们</span></a></div>
+  </div>
+  <div class="foot-end"><span>© 2026 INVERTER</span><button class="motion-text" data-motion-toggle><span lang="en">Pause motion</span><span lang="zh-CN">暂停动画</span></button></div>
+ </div>
+</footer>
 </body>
 </html>

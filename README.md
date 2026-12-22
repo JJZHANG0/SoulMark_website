@@ -1,30 +1,23 @@
-# SoulMark_website
+# INVERTER
 
-识刻（Soulmark）官网静态演示站点 — 暖色极简设计，含首页、产品、体验页、关于我们等页面。
+Bilingual static site for [soulmark.cn](https://soulmark.cn/). GitHub Pages serves the root of `main`. The domain binding is in `CNAME`.
 
-## 本地预览
+## Preview and update
 
-```bash
-python3 -m http.server 8765
-```
+Run `python3 -m http.server 8743 --bind 127.0.0.1` from the project root and open [the local preview](http://127.0.0.1:8743/). Use a local web server to support ES modules and the First Look question fetch.
 
-浏览器打开 [http://localhost:8765](http://localhost:8765)
+Edit `src/shell.html` for shared navigation and `src/*.html` for page content. The format `[[English|简体中文]]` produces localized spans. Run `node scripts/render.mjs` and `node scripts/check.mjs` before committing the generated root pages. Node 20+ is sufficient. No package installation is necessary.
 
-## 页面
+## Product experience
 
-- `index.html` — 首页
-- `experience.html` — 识刻能做什么（交互体验）
-- `product.html` — 周边商城
-- `download.html` — 下载 App
-- `pricing.html` — 价格
-- `about.html` — 关于我们
-- `help.html` — 帮助
-- `checkout.html` — 结账演示
+- `js/orbits.js` draws a custom WebGL orbital model over the existing campaign portrait. First Look uses a parametric torus knot. Both support a canvas fallback.
+- `js/home.js` controls the screen tour, on-demand film, optional synthesized sound and visibility-based interactive scenes.
+- `js/companion.js` draws the four modes and pointer-reactive character. `js/network.js` projects a draggable 3D network with sample contacts.
+- `experience.html` uses the 10 bilingual prompts from the iOS app in `assets/questions.json`. Choices live in memory. A local letter is composed from the matching prewritten sentences and can be saved as a PNG. No account or AI request is required on the website.
+- The app is presented as an iPhone prototype. When a public store link is available, update the app, plan and FAQ templates together.
+- `product.html` and `checkout.html` preserve the old collection as a catalog and a non-transactional preview. No payment, credentials, address or order submission is involved.
+- The English guide, brochure and film are in `assets/`. The self-hosted font licenses are in `assets/fonts/`.
 
-## GitHub Pages
+## Release check
 
-推送 `main` 分支后即可通过 GitHub Pages 访问静态站点。
-
-**线上地址：** [https://jjzhang0.github.io/SoulMark_website/](https://jjzhang0.github.io/SoulMark_website/)
-
-在仓库 **Settings → Pages → Build and deployment** 中，将 Source 设为 **Deploy from a branch**，Branch 选 **main** / **/(root)**。
+Check both languages, the full ten-question journey, PNG export, mobile navigation, paused motion, film playback and linked PDFs. Publish by fast-forwarding `main`. To revert a release, use a new Git revert commit and leave the custom domain intact.
