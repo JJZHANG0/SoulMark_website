@@ -18,13 +18,28 @@
 <section class="team wrap" id="team">
  <div class="kicker">[[The team|我们的团队]]</div>
  <h2>[[Behind <em>INVERTER.</em>|<em>INVERTER</em> 背后的人。]]</h2>
- <div class="portraits">
+ <div class="team-group">
+ <div class="row-heading">
+  <h3 id="students-title">[[Students|学生团队]]</h3>
+  <div class="row-controls" hidden>
+   <button type="button" aria-controls="students" aria-label="Previous student / 上一位学生" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></button>
+   <button type="button" aria-controls="students" aria-label="Next student / 下一位学生"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></svg></button>
+  </div>
+ </div>
+ <div class="portraits" role="group" id="students" aria-labelledby="students-title">
  <figure><img loading="lazy" src="images/team/barker-deng.webp?v=1223b" width="1122" height="1402" alt="BARKER DENG"><figcaption>BARKER DENG<small>CEO</small></figcaption></figure>
  <figure><img loading="lazy" src="images/team/amy-kong.webp?v=1223b" width="1122" height="1402" alt="AMY KONG"><figcaption>AMY KONG<small>CMO</small></figcaption></figure>
  <figure><img loading="lazy" src="images/team/james-yang.webp?v=1223b" width="1122" height="1402" alt="JAMES YANG"><figcaption>JAMES YANG<small>CTO</small></figcaption></figure>
  <figure><img loading="lazy" src="images/team/oscar-huang.webp?v=1223b" width="1122" height="1402" alt="OSCAR HUANG"><figcaption>OSCAR HUANG<small>CPO</small></figcaption></figure>
  <figure><img loading="lazy" src="images/team/elodie-xie.webp?v=1223b" width="1122" height="1402" alt="ELODIE XIE"><figcaption>ELODIE XIE<small>CFO</small></figcaption></figure>
+ </div>
+ </div>
+ <div class="team-group">
+ <div class="row-heading"><h3 id="advisors-title">[[Advisors|导师]]</h3></div>
+ <div class="portraits" role="group" id="advisors" aria-labelledby="advisors-title">
  <figure><img loading="lazy" src="images/team/jj-zhang.webp?v=1223b" width="1122" height="1402" alt="JJ ZHANG"><figcaption>JJ ZHANG<small>Technical Advisor</small></figcaption></figure>
  <figure><img loading="lazy" src="images/team/ivy-cheng.webp?v=1223b" width="1122" height="1402" alt="IVY CHENG"><figcaption>IVY CHENG<small>Business Advisor</small></figcaption></figure>
  </div>
+ </div>
 </section>
+<script type="module" src="js/team.js"></script>

@@ -49,19 +49,72 @@
   padding: 88px 0 13vw;
   border-top: 1px solid var(--line);
 }
-.portraits {
-  --columns: 4;
-  --column-gap: 22px;
+.team-group {
+  --columns: 5;
+  --column-gap: clamp(14px, 1.5vw, 24px);
+  --portrait-width: calc((100% + var(--column-gap)) / var(--columns) - var(--column-gap));
+  margin-top: clamp(42px, 4vw, 68px);
+}
+.row-heading {
   display: flex;
-  flex-wrap: wrap;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 20px;
+}
+.row-heading h3 {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 550;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  color: #c2c5cf;
+}
+.row-heading::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+.row-controls {
+  display: flex;
+  order: 1;
+  gap: 8px;
+}
+.row-controls button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #ffffff40;
+  border-radius: 50%;
+}
+.row-controls button:disabled {
+  opacity: 0.36;
+}
+.row-controls svg {
+  width: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+}
+.portraits {
+  display: flex;
+  gap: var(--column-gap);
+}
+#students {
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: #888a95 #17191e;
+}
+#advisors {
   justify-content: center;
-  margin-top: 62px;
-  gap: 48px var(--column-gap);
 }
 .portraits figure {
-  flex: 0 0 calc((100% + var(--column-gap)) / var(--columns) - var(--column-gap));
+  flex: 0 0 var(--portrait-width);
   min-width: 0;
   text-align: center;
+  scroll-snap-align: start;
 }
 .portraits img {
   width: 100%;
@@ -71,7 +124,7 @@
 }
 .portraits figcaption {
   margin-top: 16px;
-  font-size: 1.125rem;
+  font-size: clamp(0.875rem, 1.33vw, 1.125rem);
   font-weight: 590;
   letter-spacing: 0.04em;
 }
@@ -134,16 +187,6 @@
   max-width: 35em;
   margin: 0 7% 26px 0;
   animation: appear 0.35s both;
-}
-.privacy-info h2 {
-  font-size: clamp(1.6rem, 2.25vw, 2.6rem);
-  margin-bottom: 18px;
-}
-.privacy-info h2:not(:first-child) {
-  margin-top: 48px;
-}
-.privacy-info p {
-  font-size: clamp(1rem, 1.23vw, 1.2rem);
 }
 .app-preview {
   min-height: 90svh;
@@ -230,9 +273,6 @@ html[data-page='experience'] .try {
   .display {
     font-size: clamp(2.45rem, 5.85vw, 3.6rem);
   }
-  .portraits {
-    --columns: 3;
-  }
   .story-intro p {
     max-width: 45vw;
   }
@@ -250,6 +290,14 @@ html[data-page='experience'] .try {
   }
   .faqs p {
     font-size: 1rem;
+  }
+}
+@media (max-width: 840px) {
+  .team-group {
+    --columns: 4;
+  }
+  #students {
+    padding-bottom: 10px;
   }
 }
 @media (max-width: 700px) {
@@ -288,17 +336,20 @@ html[data-page='experience'] .try {
   .thought {
     position: static;
   }
-  .portraits {
-    --columns: 2;
-    --column-gap: 15px;
-    row-gap: 34px;
-    margin-top: 40px;
+  .team-group {
+    --columns: 3;
+    margin-top: 32px;
+  }
+  .row-heading {
+    margin-bottom: 15px;
   }
   .portraits figcaption {
-    font-size: clamp(0.875rem, 4vw, 1.05rem);
+    font-size: clamp(0.875rem, 3.8vw, 1rem);
+    margin-top: 12px;
   }
   .portraits small {
-    font-size: 0.87rem;
+    font-size: 0.875rem;
+    letter-spacing: 0;
   }
   .app-preview {
     overflow: clip;
@@ -352,14 +403,16 @@ html[data-page='experience'] .try {
   .faqs summary {
     min-height: 70px;
   }
-  .privacy-info h2:not(:first-child) {
-    margin-top: 38px;
-  }
   .team {
     padding: 74px 0;
   }
   .first-look .quiz__form {
     scroll-margin-top: 88px;
+  }
+}
+@media (max-width: 540px) {
+  .team-group {
+    --columns: 2;
   }
 }
 @media (max-height: 700px) and (min-width: 701px) {

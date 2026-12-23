@@ -1,0 +1,105 @@
+.data-guide {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 8%;
+  max-width: 1260px;
+  align-items: start;
+  padding-block: calc(var(--bar) + clamp(42px, 6vh, 76px)) clamp(80px, 10vw, 150px);
+}
+.guide-index {
+  position: sticky;
+  top: 112px;
+}
+.guide-index h1 {
+  font-size: clamp(2.15rem, 4.3vw, 4rem);
+  line-height: 1.1;
+}
+.guide-index p,
+.guide-body p {
+  font-size: clamp(1rem, 1.22vw, 1.18rem);
+  line-height: 1.72;
+  color: #c5c7d0;
+  max-width: 36em;
+}
+.guide-index p {
+  margin-top: 20px;
+  max-width: 25em;
+}
+.guide-index nav {
+  counter-reset: topic;
+  margin-top: 32px;
+  max-width: 22rem;
+}
+.guide-index a {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  gap: 20px;
+  color: #e5e8ef;
+  border-top: 1px solid var(--line);
+}
+.guide-index a::before {
+  counter-increment: topic;
+  content: counter(topic, decimal-leading-zero);
+  font-size: 0.825rem;
+  font-variant-numeric: tabular-nums;
+  color: #9fadc5;
+}
+.guide-index a:hover,
+.guide-body h2:target {
+  color: #bbd6ff;
+}
+.guide-body h2 {
+  font-size: clamp(1.45rem, 2.2vw, 2.05rem);
+  letter-spacing: -0.034em;
+  margin-bottom: 16px;
+  scroll-margin-top: 32px;
+}
+.guide-body h2:not(:first-child) {
+  padding-top: 34px;
+  margin-top: 36px;
+  border-top: 1px solid var(--line);
+}
+.guide-body p + p {
+  margin-top: 1em;
+}
+.guide-body .underline {
+  margin-top: 32px;
+}
+@media (max-height: 585px) {
+  .guide-index {
+    position: static;
+  }
+}
+@media (max-width: 820px) {
+  .data-guide {
+    display: block;
+    padding-top: calc(var(--bar) + 32px);
+  }
+  .guide-index {
+    position: static;
+    margin-bottom: 34px;
+  }
+  .guide-index h1 {
+    font-size: clamp(2.15rem, 9vw, 3rem);
+  }
+  .guide-index p {
+    margin-top: 14px;
+    max-width: 36em;
+  }
+  .guide-index nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: none;
+    column-gap: 16px;
+    margin-top: 22px;
+  }
+  .guide-index a {
+    gap: 10px;
+    font-size: 0.9rem;
+    line-height: 1.35;
+  }
+  .guide-index a::before {
+    font-size: 0.75rem;
+  }
+}

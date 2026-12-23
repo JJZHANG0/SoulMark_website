@@ -14,13 +14,24 @@ const slugs = {
   checkout: ['Order preview', '订单预览'],
 }
 const shell = readFileSync('src/shell.html', 'utf8')
+// Keep the privacy notice readable even when subresource requests stall.
+function pageStyles(page) {
+  if (page === 'privacy') {
+    const css = ['site', 'privacy']
+      .map((name) => readFileSync('css/' + name + '.css', 'utf8').replaceAll('url(../assets/', 'url(assets/'))
+      .join('\n')
+    return '<style>\n' + css + '</style>'
+  }
+  return '<link rel="stylesheet" href="css/site.css?v=1222b">\n' +
+    (page === 'index' ? '' : '<link rel="stylesheet" href="css/chapters.css?v=1223c">')
+}
 for (const file of readdirSync('src').filter((x) => x.endsWith('.html') && x !== 'shell.html')) {
   const page = file.slice(0, -5),
     [en, zh] = slugs[page]
   const main = readFileSync('src/' + file, 'utf8')
   const css = page === 'experience' ? 'first-look' : ['product', 'checkout'].includes(page) ? 'shop' : ''
   const head =
-    (page === 'index' ? '' : '<link rel="stylesheet" href="css/chapters.css?v=1223b">') +
+    pageStyles(page) +
     (css ? '<link rel="stylesheet" href="css/' + css + '.css?v=1222b">' : '') +
     (page === 'index'
       ? '<link rel="preload" as="image" type="image/webp" href="assets/art/face.webp" fetchpriority="high">'
