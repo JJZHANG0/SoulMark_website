@@ -68,19 +68,17 @@
   height: auto;
   border-radius: 5px;
   background: #171a21;
-  filter: grayscale(100%);
-  transition: filter 0.55s;
-}
-.portraits figure:hover img {
-  filter: none;
 }
 .portraits figcaption {
   margin-top: 16px;
-  font-size: 1.18rem;
-  font-weight: 520;
+  font-size: 1.125rem;
+  font-weight: 590;
+  letter-spacing: 0.04em;
 }
 .portraits small {
   display: block;
+  font-weight: 460;
+  letter-spacing: 0.025em;
   color: #a6a9b5;
   margin-top: 3px;
   font-size: 0.9rem;
@@ -297,7 +295,7 @@ html[data-page='experience'] .try {
     margin-top: 40px;
   }
   .portraits figcaption {
-    font-size: 1.05rem;
+    font-size: clamp(0.875rem, 4vw, 1.05rem);
   }
   .portraits small {
     font-size: 0.87rem;
