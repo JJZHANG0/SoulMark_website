@@ -50,17 +50,22 @@
   border-top: 1px solid var(--line);
 }
 .portraits {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  --columns: 4;
+  --column-gap: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   margin-top: 62px;
-  gap: 48px 22px;
+  gap: 48px var(--column-gap);
+}
+.portraits figure {
+  flex: 0 0 calc((100% + var(--column-gap)) / var(--columns) - var(--column-gap));
+  min-width: 0;
+  text-align: center;
 }
 .portraits img {
   width: 100%;
-  aspect-ratio: 0.85;
   height: auto;
-  object-fit: cover;
-  object-position: center 30%;
   border-radius: 5px;
   background: #171a21;
   filter: grayscale(100%);
@@ -228,7 +233,7 @@ html[data-page='experience'] .try {
     font-size: clamp(2.45rem, 5.85vw, 3.6rem);
   }
   .portraits {
-    grid-template-columns: repeat(3, 1fr);
+    --columns: 3;
   }
   .story-intro p {
     max-width: 45vw;
@@ -286,8 +291,9 @@ html[data-page='experience'] .try {
     position: static;
   }
   .portraits {
-    grid-template-columns: 1fr 1fr;
-    gap: 34px 15px;
+    --columns: 2;
+    --column-gap: 15px;
+    row-gap: 34px;
     margin-top: 40px;
   }
   .portraits figcaption {
